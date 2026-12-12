@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "I-001",
+      "severity": "blocking",
+      "status": "open",
+      "description": "公式全細目の分母が未確定。96小分類のリンクは網羅性を証明しない",
+      "phase": "P2"
+    },
+    {
+      "id": "I-002",
+      "severity": "blocking",
+      "status": "open",
+      "description": "全342単元の説明品質・前提知識・技術正確性が未監査",
+      "phase": "P3"
+    },
+    {
+      "id": "I-003",
+      "severity": "major",
+      "status": "open",
+      "description": "index.html内の教材・表示処理の分離と再現ビルドが未実装",
+      "phase": "P1"
+    },
+    {
+      "id": "I-004",
+      "severity": "major",
+      "status": "open",
+      "description": "科目A/Bの保留公式問題による教材根拠検証が未実施",
+      "phase": "P8"
+    },
+    {
+      "id": "I-005",
+      "severity": "major",
+      "status": "open",
+      "description": "旧PDF同期・最新公開版・実ブラウザ・iPhone検証が未実施",
+      "phase": "P9"
+    },
+    {
+      "id": "I-006",
+      "severity": "major",
+      "status": "open",
+      "description": "独立専門家・実学習者による評価なし",
+      "phase": "P8"
+    }
+  ]
+}

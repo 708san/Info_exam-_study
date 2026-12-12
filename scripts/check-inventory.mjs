@@ -1,0 +1,20 @@
+// Node >=18. Read-only baseline extraction; no changes to the published app.
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const h=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
+const match=h.match(/<script[^>]*id="course-data"[^>]*>([\s\S]*?)<\/script>/);
+assert.ok(match,'course-data script missing');
+const d=JSON.parse(match[1]);
+const ids=d.chapters.flatMap(c=>c.deep.map(u=>u.id));
+assert.equal(new Set(ids).size,ids.length,'duplicate unit ID');
+assert.equal(new Set(d.questions.map(q=>q.id)).size,d.questions.length,'duplicate question ID');
+const m=JSON.parse(h.match(/const SYLLABUS_MAP\s*=\s*(\[[^\n]*?\]);/)[1]);
+assert.ok(m.every(x=>x.units.every(id=>ids.includes(id))),'invalid mapping candidate');
+const i=JSON.parse(fs.readFileSync(new URL('../curriculum/inventory.json',import.meta.url),'utf8'));
+assert.deepEqual(ids,i.units.map(u=>u.id),'inventory stale: update audit baseline deliberately');
+assert.deepEqual(d.questions.map(q=>q.id),i.questions.map(q=>q.id),'question inventory stale');
+assert.equal(d.cases.length,i.cases.length,'case inventory stale');
+const prefix=h.slice(0,match.index+match[0].indexOf('>')+1);
+const suffix=h.slice(match.index+match[0].length-'</script>'.length);
+assert.equal(prefix+match[1]+suffix,h,'lossless split/rejoin');
+console.log(JSON.stringify({chapters:d.chapters.length,units:ids.length,questions:d.questions.length,cases:d.cases.length,legacyCategories:m.length,losslessSplit:true,educationalQuality:'not tested'},null,2));

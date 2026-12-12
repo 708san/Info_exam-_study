@@ -1,0 +1,2043 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "a5baf5fc83a6d4b36e6ee017e943dd429ccb688b",
+  "officialSource": {
+    "version": "7.2",
+    "url": "https://www.ipa.go.jp/shiken/syllabus/omgdg50000005kq5-att/syllabus_ap_ver7_2.pdf",
+    "checked": "2026-12-12",
+    "status": "version_confirmed_full_extraction_pending"
+  },
+  "notice": "既存の96小分類対応候補。公式原典から独立に照合した結果ではない。",
+  "legacyCategories": [
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "離散数学",
+      "chapter": 1,
+      "unitCandidates": [
+        "01-1",
+        "01-2",
+        "01-X01",
+        "01-Y01",
+        "01-Z01"
+      ],
+      "legacyEvidence": {
+        "pages": "3",
+        "topics": [
+          "基数・数値表現・演算精度",
+          "集合・命題・論理"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "応用数学",
+      "chapter": 1,
+      "unitCandidates": [
+        "01-3",
+        "01-5",
+        "01-X02",
+        "01-X03",
+        "22-3",
+        "01-Y02",
+        "01-Y03",
+        "01-Z02"
+      ],
+      "legacyEvidence": {
+        "pages": "3–4",
+        "topics": [
+          "確率・統計・推定・検定",
+          "連立方程式・数値解析",
+          "グラフ・待ち行列・最適化"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "情報に関する理論",
+      "chapter": 1,
+      "unitCandidates": [
+        "01-4",
+        "01-X04",
+        "01-X07",
+        "01-X08",
+        "02-X02",
+        "01-Y04",
+        "01-Y05",
+        "01-Y06",
+        "02-1",
+        "01-Z03",
+        "01-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "5–7",
+        "topics": [
+          "情報量・文字・符号化",
+          "述語・文法・状態機械・正当性",
+          "機械学習・評価・深層学習",
+          "翻訳・言語の構文と意味"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "通信に関する理論",
+      "chapter": 1,
+      "unitCandidates": [
+        "01-X05",
+        "10-X01",
+        "01-Y07",
+        "11-2",
+        "02-X01",
+        "01-Z04",
+        "01-C02"
+      ],
+      "legacyEvidence": {
+        "pages": "7",
+        "topics": [
+          "伝送・変復調・多重化",
+          "同期・誤り制御・圧縮・暗号"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-5",
+      "number": 5,
+      "name": "計測・制御に関する理論",
+      "chapter": 1,
+      "unitCandidates": [
+        "01-X06",
+        "06-1",
+        "01-Y08",
+        "06-X01",
+        "01-Z05"
+      ],
+      "legacyEvidence": {
+        "pages": "8",
+        "topics": [
+          "信号解析とフィルタ",
+          "制御・センサ・測位"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "データ構造",
+      "chapter": 2,
+      "unitCandidates": [
+        "02-2",
+        "02-Y01",
+        "02-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "9",
+        "topics": [
+          "配列・リスト・スタック・キュー",
+          "木の巡回・ヒープ"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "アルゴリズム",
+      "chapter": 2,
+      "unitCandidates": [
+        "02-1",
+        "02-3",
+        "02-4",
+        "02-X01",
+        "02-Y02",
+        "02-Y03",
+        "02-Z01",
+        "05-Z01"
+      ],
+      "legacyEvidence": {
+        "pages": "9–11",
+        "topics": [
+          "整列・併合・探索・再帰",
+          "グラフ・文字列・ファイル処理",
+          "近似・確率・遺伝的探索",
+          "自然言語・圧縮・図形・記憶域・設計表現"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "プログラミング",
+      "chapter": 2,
+      "unitCandidates": [
+        "02-4",
+        "02-5",
+        "02-Y04",
+        "02-Y05",
+        "01-Y04",
+        "05-Z03"
+      ],
+      "legacyEvidence": {
+        "pages": "11",
+        "topics": [
+          "コーディング・型・構造",
+          "Web開発・文法"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "プログラム言語",
+      "chapter": 2,
+      "unitCandidates": [
+        "02-X02",
+        "02-Y05",
+        "02-Y04",
+        "02-Z02"
+      ],
+      "legacyEvidence": {
+        "pages": "11–12",
+        "topics": [
+          "言語分類・共通言語基盤",
+          "制御・記憶域・構文・意味"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-5",
+      "number": 5,
+      "name": "その他の言語",
+      "chapter": 2,
+      "unitCandidates": [
+        "02-X02",
+        "09-2",
+        "02-Y06",
+        "12-X01"
+      ],
+      "legacyEvidence": {
+        "pages": "12–13",
+        "topics": [
+          "文書構造・XML解析",
+          "データ記述・設計記法"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "プロセッサ",
+      "chapter": 3,
+      "unitCandidates": [
+        "03-1",
+        "03-X01",
+        "03-Y01",
+        "03-Y02",
+        "03-Y03",
+        "03-4",
+        "04-2",
+        "06-1",
+        "03-Z02",
+        "03-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "14–16",
+        "topics": [
+          "装置構成・プロセッサの種類",
+          "命令形式・レジスタ・アドレス指定",
+          "割込み・マイクロプログラム",
+          "性能・並列処理・複数プロセッサ"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "メモリ",
+      "chapter": 3,
+      "unitCandidates": [
+        "03-2",
+        "03-3",
+        "03-X01",
+        "03-Y04",
+        "03-Y08",
+        "03-Z01",
+        "03-Z03"
+      ],
+      "legacyEvidence": {
+        "pages": "16–17",
+        "topics": [
+          "半導体記憶と主記憶回路",
+          "キャッシュ・階層・バイト順",
+          "インタリーブ・性能・記録媒体"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "バス",
+      "chapter": 3,
+      "unitCandidates": [
+        "03-4",
+        "03-X02",
+        "03-Y05"
+      ],
+      "legacyEvidence": {
+        "pages": "17",
+        "topics": [
+          "信号の種類・バス構成",
+          "調停・アクセスモード・帯域",
+          "接続規格"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "入出力デバイス",
+      "chapter": 3,
+      "unitCandidates": [
+        "03-X02",
+        "03-Y06",
+        "03-4"
+      ],
+      "legacyEvidence": {
+        "pages": "18",
+        "topics": [
+          "入出力規格と接続形態",
+          "転送制御・ドライバ"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-5",
+      "number": 5,
+      "name": "入出力装置",
+      "chapter": 3,
+      "unitCandidates": [
+        "03-X02",
+        "03-Y07",
+        "03-Y08",
+        "03-3",
+        "08-1",
+        "06-X01",
+        "03-Z01"
+      ],
+      "legacyEvidence": {
+        "pages": "18–19",
+        "topics": [
+          "入力・表示・印刷・その他の装置",
+          "補助記憶媒体・容量・アクセス時間"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "システムの構成",
+      "chapter": 4,
+      "unitCandidates": [
+        "04-X01",
+        "04-3",
+        "04-Y01",
+        "04-Y02",
+        "03-3",
+        "10-3",
+        "06-3",
+        "03-Z02",
+        "03-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "20–21",
+        "topics": [
+          "処理形態・分散構成・HPC",
+          "クライアントサーバ・Web・仮想化",
+          "ストレージ・冗長化・障害耐性"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "システムの評価指標",
+      "chapter": 4,
+      "unitCandidates": [
+        "04-1",
+        "04-2",
+        "04-3",
+        "04-4",
+        "04-X01",
+        "04-Y03"
+      ],
+      "legacyEvidence": {
+        "pages": "21–22",
+        "topics": [
+          "性能指標と容量計画",
+          "信頼性指標・稼働率・故障特性",
+          "経済性・総費用"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "オペレーティングシステム",
+      "chapter": 5,
+      "unitCandidates": [
+        "05-1",
+        "05-2",
+        "05-3",
+        "05-Y01",
+        "05-Y02",
+        "05-Y03",
+        "05-4",
+        "10-1",
+        "11-3",
+        "05-Z01",
+        "05-Z02",
+        "05-Z03",
+        "05-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "23–25",
+        "topics": [
+          "OSの種類・構成・起動・ジョブ",
+          "タスク・同期・入出力・記憶管理",
+          "ネットワーク・運用・利用者・セキュリティ",
+          "障害回復・プログラムの性質・サービスプログラム"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "ミドルウェア",
+      "chapter": 5,
+      "unitCandidates": [
+        "05-X01",
+        "05-Y04"
+      ],
+      "legacyEvidence": {
+        "pages": "25–26",
+        "topics": [
+          "ミドルウェア・シェル・API",
+          "ライブラリ・部品・フレームワーク"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "ファイルシステム",
+      "chapter": 5,
+      "unitCandidates": [
+        "05-3",
+        "05-X01",
+        "05-Y05",
+        "04-4"
+      ],
+      "legacyEvidence": {
+        "pages": "26–27",
+        "topics": [
+          "ディレクトリと管理情報",
+          "ファイルシステム・編成・アクセス・検索",
+          "バックアップ"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "開発ツール",
+      "chapter": 5,
+      "unitCandidates": [
+        "05-4",
+        "05-X01",
+        "05-Y06",
+        "12-3",
+        "12-4"
+      ],
+      "legacyEvidence": {
+        "pages": "27–28",
+        "topics": [
+          "設計・構築・試験支援",
+          "静的・動的解析・言語処理"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-5",
+      "number": 5,
+      "name": "オープンソースソフトウェア",
+      "chapter": 5,
+      "unitCandidates": [
+        "05-4",
+        "05-X01",
+        "05-Y07"
+      ],
+      "legacyEvidence": {
+        "pages": "28–29",
+        "topics": [
+          "OSSの利用条件・UNIX系OS",
+          "用途別ツールと開発コミュニティ",
+          "利用上のリスク"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "ハードウェア",
+      "chapter": 6,
+      "unitCandidates": [
+        "06-1",
+        "06-2",
+        "06-3",
+        "06-X01",
+        "06-Y01",
+        "06-Y02",
+        "01-Y08",
+        "01-Z05",
+        "05-Z03",
+        "06-Z01",
+        "06-Z02",
+        "06-Z03"
+      ],
+      "legacyEvidence": {
+        "pages": "30–31",
+        "topics": [
+          "電子回路と機械制御",
+          "半導体・集積回路・組込み部品",
+          "論理設計・タイミング・省電力"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "ユーザーインタフェース技術",
+      "chapter": 7,
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "32",
+        "topics": [
+          "情報構造・分類とナビゲーション",
+          "入力方式・操作モデル・GUI部品"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "UX/UIデザイン",
+      "chapter": 7,
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ],
+      "legacyEvidence": {
+        "pages": "32–34",
+        "topics": [
+          "体験設計・情報の整理",
+          "画面・帳票・入力検査・コード",
+          "Web設計・人間中心設計・利用者評価"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "マルチメディア技術",
+      "chapter": 8,
+      "unitCandidates": [
+        "08-1",
+        "08-2",
+        "08-3",
+        "08-X01",
+        "08-Y01",
+        "01-4",
+        "08-Z01"
+      ],
+      "legacyEvidence": {
+        "pages": "35",
+        "topics": [
+          "音声・静止画・動画の表現",
+          "メディア統合・編集・圧縮"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "マルチメディア応用",
+      "chapter": 8,
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "35–36",
+        "topics": [
+          "色・解像度・画像編集",
+          "3次元描画・仮想現実・配信"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "データベース方式",
+      "chapter": 9,
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ],
+      "legacyEvidence": {
+        "pages": "37–38",
+        "topics": [
+          "データモデルと3層スキーマ",
+          "DBMS機能・方式・製品"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "データベース設計",
+      "chapter": 9,
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ],
+      "legacyEvidence": {
+        "pages": "38–39",
+        "topics": [
+          "データ分析・概念・論理設計",
+          "正規化・制約・性能・物理設計",
+          "作成・移行・評価・運用"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "データ操作",
+      "chapter": 9,
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "39–40",
+        "topics": [
+          "関係演算・条件・副問合せ",
+          "DDL/DML・ビュー・トリガ・カーソル・ウィンドウ"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "トランザクション処理",
+      "chapter": 9,
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ],
+      "legacyEvidence": {
+        "pages": "40–41",
+        "topics": [
+          "同時実行制御・分散取引",
+          "障害回復・索引・アクセス制御"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-5",
+      "number": 5,
+      "name": "データベース応用",
+      "chapter": 9,
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "41–42",
+        "topics": [
+          "分析基盤・分散DB",
+          "データ資源・メタデータ管理"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "ネットワーク方式",
+      "chapter": 10,
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ],
+      "legacyEvidence": {
+        "pages": "43–44",
+        "topics": [
+          "回線・媒体・無線LAN・交換方式",
+          "転送時間・回線容量・呼量・呼損",
+          "IPアドレス・インターネット"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "データ通信と制御",
+      "chapter": 10,
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ],
+      "legacyEvidence": {
+        "pages": "44–45",
+        "topics": [
+          "構成・OSI・伝送回線・接続装置",
+          "伝送制御・媒体アクセス制御"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "通信プロトコル",
+      "chapter": 10,
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ],
+      "legacyEvidence": {
+        "pages": "45–46",
+        "topics": [
+          "各層のプロトコル・ポート・アドレス",
+          "TCP・UDP・通信規格・分散オブジェクト"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "ネットワーク管理",
+      "chapter": 10,
+      "unitCandidates": [
+        "10-5",
+        "10-X02",
+        "10-Y05"
+      ],
+      "legacyEvidence": {
+        "pages": "46",
+        "topics": [
+          "構成・障害・性能管理",
+          "監視ツール・SNMP・仮想ネットワーク"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-5",
+      "number": 5,
+      "name": "ネットワーク応用",
+      "chapter": 10,
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "47–48",
+        "topics": [
+          "メール・Web・ファイル転送・検索",
+          "イントラネット・エクストラネット・通信サービス",
+          "携帯網・IoT通信"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "情報セキュリティ",
+      "chapter": 11,
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ],
+      "legacyEvidence": {
+        "pages": "49–51",
+        "topics": [
+          "情報資産・脅威・弱点・不正の要因",
+          "マルウェア・攻撃の分類",
+          "暗号・鍵共有・認証・生体認証・PKI"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "情報セキュリティ管理",
+      "chapter": 11,
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "51–54",
+        "topics": [
+          "管理・資産分類・リスク分析と対応",
+          "継続・規程・ISMS・インシデント対応",
+          "組織・機関・基準",
+          "リスク評価・ISMS・対応組織・継続（本文52–54頁）"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "セキュリティ技術評価",
+      "chapter": 11,
+      "unitCandidates": [
+        "11-X01",
+        "11-Y07",
+        "11-Z05"
+      ],
+      "legacyEvidence": {
+        "pages": "54",
+        "topics": [
+          "脆弱性評価と識別・診断",
+          "製品評価・CC・保証水準・暗号モジュール評価",
+          "CVE・CWE・CVSS・製品評価（本文54頁）"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "情報セキュリティ対策",
+      "chapter": 11,
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ],
+      "legacyEvidence": {
+        "pages": "54–55",
+        "topics": [
+          "人的・技術的・物理的対策",
+          "検知・端末・データ・供給網・バックアップ",
+          "クラウド構成管理・責任共有"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-5",
+      "number": 5,
+      "name": "セキュリティ実装技術",
+      "chapter": 11,
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ],
+      "legacyEvidence": {
+        "pages": "56–57",
+        "topics": [
+          "セキュアプロトコル・認証・メール",
+          "OS・ネットワーク・DBの防御",
+          "アプリケーション・ブラウザ・コンテナ"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "システム要件定義・ソフトウェア要件定義",
+      "chapter": 12,
+      "unitCandidates": [
+        "12-1",
+        "12-Y01"
+      ],
+      "legacyEvidence": {
+        "pages": "58–60",
+        "topics": [
+          "要求分析の道具とシステム境界"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "設計",
+      "chapter": 12,
+      "unitCandidates": [
+        "12-2",
+        "12-X01",
+        "12-Y02",
+        "12-Y03",
+        "12-Y04",
+        "12-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "61–66",
+        "topics": [
+          "品質特性とシステム構成の決定",
+          "モジュールの結束性・結合度と設計手法",
+          "オブジェクト指向・ドメイン駆動設計・パターン"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "実装・構築",
+      "chapter": 12,
+      "unitCandidates": [
+        "12-X01",
+        "12-Y05"
+      ],
+      "legacyEvidence": {
+        "pages": "66–67",
+        "topics": [
+          "実装標準・単体テスト・ミューテーション"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "統合・テスト",
+      "chapter": 12,
+      "unitCandidates": [
+        "12-3",
+        "12-4",
+        "12-X02",
+        "12-Y06",
+        "12-Z01"
+      ],
+      "legacyEvidence": {
+        "pages": "68–69",
+        "topics": [
+          "統合・検証・回帰テストと品質評価"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-5",
+      "number": 5,
+      "name": "導入・受入れ支援",
+      "chapter": 12,
+      "unitCandidates": [
+        "12-X02",
+        "12-Y07"
+      ],
+      "legacyEvidence": {
+        "pages": "70–71",
+        "topics": [
+          "移行計画・検証と妥当性確認・受入れ"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-6",
+      "number": 6,
+      "name": "保守・廃棄",
+      "chapter": 12,
+      "unitCandidates": [
+        "12-X02",
+        "12-Y08"
+      ],
+      "legacyEvidence": {
+        "pages": "72–73",
+        "topics": [
+          "保守の分類・リファクタリングと安全な廃棄"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "開発プロセス・手法",
+      "chapter": 13,
+      "unitCandidates": [
+        "13-1",
+        "13-X01",
+        "13-Y01",
+        "13-Y02",
+        "13-Z01",
+        "13-C01",
+        "13-C02",
+        "13-C03",
+        "13-C04",
+        "13-C05"
+      ],
+      "legacyEvidence": {
+        "pages": "74–76",
+        "topics": [
+          "開発プロセス・形式手法・成熟度",
+          "再利用・マッシュアップ・モバイル開発"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "知的財産適用管理",
+      "chapter": 13,
+      "unitCandidates": [
+        "13-X01",
+        "13-Y03",
+        "23-Z03"
+      ],
+      "legacyEvidence": {
+        "pages": "76–77",
+        "topics": [
+          "ソフトウェア知財とライセンス・技術的保護"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "開発環境管理",
+      "chapter": 13,
+      "unitCandidates": [
+        "13-X01",
+        "13-Y04"
+      ],
+      "legacyEvidence": {
+        "pages": "77–78",
+        "topics": [
+          "開発環境・ツール・設計データ管理"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "構成管理・変更管理",
+      "chapter": 13,
+      "unitCandidates": [
+        "13-2",
+        "13-X01",
+        "13-Y05"
+      ],
+      "legacyEvidence": {
+        "pages": "78",
+        "topics": [
+          "構成管理・SBOM・リリースの完全性"
+        ]
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "プロジェクトマネジメント",
+      "chapter": 14,
+      "unitCandidates": [
+        "14-X01",
+        "14-Y01",
+        "14-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "79–80",
+        "topics": [
+          "プロジェクト・プログラム・ポートフォリオ"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "プロジェクトの統合",
+      "chapter": 14,
+      "unitCandidates": [
+        "14-X01",
+        "14-Y02"
+      ],
+      "legacyEvidence": {
+        "pages": "80",
+        "topics": [
+          "プロジェクト憲章・統合変更管理"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "プロジェクトのステークホルダ",
+      "chapter": 14,
+      "unitCandidates": [
+        "14-3",
+        "14-X01",
+        "14-Y03"
+      ],
+      "legacyEvidence": {
+        "pages": "80–81",
+        "topics": [
+          "ステークホルダーの分析と関与"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "プロジェクトのスコープ",
+      "chapter": 14,
+      "unitCandidates": [
+        "14-1",
+        "14-X01",
+        "14-Y04"
+      ],
+      "legacyEvidence": {
+        "pages": "81",
+        "topics": [
+          "スコープ・WBS・受入基準"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-5",
+      "number": 5,
+      "name": "プロジェクトの資源",
+      "chapter": 14,
+      "unitCandidates": [
+        "14-3",
+        "14-X01",
+        "14-Y05",
+        "14-Z01",
+        "14-Z02"
+      ],
+      "legacyEvidence": {
+        "pages": "81–82",
+        "topics": [
+          "資源計画・責任分担・チーム形成"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-6",
+      "number": 6,
+      "name": "プロジェクトの時間",
+      "chapter": 14,
+      "unitCandidates": [
+        "14-1",
+        "14-Y06"
+      ],
+      "legacyEvidence": {
+        "pages": "82",
+        "topics": [
+          "PERT・余裕時間・日程短縮"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-7",
+      "number": 7,
+      "name": "プロジェクトのコスト",
+      "chapter": 14,
+      "unitCandidates": [
+        "14-2",
+        "14-Y07",
+        "14-Z02"
+      ],
+      "legacyEvidence": {
+        "pages": "82–83",
+        "topics": [
+          "コスト予測・EVMの計算"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-8",
+      "number": 8,
+      "name": "プロジェクトのリスク",
+      "chapter": 14,
+      "unitCandidates": [
+        "14-X02",
+        "14-Y08",
+        "14-Z03"
+      ],
+      "legacyEvidence": {
+        "pages": "83",
+        "topics": [
+          "リスク登録簿・定量評価・対応"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-9",
+      "number": 9,
+      "name": "プロジェクトの品質",
+      "chapter": 14,
+      "unitCandidates": [
+        "14-X02",
+        "14-Y09"
+      ],
+      "legacyEvidence": {
+        "pages": "83–84",
+        "topics": [
+          "品質計画・品質保証・品質管理"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-10",
+      "number": 10,
+      "name": "プロジェクトの調達",
+      "chapter": 14,
+      "unitCandidates": [
+        "14-X02",
+        "14-Y10"
+      ],
+      "legacyEvidence": {
+        "pages": "84",
+        "topics": [
+          "調達判断・契約形態・供給者評価"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-11",
+      "number": 11,
+      "name": "プロジェクトのコミュニケーション",
+      "chapter": 14,
+      "unitCandidates": [
+        "14-3",
+        "14-X02",
+        "14-Y11"
+      ],
+      "legacyEvidence": {
+        "pages": "84–85",
+        "topics": [
+          "コミュニケーション計画と伝達経路"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "サービスマネジメント",
+      "chapter": 15,
+      "unitCandidates": [
+        "15-1",
+        "15-X01",
+        "15-Y01"
+      ],
+      "legacyEvidence": {
+        "pages": "86",
+        "topics": [
+          "サービス価値・SLA/SLO/SLI"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "サービスマネジメントシステムの計画及び運用",
+      "chapter": 15,
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "86–91",
+        "topics": [
+          "サービス計画・資産・構成・供給者管理"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "パフォーマンス評価及び改善",
+      "chapter": 15,
+      "unitCandidates": [
+        "15-3",
+        "15-X01",
+        "15-Y03"
+      ],
+      "legacyEvidence": {
+        "pages": "91",
+        "topics": [
+          "サービス評価・是正措置・継続的改善"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "サービスの運用",
+      "chapter": 15,
+      "unitCandidates": [
+        "15-2",
+        "15-3",
+        "15-Y04"
+      ],
+      "legacyEvidence": {
+        "pages": "91–92",
+        "topics": [
+          "運用監視・ジョブ・バックアップ・サービスデスク"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-5",
+      "number": 5,
+      "name": "ファシリティマネジメント",
+      "chapter": 15,
+      "unitCandidates": [
+        "15-X01",
+        "15-Y05",
+        "15-Z02"
+      ],
+      "legacyEvidence": {
+        "pages": "92–93",
+        "topics": [
+          "設備管理・電源・データセンター効率"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "システム監査",
+      "chapter": 16,
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "94–97",
+        "topics": [
+          "監査手続・証拠・保証と助言"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "内部統制",
+      "chapter": 16,
+      "unitCandidates": [
+        "16-2",
+        "16-X01",
+        "16-Y02"
+      ],
+      "legacyEvidence": {
+        "pages": "97–98",
+        "topics": [
+          "内部統制の六要素とIT統制"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "情報システム戦略",
+      "chapter": 17,
+      "unitCandidates": [
+        "17-1",
+        "17-2",
+        "17-3",
+        "17-Y01",
+        "17-Z01",
+        "17-Z02",
+        "17-Z03",
+        "14-Y01",
+        "17-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "99–102",
+        "topics": [
+          "全社アーキテクチャ・IT戦略とデータ統合",
+          "DX推進指標・オーナー・COBIT・全社アーキテクチャ（本文99–101頁）"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "業務プロセス",
+      "chapter": 17,
+      "unitCandidates": [
+        "17-X01",
+        "17-Y02"
+      ],
+      "legacyEvidence": {
+        "pages": "102",
+        "topics": [
+          "BPR・BPM・業務プロセスの可視化"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "ソリューションビジネス",
+      "chapter": 17,
+      "unitCandidates": [
+        "17-X01",
+        "17-Y03"
+      ],
+      "legacyEvidence": {
+        "pages": "102–103",
+        "topics": [
+          "ソリューションサービスとクラウドの責任分界"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "システム活用促進・評価",
+      "chapter": 17,
+      "unitCandidates": [
+        "17-X01",
+        "17-Y04"
+      ],
+      "legacyEvidence": {
+        "pages": "103–104",
+        "topics": [
+          "活用促進・効果測定・データ駆動改善"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "システム化計画",
+      "chapter": 18,
+      "unitCandidates": [
+        "18-1",
+        "18-X01",
+        "18-Y01",
+        "18-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "105–106",
+        "topics": [
+          "システム化計画・投資効果・導入リスク"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "要件定義",
+      "chapter": 18,
+      "unitCandidates": [
+        "18-X01",
+        "12-1",
+        "18-Y02",
+        "18-C01"
+      ],
+      "legacyEvidence": {
+        "pages": "106–107",
+        "topics": [
+          "要求分析・要件定義・利害調整"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "調達計画・実施",
+      "chapter": 18,
+      "unitCandidates": [
+        "18-1",
+        "18-2",
+        "18-3",
+        "18-X01",
+        "18-Y03"
+      ],
+      "legacyEvidence": {
+        "pages": "107–108",
+        "topics": [
+          "RFI・RFP・提案評価・契約と検収"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "経営戦略手法",
+      "chapter": 19,
+      "unitCandidates": [
+        "19-1",
+        "19-3",
+        "19-Y01",
+        "19-C01",
+        "19-C02"
+      ],
+      "legacyEvidence": {
+        "pages": "109–110",
+        "topics": [
+          "競争戦略・成長戦略・事業ポートフォリオ"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "マーケティング",
+      "chapter": 19,
+      "unitCandidates": [
+        "19-2",
+        "19-Y02",
+        "19-Z01",
+        "19-C03"
+      ],
+      "legacyEvidence": {
+        "pages": "110–112",
+        "topics": [
+          "価格戦略・販売経路・Webマーケティング指標"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "ビジネス戦略と目標・評価",
+      "chapter": 19,
+      "unitCandidates": [
+        "19-X01",
+        "19-Y03"
+      ],
+      "legacyEvidence": {
+        "pages": "112",
+        "topics": [
+          "BSC・CSF・KPIによる戦略実行"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "経営管理システム",
+      "chapter": 19,
+      "unitCandidates": [
+        "19-X01",
+        "19-Y04",
+        "19-C04"
+      ],
+      "legacyEvidence": {
+        "pages": "112–113",
+        "topics": [
+          "経営管理システム・知識管理"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "技術開発戦略の立案",
+      "chapter": 20,
+      "unitCandidates": [
+        "20-1",
+        "20-2",
+        "20-3",
+        "20-X01",
+        "20-Y01",
+        "20-C01",
+        "20-C02",
+        "20-C03"
+      ],
+      "legacyEvidence": {
+        "pages": "114",
+        "topics": [
+          "技術の事業化障壁・外部資源活用"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "技術開発計画",
+      "chapter": 20,
+      "unitCandidates": [
+        "20-X01",
+        "20-Y02"
+      ],
+      "legacyEvidence": {
+        "pages": "114–115",
+        "topics": [
+          "技術ロードマップ・研究開発計画"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "ビジネスシステム",
+      "chapter": 21,
+      "unitCandidates": [
+        "21-1",
+        "21-2",
+        "21-Y01",
+        "21-Z01",
+        "21-Z02",
+        "21-3",
+        "22-Z05",
+        "21-C01",
+        "21-C02",
+        "21-C03"
+      ],
+      "legacyEvidence": {
+        "pages": "116–117",
+        "topics": [
+          "生産・在庫・物流・販売管理",
+          "AI利活用：原則・目的・留意事項（本文117頁）"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "エンジニアリングシステム",
+      "chapter": 21,
+      "unitCandidates": [
+        "21-X01",
+        "21-Y02"
+      ],
+      "legacyEvidence": {
+        "pages": "117–118",
+        "topics": [
+          "CAD・CAM・CAE・MESと製造連携"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "電子ビジネス",
+      "chapter": 21,
+      "unitCandidates": [
+        "21-2",
+        "21-X02",
+        "21-Y03",
+        "10-Y07",
+        "21-C04"
+      ],
+      "legacyEvidence": {
+        "pages": "118–119",
+        "topics": [
+          "電子商取引・決済・EDI・メディア"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "民生機器",
+      "chapter": 21,
+      "unitCandidates": [
+        "21-X02",
+        "21-Y04",
+        "21-C05"
+      ],
+      "legacyEvidence": {
+        "pages": "119–120",
+        "topics": [
+          "組込み・民生機器・屋内測位"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-5",
+      "number": 5,
+      "name": "産業機器",
+      "chapter": 21,
+      "unitCandidates": [
+        "21-3",
+        "21-X02",
+        "21-Y05",
+        "21-C06"
+      ],
+      "legacyEvidence": {
+        "pages": "120–121",
+        "topics": [
+          "産業機器・PLC・AGV/AMR・スマート工場"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "経営・組織論",
+      "chapter": 22,
+      "unitCandidates": [
+        "22-X01",
+        "22-Y01",
+        "22-C01",
+        "22-C02",
+        "22-C03"
+      ],
+      "legacyEvidence": {
+        "pages": "122–124",
+        "topics": [
+          "組織構造・経営責任・社会とIT"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "業務分析・データ利活用",
+      "chapter": 22,
+      "unitCandidates": [
+        "22-3",
+        "22-4",
+        "22-X01",
+        "22-X02",
+        "22-Y02",
+        "22-Z01",
+        "22-Z02",
+        "22-Z03",
+        "22-Z04",
+        "22-Z05",
+        "22-Z06"
+      ],
+      "legacyEvidence": {
+        "pages": "124–126",
+        "topics": [
+          "OR・IE・品質分析・データの判断",
+          "データ収集・前処理・特徴量・分析・標本抽出・可視化（本文126頁）"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "会計・財務",
+      "chapter": 22,
+      "unitCandidates": [
+        "22-1",
+        "22-2",
+        "22-X02",
+        "22-Y03",
+        "22-Z07"
+      ],
+      "legacyEvidence": {
+        "pages": "126–129",
+        "topics": [
+          "財務比率・原価配賦・キャッシュフロー"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-1",
+      "number": 1,
+      "name": "知的財産権",
+      "chapter": 23,
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ],
+      "legacyEvidence": {
+        "pages": "129–130",
+        "topics": [
+          "知的財産権の保護対象と利用許諾"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-2",
+      "number": 2,
+      "name": "セキュリティ関連法規",
+      "chapter": 23,
+      "unitCandidates": [
+        "23-2",
+        "23-Y02",
+        "23-Z02"
+      ],
+      "legacyEvidence": {
+        "pages": "130–131",
+        "topics": [
+          "情報保護・不正アクセス・電子取引関連法"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-3",
+      "number": 3,
+      "name": "労働関連・取引関連法規",
+      "chapter": 23,
+      "unitCandidates": [
+        "23-3",
+        "23-X01",
+        "23-Y03",
+        "23-Z01",
+        "23-Z04"
+      ],
+      "legacyEvidence": {
+        "pages": "131–133",
+        "topics": [
+          "派遣・請負・準委任・取適法"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-4",
+      "number": 4,
+      "name": "その他の法律・ガイドライン・技術者倫理",
+      "chapter": 23,
+      "unitCandidates": [
+        "23-X02",
+        "23-Y04",
+        "23-C01",
+        "23-C02",
+        "23-C03",
+        "23-C04",
+        "23-C05"
+      ],
+      "legacyEvidence": {
+        "pages": "132–134",
+        "topics": [
+          "その他の関連法・ガイドライン・技術者倫理"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "legacy-5",
+      "number": 5,
+      "name": "標準化関連",
+      "chapter": 23,
+      "unitCandidates": [
+        "23-4",
+        "23-Y05",
+        "23-C06",
+        "13-C05"
+      ],
+      "legacyEvidence": {
+        "pages": "134–138",
+        "topics": [
+          "規格・認証・適合性評価"
+        ],
+        "level": "重点増補・細目逐語照合未完了"
+      },
+      "status": "unverified"
+    }
+  ],
+  "officialItems": []
+}
