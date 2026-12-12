@@ -14,6 +14,11 @@ const i=JSON.parse(fs.readFileSync(new URL('../curriculum/inventory.json',import
 assert.deepEqual(ids,i.units.map(u=>u.id),'inventory stale: update audit baseline deliberately');
 assert.deepEqual(d.questions.map(q=>q.id),i.questions.map(q=>q.id),'question inventory stale');
 assert.equal(d.cases.length,i.cases.length,'case inventory stale');
+const coverage=JSON.parse(fs.readFileSync(new URL('../curriculum/coverage.json',import.meta.url),'utf8'));
+const categoryIds=coverage.legacyCategories.map(x=>x.id);
+assert.equal(new Set(categoryIds).size,categoryIds.length,'duplicate coverage category ID');
+assert.deepEqual(categoryIds,m.map(x=>'legacy-'+x.ch+'-'+x.num),'coverage baseline stale');
+for(const u of i.units)assert.deepEqual(u.coverageCandidates,coverage.legacyCategories.filter(x=>x.unitCandidates.includes(u.id)).map(x=>x.id),'coverage reverse mapping '+u.id);
 const prefix=h.slice(0,match.index+match[0].indexOf('>')+1);
 const suffix=h.slice(match.index+match[0].length-'</script>'.length);
 assert.equal(prefix+match[1]+suffix,h,'lossless split/rejoin');

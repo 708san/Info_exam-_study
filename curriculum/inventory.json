@@ -126,7 +126,7 @@
       "title": "2進数・固定長整数・浮動小数点",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-1-1"
       ],
       "linkedQuizId": "U-01-1",
       "qualityStatus": "unreviewed"
@@ -137,7 +137,7 @@
       "title": "基数・浮動小数点・10進桁",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-1-1"
       ],
       "linkedQuizId": "U-01-Y01",
       "qualityStatus": "unreviewed"
@@ -148,7 +148,7 @@
       "title": "論理演算・集合・命題",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-1-1"
       ],
       "linkedQuizId": "U-01-2",
       "qualityStatus": "unreviewed"
@@ -159,7 +159,7 @@
       "title": "離散数学：シフト・誤差・カルノー図",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-1-1"
       ],
       "linkedQuizId": "U-01-X01",
       "qualityStatus": "unreviewed"
@@ -170,8 +170,8 @@
       "title": "述語論理・形式文法・正当性",
       "legacyRevision": true,
       "coverageCandidates": [
-        3,
-        3
+        "legacy-1-3",
+        "legacy-2-3"
       ],
       "linkedQuizId": "U-01-Y04",
       "qualityStatus": "unreviewed"
@@ -182,7 +182,7 @@
       "title": "カルノー図：4変数と端の隣接",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-1-1"
       ],
       "linkedQuizId": "U-01-Z01",
       "qualityStatus": "unreviewed"
@@ -193,7 +193,7 @@
       "title": "確率・条件付き確率・期待値・ベイズ",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-1-2"
       ],
       "linkedQuizId": "U-01-3",
       "qualityStatus": "unreviewed"
@@ -204,7 +204,7 @@
       "title": "応用数学：確率分布・統計的推論",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-1-2"
       ],
       "linkedQuizId": "U-01-X02",
       "qualityStatus": "unreviewed"
@@ -215,7 +215,7 @@
       "title": "統計分析の方法と尺度",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-1-2"
       ],
       "linkedQuizId": "U-01-Y02",
       "qualityStatus": "unreviewed"
@@ -226,7 +226,7 @@
       "title": "線形代数・数値解析・最適化",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-1-2"
       ],
       "linkedQuizId": "U-01-X03",
       "qualityStatus": "unreviewed"
@@ -237,7 +237,7 @@
       "title": "連立方程式・数値計算・最適化",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-1-2"
       ],
       "linkedQuizId": "U-01-Y03",
       "qualityStatus": "unreviewed"
@@ -248,7 +248,7 @@
       "title": "待ち行列・数値解析・グラフ",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-1-2"
       ],
       "linkedQuizId": "U-01-5",
       "qualityStatus": "unreviewed"
@@ -259,7 +259,7 @@
       "title": "待ち行列：平均待ち時間の逆算",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-1-2"
       ],
       "linkedQuizId": "U-01-Z02",
       "qualityStatus": "unreviewed"
@@ -270,8 +270,8 @@
       "title": "情報量・符号化・誤り制御",
       "legacyRevision": true,
       "coverageCandidates": [
-        3,
-        1
+        "legacy-1-3",
+        "legacy-8-1"
       ],
       "linkedQuizId": "U-01-4",
       "qualityStatus": "unreviewed"
@@ -282,7 +282,7 @@
       "title": "情報理論：文字コード・形式言語・計算可能性",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-1-3"
       ],
       "linkedQuizId": "U-01-X04",
       "qualityStatus": "unreviewed"
@@ -293,7 +293,7 @@
       "title": "CRC：生成多項式と排他的論理和",
       "legacyRevision": null,
       "coverageCandidates": [
-        4
+        "legacy-1-4"
       ],
       "linkedQuizId": "U-01-Z04",
       "qualityStatus": "unreviewed"
@@ -304,8 +304,8 @@
       "title": "通信理論：変調・多重化・誤り制御",
       "legacyRevision": null,
       "coverageCandidates": [
-        4,
-        2
+        "legacy-1-4",
+        "legacy-10-2"
       ],
       "linkedQuizId": "U-01-X05",
       "qualityStatus": "unreviewed"
@@ -316,8 +316,8 @@
       "title": "通信の変復調・信号同期・誤り訂正",
       "legacyRevision": null,
       "coverageCandidates": [
-        4,
-        2
+        "legacy-1-4",
+        "legacy-10-2"
       ],
       "linkedQuizId": "U-01-Y07",
       "qualityStatus": "unreviewed"
@@ -328,7 +328,7 @@
       "title": "文字同期・フレーム同期",
       "legacyRevision": true,
       "coverageCandidates": [
-        4
+        "legacy-1-4"
       ],
       "linkedQuizId": "U-01-C02",
       "qualityStatus": "unreviewed"
@@ -339,7 +339,7 @@
       "title": "信号処理・計測・制御",
       "legacyRevision": null,
       "coverageCandidates": [
-        5
+        "legacy-1-5"
       ],
       "linkedQuizId": "U-01-X06",
       "qualityStatus": "unreviewed"
@@ -350,8 +350,8 @@
       "title": "信号処理・センサ・測位",
       "legacyRevision": null,
       "coverageCandidates": [
-        5,
-        1
+        "legacy-1-5",
+        "legacy-6-1"
       ],
       "linkedQuizId": "U-01-Y08",
       "qualityStatus": "unreviewed"
@@ -362,8 +362,8 @@
       "title": "回転センサ・タイマ・周波数の計算",
       "legacyRevision": null,
       "coverageCandidates": [
-        5,
-        1
+        "legacy-1-5",
+        "legacy-6-1"
       ],
       "linkedQuizId": "U-01-Z05",
       "qualityStatus": "unreviewed"
@@ -374,7 +374,7 @@
       "title": "人工知能：機械学習と評価",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-1-3"
       ],
       "linkedQuizId": "U-01-X07",
       "qualityStatus": "unreviewed"
@@ -385,7 +385,7 @@
       "title": "機械学習の検証・強化学習",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-1-3"
       ],
       "linkedQuizId": "U-01-Y05",
       "qualityStatus": "unreviewed"
@@ -396,7 +396,7 @@
       "title": "混同行列・ROC曲線：分母を見分ける",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-1-3"
       ],
       "linkedQuizId": "U-01-Z03",
       "qualityStatus": "unreviewed"
@@ -407,7 +407,7 @@
       "title": "深層学習・生成AIの仕組み",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-1-3"
       ],
       "linkedQuizId": "U-01-X08",
       "qualityStatus": "unreviewed"
@@ -418,7 +418,7 @@
       "title": "深層学習・生成AIの学習と圧縮",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-1-3"
       ],
       "linkedQuizId": "U-01-Y06",
       "qualityStatus": "unreviewed"
@@ -429,7 +429,7 @@
       "title": "知識工学・基盤モデル・自己注意",
       "legacyRevision": true,
       "coverageCandidates": [
-        3
+        "legacy-1-3"
       ],
       "linkedQuizId": "U-01-C01",
       "qualityStatus": "unreviewed"
@@ -440,8 +440,8 @@
       "title": "計算量と漸近評価",
       "legacyRevision": true,
       "coverageCandidates": [
-        3,
-        2
+        "legacy-1-3",
+        "legacy-2-2"
       ],
       "linkedQuizId": "U-02-1",
       "qualityStatus": "unreviewed"
@@ -452,7 +452,7 @@
       "title": "データ構造と探索",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-2-1"
       ],
       "linkedQuizId": "U-02-2",
       "qualityStatus": "unreviewed"
@@ -463,7 +463,7 @@
       "title": "配列・連結リスト・木の操作",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-2-1"
       ],
       "linkedQuizId": "U-02-Y01",
       "qualityStatus": "unreviewed"
@@ -474,7 +474,7 @@
       "title": "ハッシュ衝突とシノニム",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-2-1"
       ],
       "linkedQuizId": "U-02-C01",
       "qualityStatus": "unreviewed"
@@ -485,7 +485,7 @@
       "title": "ブロック探索と平均比較回数",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-2-2"
       ],
       "linkedQuizId": "U-02-Z01",
       "qualityStatus": "unreviewed"
@@ -496,7 +496,7 @@
       "title": "整列・再帰・動的計画法",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-2-2"
       ],
       "linkedQuizId": "U-02-3",
       "qualityStatus": "unreviewed"
@@ -507,8 +507,8 @@
       "title": "探索・整列・グラフアルゴリズム",
       "legacyRevision": true,
       "coverageCandidates": [
-        4,
-        2
+        "legacy-1-4",
+        "legacy-2-2"
       ],
       "linkedQuizId": "U-02-X01",
       "qualityStatus": "unreviewed"
@@ -519,7 +519,7 @@
       "title": "文字列照合・グラフ・ファイル処理",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-2-2"
       ],
       "linkedQuizId": "U-02-Y02",
       "qualityStatus": "unreviewed"
@@ -530,7 +530,7 @@
       "title": "近似・確率・遺伝的アルゴリズム",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-2-2"
       ],
       "linkedQuizId": "U-02-Y03",
       "qualityStatus": "unreviewed"
@@ -541,8 +541,8 @@
       "title": "擬似言語・トレース・境界値",
       "legacyRevision": true,
       "coverageCandidates": [
-        2,
-        3
+        "legacy-2-2",
+        "legacy-2-3"
       ],
       "linkedQuizId": "U-02-4",
       "qualityStatus": "unreviewed"
@@ -553,7 +553,7 @@
       "title": "プログラム設計・オブジェクト指向",
       "legacyRevision": true,
       "coverageCandidates": [
-        3
+        "legacy-2-3"
       ],
       "linkedQuizId": "U-02-5",
       "qualityStatus": "unreviewed"
@@ -564,9 +564,9 @@
       "title": "プログラム言語・翻訳・データ記述",
       "legacyRevision": true,
       "coverageCandidates": [
-        3,
-        4,
-        5
+        "legacy-1-3",
+        "legacy-2-4",
+        "legacy-2-5"
       ],
       "linkedQuizId": "U-02-X02",
       "qualityStatus": "unreviewed"
@@ -577,8 +577,8 @@
       "title": "プログラムの構造・型・Web開発",
       "legacyRevision": true,
       "coverageCandidates": [
-        3,
-        4
+        "legacy-2-3",
+        "legacy-2-4"
       ],
       "linkedQuizId": "U-02-Y04",
       "qualityStatus": "unreviewed"
@@ -589,8 +589,8 @@
       "title": "言語の種類・共通言語基盤・実行",
       "legacyRevision": true,
       "coverageCandidates": [
-        3,
-        4
+        "legacy-2-3",
+        "legacy-2-4"
       ],
       "linkedQuizId": "U-02-Y05",
       "qualityStatus": "unreviewed"
@@ -601,7 +601,7 @@
       "title": "Scala・静的型付け・関数型とオブジェクト指向",
       "legacyRevision": true,
       "coverageCandidates": [
-        4
+        "legacy-2-4"
       ],
       "linkedQuizId": "U-02-Z02",
       "qualityStatus": "unreviewed"
@@ -612,7 +612,7 @@
       "title": "マークアップ・XML解析・設計記述",
       "legacyRevision": true,
       "coverageCandidates": [
-        5
+        "legacy-2-5"
       ],
       "linkedQuizId": "U-02-Y06",
       "qualityStatus": "unreviewed"
@@ -623,7 +623,7 @@
       "title": "CPU・命令実行・性能指標",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-3-1"
       ],
       "linkedQuizId": "U-03-1",
       "qualityStatus": "unreviewed"
@@ -634,7 +634,7 @@
       "title": "コンピュータの種類・演算装置・命令の内部構造",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-3-1"
       ],
       "linkedQuizId": "U-03-Y01",
       "qualityStatus": "unreviewed"
@@ -645,7 +645,7 @@
       "title": "アドレス指定・割込み・マイクロプログラム",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-3-1"
       ],
       "linkedQuizId": "U-03-Y02",
       "qualityStatus": "unreviewed"
@@ -656,8 +656,8 @@
       "title": "プロセッサ方式・キャッシュ書込み",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-3-1",
+        "legacy-3-2"
       ],
       "linkedQuizId": "U-03-X01",
       "qualityStatus": "unreviewed"
@@ -668,7 +668,7 @@
       "title": "並列処理・パイプライン・性能の限界",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-3-1"
       ],
       "linkedQuizId": "U-03-Y03",
       "qualityStatus": "unreviewed"
@@ -679,8 +679,8 @@
       "title": "積和演算器と並列演算装置",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        1
+        "legacy-3-1",
+        "legacy-4-1"
       ],
       "linkedQuizId": "U-03-C01",
       "qualityStatus": "unreviewed"
@@ -691,8 +691,8 @@
       "title": "高性能計算：ノード・コア・FLOPS",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        1
+        "legacy-3-1",
+        "legacy-4-1"
       ],
       "linkedQuizId": "U-03-Z02",
       "qualityStatus": "unreviewed"
@@ -703,7 +703,7 @@
       "title": "キャッシュ・主記憶・仮想記憶",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-3-2"
       ],
       "linkedQuizId": "U-03-2",
       "qualityStatus": "unreviewed"
@@ -714,7 +714,7 @@
       "title": "半導体メモリ・記憶形式・アクセス性能",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-3-2"
       ],
       "linkedQuizId": "U-03-Y04",
       "qualityStatus": "unreviewed"
@@ -725,7 +725,7 @@
       "title": "キャッシュ置換：FIFO・LRU・LFU",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-3-2"
       ],
       "linkedQuizId": "U-03-Z03",
       "qualityStatus": "unreviewed"
@@ -736,9 +736,9 @@
       "title": "ディスク・RAID・記憶装置",
       "legacyRevision": true,
       "coverageCandidates": [
-        2,
-        5,
-        1
+        "legacy-3-2",
+        "legacy-3-5",
+        "legacy-4-1"
       ],
       "linkedQuizId": "U-03-3",
       "qualityStatus": "unreviewed"
@@ -749,8 +749,8 @@
       "title": "補助記憶装置・媒体とアクセス時間",
       "legacyRevision": true,
       "coverageCandidates": [
-        2,
-        5
+        "legacy-3-2",
+        "legacy-3-5"
       ],
       "linkedQuizId": "U-03-Y08",
       "qualityStatus": "unreviewed"
@@ -761,8 +761,8 @@
       "title": "フレームバッファと共有メモリ方式",
       "legacyRevision": true,
       "coverageCandidates": [
-        2,
-        5
+        "legacy-3-2",
+        "legacy-3-5"
       ],
       "linkedQuizId": "U-03-Z01",
       "qualityStatus": "unreviewed"
@@ -773,9 +773,9 @@
       "title": "割込み・入出力・バス",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        3,
-        4
+        "legacy-3-1",
+        "legacy-3-3",
+        "legacy-3-4"
       ],
       "linkedQuizId": "U-03-4",
       "qualityStatus": "unreviewed"
@@ -786,9 +786,9 @@
       "title": "バス・入出力デバイスと装置",
       "legacyRevision": true,
       "coverageCandidates": [
-        3,
-        4,
-        5
+        "legacy-3-3",
+        "legacy-3-4",
+        "legacy-3-5"
       ],
       "linkedQuizId": "U-03-X02",
       "qualityStatus": "unreviewed"
@@ -799,7 +799,7 @@
       "title": "バスの構造・調停・転送規格",
       "legacyRevision": true,
       "coverageCandidates": [
-        3
+        "legacy-3-3"
       ],
       "linkedQuizId": "U-03-Y05",
       "qualityStatus": "unreviewed"
@@ -810,7 +810,7 @@
       "title": "入出力インタフェース・接続形態・ドライバ",
       "legacyRevision": true,
       "coverageCandidates": [
-        4
+        "legacy-3-4"
       ],
       "linkedQuizId": "U-03-Y06",
       "qualityStatus": "unreviewed"
@@ -821,7 +821,7 @@
       "title": "入力・表示・印刷装置の原理",
       "legacyRevision": true,
       "coverageCandidates": [
-        5
+        "legacy-3-5"
       ],
       "linkedQuizId": "U-03-Y07",
       "qualityStatus": "unreviewed"
@@ -832,8 +832,8 @@
       "title": "システム方式・分散処理・仮想化",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-4-1",
+        "legacy-4-2"
       ],
       "linkedQuizId": "U-04-X01",
       "qualityStatus": "unreviewed"
@@ -844,7 +844,7 @@
       "title": "分散システム・仮想化・クラウドの設計",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-4-1"
       ],
       "linkedQuizId": "U-04-Y01",
       "qualityStatus": "unreviewed"
@@ -855,7 +855,7 @@
       "title": "ストレージネットワーク・RAID・障害時の継続",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-4-1"
       ],
       "linkedQuizId": "U-04-Y02",
       "qualityStatus": "unreviewed"
@@ -866,7 +866,7 @@
       "title": "性能指標とボトルネック",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-4-2"
       ],
       "linkedQuizId": "U-04-1",
       "qualityStatus": "unreviewed"
@@ -877,8 +877,8 @@
       "title": "直列・並列・Amdahlの法則",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-3-1",
+        "legacy-4-2"
       ],
       "linkedQuizId": "U-04-2",
       "qualityStatus": "unreviewed"
@@ -889,8 +889,8 @@
       "title": "可用性・直列並列冗長化・信頼性",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-4-1",
+        "legacy-4-2"
       ],
       "linkedQuizId": "U-04-3",
       "qualityStatus": "unreviewed"
@@ -901,9 +901,9 @@
       "title": "バックアップ・復旧目標・容量設計",
       "legacyRevision": true,
       "coverageCandidates": [
-        2,
-        3,
-        2
+        "legacy-4-2",
+        "legacy-5-3",
+        "legacy-11-2"
       ],
       "linkedQuizId": "U-04-4",
       "qualityStatus": "unreviewed"
@@ -914,7 +914,7 @@
       "title": "性能評価・容量計画・信頼性と経済性",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-4-2"
       ],
       "linkedQuizId": "U-04-Y03",
       "qualityStatus": "unreviewed"
@@ -925,7 +925,7 @@
       "title": "OSの構成・起動・ジョブと特権",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-5-1"
       ],
       "linkedQuizId": "U-05-Y01",
       "qualityStatus": "unreviewed"
@@ -936,7 +936,7 @@
       "title": "プロセス・スレッド・スケジューリング",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-5-1"
       ],
       "linkedQuizId": "U-05-1",
       "qualityStatus": "unreviewed"
@@ -947,7 +947,7 @@
       "title": "タスクの優先順位・記憶領域の管理",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-5-1"
       ],
       "linkedQuizId": "U-05-Y02",
       "qualityStatus": "unreviewed"
@@ -958,7 +958,7 @@
       "title": "処理時間順スケジューリングとターンアラウンド",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-5-1"
       ],
       "linkedQuizId": "U-05-Z02",
       "qualityStatus": "unreviewed"
@@ -969,7 +969,7 @@
       "title": "排他制御・デッドロック・同期",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-5-1"
       ],
       "linkedQuizId": "U-05-2",
       "qualityStatus": "unreviewed"
@@ -980,9 +980,9 @@
       "title": "セマフォ・スレッドセーフ・競合状態",
       "legacyRevision": true,
       "coverageCandidates": [
-        3,
-        1,
-        1
+        "legacy-2-3",
+        "legacy-5-1",
+        "legacy-6-1"
       ],
       "linkedQuizId": "U-05-Z03",
       "qualityStatus": "unreviewed"
@@ -993,8 +993,8 @@
       "title": "仮想記憶・ページ置換・ファイル",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        3
+        "legacy-5-1",
+        "legacy-5-3"
       ],
       "linkedQuizId": "U-05-3",
       "qualityStatus": "unreviewed"
@@ -1005,8 +1005,8 @@
       "title": "空きメモリ領域の割当てと断片化",
       "legacyRevision": true,
       "coverageCandidates": [
-        2,
-        1
+        "legacy-2-2",
+        "legacy-5-1"
       ],
       "linkedQuizId": "U-05-Z01",
       "qualityStatus": "unreviewed"
@@ -1017,8 +1017,8 @@
       "title": "ファイルシステム・ファイル編成と検索",
       "legacyRevision": true,
       "coverageCandidates": [
-        3,
-        2
+        "legacy-5-3",
+        "legacy-9-2"
       ],
       "linkedQuizId": "U-05-Y05",
       "qualityStatus": "unreviewed"
@@ -1029,7 +1029,7 @@
       "title": "OSの入出力・利用者管理・障害回復",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-5-1"
       ],
       "linkedQuizId": "U-05-Y03",
       "qualityStatus": "unreviewed"
@@ -1040,7 +1040,7 @@
       "title": "OSの保護・資源制限",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-5-1"
       ],
       "linkedQuizId": "U-05-C01",
       "qualityStatus": "unreviewed"
@@ -1051,9 +1051,9 @@
       "title": "システムソフトウェア・言語処理・ライセンス",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        4,
-        5
+        "legacy-5-1",
+        "legacy-5-4",
+        "legacy-5-5"
       ],
       "linkedQuizId": "U-05-4",
       "qualityStatus": "unreviewed"
@@ -1064,10 +1064,10 @@
       "title": "ミドルウェア・ファイル・開発環境",
       "legacyRevision": true,
       "coverageCandidates": [
-        2,
-        3,
-        4,
-        5
+        "legacy-5-2",
+        "legacy-5-3",
+        "legacy-5-4",
+        "legacy-5-5"
       ],
       "linkedQuizId": "U-05-X01",
       "qualityStatus": "unreviewed"
@@ -1078,7 +1078,7 @@
       "title": "シェル・API・ライブラリ・部品化",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-5-2"
       ],
       "linkedQuizId": "U-05-Y04",
       "qualityStatus": "unreviewed"
@@ -1089,7 +1089,7 @@
       "title": "開発支援ツール・翻訳・デバッグ",
       "legacyRevision": true,
       "coverageCandidates": [
-        4
+        "legacy-5-4"
       ],
       "linkedQuizId": "U-05-Y06",
       "qualityStatus": "unreviewed"
@@ -1100,7 +1100,7 @@
       "title": "OSSのライセンスと用途別ツール",
       "legacyRevision": true,
       "coverageCandidates": [
-        5
+        "legacy-5-5"
       ],
       "linkedQuizId": "U-05-Y07",
       "qualityStatus": "unreviewed"
@@ -1111,9 +1111,9 @@
       "title": "ディジタル回路・半導体・制御",
       "legacyRevision": true,
       "coverageCandidates": [
-        5,
-        1,
-        1
+        "legacy-1-5",
+        "legacy-3-1",
+        "legacy-6-1"
       ],
       "linkedQuizId": "U-06-1",
       "qualityStatus": "unreviewed"
@@ -1124,9 +1124,9 @@
       "title": "回路・半導体・組込みハードウェア",
       "legacyRevision": true,
       "coverageCandidates": [
-        5,
-        5,
-        1
+        "legacy-1-5",
+        "legacy-3-5",
+        "legacy-6-1"
       ],
       "linkedQuizId": "U-06-X01",
       "qualityStatus": "unreviewed"
@@ -1137,7 +1137,7 @@
       "title": "電子部品・論理回路・タイミング設計",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-6-1"
       ],
       "linkedQuizId": "U-06-Y01",
       "qualityStatus": "unreviewed"
@@ -1148,7 +1148,7 @@
       "title": "論理回路・エッジ検出・波形",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-6-1"
       ],
       "linkedQuizId": "U-06-Z02",
       "qualityStatus": "unreviewed"
@@ -1159,7 +1159,7 @@
       "title": "リアルタイムOS・スケジューリング",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-6-1"
       ],
       "linkedQuizId": "U-06-2",
       "qualityStatus": "unreviewed"
@@ -1170,7 +1170,7 @@
       "title": "ハードウェアタイマ・分周・割込み",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-6-1"
       ],
       "linkedQuizId": "U-06-Z03",
       "qualityStatus": "unreviewed"
@@ -1181,8 +1181,8 @@
       "title": "通信・電力・信頼性",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        1
+        "legacy-4-1",
+        "legacy-6-1"
       ],
       "linkedQuizId": "U-06-3",
       "qualityStatus": "unreviewed"
@@ -1193,7 +1193,7 @@
       "title": "消費電力の計算・低電力回路設計",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-6-1"
       ],
       "linkedQuizId": "U-06-Y02",
       "qualityStatus": "unreviewed"
@@ -1204,7 +1204,7 @@
       "title": "直列回路・LEDの電力と抵抗",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-6-1"
       ],
       "linkedQuizId": "U-06-Z01",
       "qualityStatus": "unreviewed"
@@ -1215,7 +1215,7 @@
       "title": "UX・ユーザビリティ・設計プロセス",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-7-2"
       ],
       "linkedQuizId": "U-07-1",
       "qualityStatus": "unreviewed"
@@ -1226,8 +1226,8 @@
       "title": "ユーザーインタフェース技術と評価",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-7-1",
+        "legacy-7-2"
       ],
       "linkedQuizId": "U-07-X01",
       "qualityStatus": "unreviewed"
@@ -1238,7 +1238,7 @@
       "title": "体験設計・情報デザイン・評価法",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-7-2"
       ],
       "linkedQuizId": "U-07-Y02",
       "qualityStatus": "unreviewed"
@@ -1249,8 +1249,8 @@
       "title": "情報設計・操作の一貫性",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-7-1",
+        "legacy-7-2"
       ],
       "linkedQuizId": "U-07-2",
       "qualityStatus": "unreviewed"
@@ -1261,7 +1261,7 @@
       "title": "情報アーキテクチャと操作部品",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-7-1"
       ],
       "linkedQuizId": "U-07-Y01",
       "qualityStatus": "unreviewed"
@@ -1272,7 +1272,7 @@
       "title": "メニュー部品の使い分け",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-7-1"
       ],
       "linkedQuizId": "U-07-Z01",
       "qualityStatus": "unreviewed"
@@ -1283,7 +1283,7 @@
       "title": "入力検査・帳票・識別コードの設計",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-7-2"
       ],
       "linkedQuizId": "U-07-Y03",
       "qualityStatus": "unreviewed"
@@ -1294,8 +1294,8 @@
       "title": "非言語インタフェース・ハイパーメディア",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-7-1",
+        "legacy-8-2"
       ],
       "linkedQuizId": "U-07-C01",
       "qualityStatus": "unreviewed"
@@ -1306,7 +1306,7 @@
       "title": "アクセシビリティ・国際化",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-7-2"
       ],
       "linkedQuizId": "U-07-3",
       "qualityStatus": "unreviewed"
@@ -1317,9 +1317,9 @@
       "title": "画像の解像度・色と容量",
       "legacyRevision": true,
       "coverageCandidates": [
-        5,
-        1,
-        2
+        "legacy-3-5",
+        "legacy-8-1",
+        "legacy-8-2"
       ],
       "linkedQuizId": "U-08-1",
       "qualityStatus": "unreviewed"
@@ -1330,7 +1330,7 @@
       "title": "色・画像編集・3次元描画",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-8-2"
       ],
       "linkedQuizId": "U-08-Y02",
       "qualityStatus": "unreviewed"
@@ -1341,7 +1341,7 @@
       "title": "音声の標本化と量子化",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-8-1"
       ],
       "linkedQuizId": "U-08-2",
       "qualityStatus": "unreviewed"
@@ -1352,7 +1352,7 @@
       "title": "標本化定理・サンプリング周期の上限",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-8-1"
       ],
       "linkedQuizId": "U-08-Z01",
       "qualityStatus": "unreviewed"
@@ -1363,7 +1363,7 @@
       "title": "動画・圧縮・ストリーミング",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-8-1"
       ],
       "linkedQuizId": "U-08-3",
       "qualityStatus": "unreviewed"
@@ -1374,8 +1374,8 @@
       "title": "画像・音声・動画形式とマルチメディア応用",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-8-1",
+        "legacy-8-2"
       ],
       "linkedQuizId": "U-08-X01",
       "qualityStatus": "unreviewed"
@@ -1386,7 +1386,7 @@
       "title": "メディアのファイル形式・圧縮・編集",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-8-1"
       ],
       "linkedQuizId": "U-08-Y01",
       "qualityStatus": "unreviewed"
@@ -1397,7 +1397,7 @@
       "title": "3層スキーマとデータベース方式の選択",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-9-1"
       ],
       "linkedQuizId": "U-09-Y01",
       "qualityStatus": "unreviewed"
@@ -1408,7 +1408,7 @@
       "title": "関係モデル・主キー・外部キー・正規化",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-9-2"
       ],
       "linkedQuizId": "U-09-1",
       "qualityStatus": "unreviewed"
@@ -1419,8 +1419,8 @@
       "title": "関係代数とデータベースの方式",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        3
+        "legacy-9-1",
+        "legacy-9-3"
       ],
       "linkedQuizId": "U-09-X01",
       "qualityStatus": "unreviewed"
@@ -1431,7 +1431,7 @@
       "title": "データ分析・制約・物理設計",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-9-2"
       ],
       "linkedQuizId": "U-09-Y02",
       "qualityStatus": "unreviewed"
@@ -1442,8 +1442,8 @@
       "title": "SQL・結合・集計・NULL",
       "legacyRevision": true,
       "coverageCandidates": [
-        5,
-        3
+        "legacy-2-5",
+        "legacy-9-3"
       ],
       "linkedQuizId": "U-09-2",
       "qualityStatus": "unreviewed"
@@ -1454,7 +1454,7 @@
       "title": "SQLの条件・副問合せ・集合演算",
       "legacyRevision": true,
       "coverageCandidates": [
-        3
+        "legacy-9-3"
       ],
       "linkedQuizId": "U-09-Y03",
       "qualityStatus": "unreviewed"
@@ -1465,7 +1465,7 @@
       "title": "SQLの定義・更新・ウィンドウ関数",
       "legacyRevision": true,
       "coverageCandidates": [
-        3
+        "legacy-9-3"
       ],
       "linkedQuizId": "U-09-Y04",
       "qualityStatus": "unreviewed"
@@ -1476,8 +1476,8 @@
       "title": "索引・実行計画・性能設計",
       "legacyRevision": true,
       "coverageCandidates": [
-        2,
-        4
+        "legacy-9-2",
+        "legacy-9-4"
       ],
       "linkedQuizId": "U-09-4",
       "qualityStatus": "unreviewed"
@@ -1488,7 +1488,7 @@
       "title": "索引の使い分けとビュー",
       "legacyRevision": true,
       "coverageCandidates": [
-        3
+        "legacy-9-3"
       ],
       "linkedQuizId": "U-09-Z02",
       "qualityStatus": "unreviewed"
@@ -1499,8 +1499,8 @@
       "title": "全文検索・転置インデックス",
       "legacyRevision": true,
       "coverageCandidates": [
-        3,
-        5
+        "legacy-9-3",
+        "legacy-9-5"
       ],
       "linkedQuizId": "U-09-C01",
       "qualityStatus": "unreviewed"
@@ -1511,8 +1511,8 @@
       "title": "トランザクション・ACID・隔離レベル",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        4
+        "legacy-9-1",
+        "legacy-9-4"
       ],
       "linkedQuizId": "U-09-3",
       "qualityStatus": "unreviewed"
@@ -1523,8 +1523,8 @@
       "title": "ロックと分散取引の整合性",
       "legacyRevision": true,
       "coverageCandidates": [
-        4,
-        5
+        "legacy-9-4",
+        "legacy-9-5"
       ],
       "linkedQuizId": "U-09-Y05",
       "qualityStatus": "unreviewed"
@@ -1535,8 +1535,8 @@
       "title": "ログによる復旧・索引・アクセス権",
       "legacyRevision": true,
       "coverageCandidates": [
-        4,
-        5
+        "legacy-9-4",
+        "legacy-11-5"
       ],
       "linkedQuizId": "U-09-Y06",
       "qualityStatus": "unreviewed"
@@ -1547,7 +1547,7 @@
       "title": "MVCC・ロック・ログの役割",
       "legacyRevision": true,
       "coverageCandidates": [
-        4
+        "legacy-9-4"
       ],
       "linkedQuizId": "U-09-Z03",
       "qualityStatus": "unreviewed"
@@ -1558,8 +1558,8 @@
       "title": "障害回復・レプリケーション・NoSQL",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        4
+        "legacy-9-1",
+        "legacy-9-4"
       ],
       "linkedQuizId": "U-09-5",
       "qualityStatus": "unreviewed"
@@ -1570,7 +1570,7 @@
       "title": "データウェアハウス・分散データベース",
       "legacyRevision": true,
       "coverageCandidates": [
-        5
+        "legacy-9-5"
       ],
       "linkedQuizId": "U-09-X02",
       "qualityStatus": "unreviewed"
@@ -1581,7 +1581,7 @@
       "title": "分散DB：BASE・結果整合性・CAP",
       "legacyRevision": true,
       "coverageCandidates": [
-        5
+        "legacy-9-5"
       ],
       "linkedQuizId": "U-09-Z01",
       "qualityStatus": "unreviewed"
@@ -1592,7 +1592,7 @@
       "title": "分散DB・データ基盤・メタデータ管理",
       "legacyRevision": true,
       "coverageCandidates": [
-        5
+        "legacy-9-5"
       ],
       "linkedQuizId": "U-09-Y07",
       "qualityStatus": "unreviewed"
@@ -1603,9 +1603,9 @@
       "title": "TCP/IPの階層とカプセル化",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        2,
-        3
+        "legacy-5-1",
+        "legacy-10-2",
+        "legacy-10-3"
       ],
       "linkedQuizId": "U-10-1",
       "qualityStatus": "unreviewed"
@@ -1616,9 +1616,9 @@
       "title": "ネットワーク方式・通信制御",
       "legacyRevision": true,
       "coverageCandidates": [
-        4,
-        1,
-        2
+        "legacy-1-4",
+        "legacy-10-1",
+        "legacy-10-2"
       ],
       "linkedQuizId": "U-10-X01",
       "qualityStatus": "unreviewed"
@@ -1629,7 +1629,7 @@
       "title": "回線・無線LAN・トラフィック計算",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-10-1"
       ],
       "linkedQuizId": "U-10-Y01",
       "qualityStatus": "unreviewed"
@@ -1640,7 +1640,7 @@
       "title": "スイッチ・VLAN・無線・負荷分散",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-10-1"
       ],
       "linkedQuizId": "U-10-4",
       "qualityStatus": "unreviewed"
@@ -1651,7 +1651,7 @@
       "title": "ネットワーク構成・転送制御・ループ防止",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-10-2"
       ],
       "linkedQuizId": "U-10-Y02",
       "qualityStatus": "unreviewed"
@@ -1662,8 +1662,8 @@
       "title": "IPアドレス・サブネット・経路選択",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        3
+        "legacy-10-1",
+        "legacy-10-3"
       ],
       "linkedQuizId": "U-10-2",
       "qualityStatus": "unreviewed"
@@ -1674,7 +1674,7 @@
       "title": "経路制御・LAN規格・分散オブジェクト",
       "legacyRevision": true,
       "coverageCandidates": [
-        3
+        "legacy-10-3"
       ],
       "linkedQuizId": "U-10-Y04",
       "qualityStatus": "unreviewed"
@@ -1685,8 +1685,8 @@
       "title": "TCPの通信手順・ポート・IPアドレスの補足",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        3
+        "legacy-10-1",
+        "legacy-10-3"
       ],
       "linkedQuizId": "U-10-Y03",
       "qualityStatus": "unreviewed"
@@ -1697,7 +1697,7 @@
       "title": "TCP・UDPヘッダとポートの状態",
       "legacyRevision": true,
       "coverageCandidates": [
-        3
+        "legacy-10-3"
       ],
       "linkedQuizId": "U-10-Z02",
       "qualityStatus": "unreviewed"
@@ -1708,9 +1708,9 @@
       "title": "DNS・DHCP・HTTP・TLS",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        3,
-        5
+        "legacy-4-1",
+        "legacy-10-3",
+        "legacy-10-5"
       ],
       "linkedQuizId": "U-10-3",
       "qualityStatus": "unreviewed"
@@ -1721,7 +1721,7 @@
       "title": "電子メール・Web・ファイル転送の仕組み",
       "legacyRevision": true,
       "coverageCandidates": [
-        5
+        "legacy-10-5"
       ],
       "linkedQuizId": "U-10-Y06",
       "qualityStatus": "unreviewed"
@@ -1732,7 +1732,7 @@
       "title": "ネットワークOS・MHTML",
       "legacyRevision": true,
       "coverageCandidates": [
-        5
+        "legacy-10-5"
       ],
       "linkedQuizId": "U-10-C01",
       "qualityStatus": "unreviewed"
@@ -1743,9 +1743,9 @@
       "title": "通信プロトコル・管理・ネットワーク応用",
       "legacyRevision": true,
       "coverageCandidates": [
-        3,
-        4,
-        5
+        "legacy-10-3",
+        "legacy-10-4",
+        "legacy-10-5"
       ],
       "linkedQuizId": "U-10-X02",
       "qualityStatus": "unreviewed"
@@ -1756,9 +1756,9 @@
       "title": "通信性能・障害切分け・VPN",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        4,
-        5
+        "legacy-10-1",
+        "legacy-10-4",
+        "legacy-10-5"
       ],
       "linkedQuizId": "U-10-5",
       "qualityStatus": "unreviewed"
@@ -1769,7 +1769,7 @@
       "title": "パケット送信時間・ビット誤り率",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-10-2"
       ],
       "linkedQuizId": "U-10-Z01",
       "qualityStatus": "unreviewed"
@@ -1780,7 +1780,7 @@
       "title": "ネットワーク監視・SNMP・仮想ネットワーク",
       "legacyRevision": true,
       "coverageCandidates": [
-        4
+        "legacy-10-4"
       ],
       "linkedQuizId": "U-10-Y05",
       "qualityStatus": "unreviewed"
@@ -1791,8 +1791,8 @@
       "title": "通信サービス・携帯網・IoT通信",
       "legacyRevision": true,
       "coverageCandidates": [
-        5,
-        3
+        "legacy-10-5",
+        "legacy-21-3"
       ],
       "linkedQuizId": "U-10-Y07",
       "qualityStatus": "unreviewed"
@@ -1803,8 +1803,8 @@
       "title": "情報資産・リスク・管理策",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-11-1",
+        "legacy-11-2"
       ],
       "linkedQuizId": "U-11-1",
       "qualityStatus": "unreviewed"
@@ -1815,7 +1815,7 @@
       "title": "情報セキュリティのリスク分析・規程・継続",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-11-2"
       ],
       "linkedQuizId": "U-11-Y05",
       "qualityStatus": "unreviewed"
@@ -1826,7 +1826,7 @@
       "title": "情報資産のリスク評価・年間予想損失額",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-11-2"
       ],
       "linkedQuizId": "U-11-Z03",
       "qualityStatus": "unreviewed"
@@ -1837,7 +1837,7 @@
       "title": "リスク源・リスク選好・資金管理",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-11-2"
       ],
       "linkedQuizId": "U-11-C01",
       "qualityStatus": "unreviewed"
@@ -1848,7 +1848,7 @@
       "title": "ISMS・セキュリティ組織・基準",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-11-2"
       ],
       "linkedQuizId": "U-11-Y06",
       "qualityStatus": "unreviewed"
@@ -1859,7 +1859,7 @@
       "title": "セキュリティ規程・ISMS・継続運用",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-11-2"
       ],
       "linkedQuizId": "U-11-Z04",
       "qualityStatus": "unreviewed"
@@ -1870,8 +1870,8 @@
       "title": "セキュリティ管理と技術評価",
       "legacyRevision": true,
       "coverageCandidates": [
-        2,
-        3
+        "legacy-11-2",
+        "legacy-11-3"
       ],
       "linkedQuizId": "U-11-X01",
       "qualityStatus": "unreviewed"
@@ -1882,7 +1882,7 @@
       "title": "脆弱性識別・製品の評価と認証",
       "legacyRevision": true,
       "coverageCandidates": [
-        3
+        "legacy-11-3"
       ],
       "linkedQuizId": "U-11-Y07",
       "qualityStatus": "unreviewed"
@@ -1893,7 +1893,7 @@
       "title": "セキュリティ技術評価・認証・脆弱性の識別",
       "legacyRevision": true,
       "coverageCandidates": [
-        3
+        "legacy-11-3"
       ],
       "linkedQuizId": "U-11-Z05",
       "qualityStatus": "unreviewed"
@@ -1904,9 +1904,9 @@
       "title": "暗号・ハッシュ・署名・公開鍵基盤",
       "legacyRevision": true,
       "coverageCandidates": [
-        4,
-        1,
-        5
+        "legacy-1-4",
+        "legacy-11-1",
+        "legacy-11-5"
       ],
       "linkedQuizId": "U-11-2",
       "qualityStatus": "unreviewed"
@@ -1917,7 +1917,7 @@
       "title": "暗号方式・鍵交換・ハッシュの安全性",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-11-1"
       ],
       "linkedQuizId": "U-11-Y03",
       "qualityStatus": "unreviewed"
@@ -1928,10 +1928,10 @@
       "title": "認証・認可・アクセス制御",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        1,
-        4,
-        5
+        "legacy-5-1",
+        "legacy-11-1",
+        "legacy-11-4",
+        "legacy-11-5"
       ],
       "linkedQuizId": "U-11-3",
       "qualityStatus": "unreviewed"
@@ -1942,7 +1942,7 @@
       "title": "本人確認・認証連携・証明書",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-11-1"
       ],
       "linkedQuizId": "U-11-Y04",
       "qualityStatus": "unreviewed"
@@ -1953,8 +1953,8 @@
       "title": "暗号・認証実装・防御機器",
       "legacyRevision": true,
       "coverageCandidates": [
-        4,
-        5
+        "legacy-11-4",
+        "legacy-11-5"
       ],
       "linkedQuizId": "U-11-X02",
       "qualityStatus": "unreviewed"
@@ -1965,7 +1965,7 @@
       "title": "メール・無線・ネットワークの認証実装",
       "legacyRevision": true,
       "coverageCandidates": [
-        5
+        "legacy-11-5"
       ],
       "linkedQuizId": "U-11-Y09",
       "qualityStatus": "unreviewed"
@@ -1976,9 +1976,9 @@
       "title": "代表的な攻撃・Web脆弱性",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        4,
-        5
+        "legacy-11-1",
+        "legacy-11-4",
+        "legacy-11-5"
       ],
       "linkedQuizId": "U-11-4",
       "qualityStatus": "unreviewed"
@@ -1989,7 +1989,7 @@
       "title": "マルウェア・内部不正・攻撃の分類",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-11-1"
       ],
       "linkedQuizId": "U-11-Y01",
       "qualityStatus": "unreviewed"
@@ -2000,7 +2000,7 @@
       "title": "認証・Web・通信・AIへの脅威",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-11-1"
       ],
       "linkedQuizId": "U-11-Y02",
       "qualityStatus": "unreviewed"
@@ -2011,7 +2011,7 @@
       "title": "端末・データ・供給網の防御",
       "legacyRevision": true,
       "coverageCandidates": [
-        4
+        "legacy-11-4"
       ],
       "linkedQuizId": "U-11-Y08",
       "qualityStatus": "unreviewed"
@@ -2022,8 +2022,8 @@
       "title": "アプリ・OS・クラウドの安全な実装",
       "legacyRevision": true,
       "coverageCandidates": [
-        4,
-        5
+        "legacy-11-4",
+        "legacy-11-5"
       ],
       "linkedQuizId": "U-11-Y10",
       "qualityStatus": "unreviewed"
@@ -2034,7 +2034,7 @@
       "title": "クラウド安全管理：CSPM・CASB・責任共有",
       "legacyRevision": true,
       "coverageCandidates": [
-        4
+        "legacy-11-4"
       ],
       "linkedQuizId": "U-11-Z02",
       "qualityStatus": "unreviewed"
@@ -2045,8 +2045,8 @@
       "title": "ネットワーク防御・ログ・インシデント対応",
       "legacyRevision": true,
       "coverageCandidates": [
-        2,
-        4
+        "legacy-11-2",
+        "legacy-11-4"
       ],
       "linkedQuizId": "U-11-5",
       "qualityStatus": "unreviewed"
@@ -2057,7 +2057,7 @@
       "title": "セキュリティ組織・脆弱性情報・対外対応",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-11-2"
       ],
       "linkedQuizId": "U-11-Z01",
       "qualityStatus": "unreviewed"
@@ -2068,7 +2068,7 @@
       "title": "インシデント対応・統治・サイバー保険",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-11-2"
       ],
       "linkedQuizId": "U-11-Z06",
       "qualityStatus": "unreviewed"
@@ -2088,8 +2088,8 @@
       "title": "要件定義・要求分析・非機能要件",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-12-1",
+        "legacy-18-2"
       ],
       "linkedQuizId": "U-12-1",
       "qualityStatus": "unreviewed"
@@ -2100,7 +2100,7 @@
       "title": "要求分析の道具とシステム境界",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-12-1"
       ],
       "linkedQuizId": "U-12-Y01",
       "qualityStatus": "unreviewed"
@@ -2111,7 +2111,7 @@
       "title": "品質特性とシステム構成の決定",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-12-2"
       ],
       "linkedQuizId": "U-12-Y02",
       "qualityStatus": "unreviewed"
@@ -2122,7 +2122,7 @@
       "title": "設計・モデリング・アーキテクチャ",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-12-2"
       ],
       "linkedQuizId": "U-12-2",
       "qualityStatus": "unreviewed"
@@ -2133,9 +2133,9 @@
       "title": "設計・実装・モデリング",
       "legacyRevision": null,
       "coverageCandidates": [
-        5,
-        2,
-        3
+        "legacy-2-5",
+        "legacy-12-2",
+        "legacy-12-3"
       ],
       "linkedQuizId": "U-12-X01",
       "qualityStatus": "unreviewed"
@@ -2146,7 +2146,7 @@
       "title": "モジュールの結束性・結合度と設計手法",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-12-2"
       ],
       "linkedQuizId": "U-12-Y03",
       "qualityStatus": "unreviewed"
@@ -2157,7 +2157,7 @@
       "title": "オブジェクト指向・ドメイン駆動設計・パターン",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-12-2"
       ],
       "linkedQuizId": "U-12-Y04",
       "qualityStatus": "unreviewed"
@@ -2168,7 +2168,7 @@
       "title": "SysML・分散サービスの障害設計",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-12-2"
       ],
       "linkedQuizId": "U-12-C01",
       "qualityStatus": "unreviewed"
@@ -2179,7 +2179,7 @@
       "title": "実装標準・単体テスト・ミューテーション",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-12-3"
       ],
       "linkedQuizId": "U-12-Y05",
       "qualityStatus": "unreviewed"
@@ -2190,8 +2190,8 @@
       "title": "テスト技法・網羅率・境界値",
       "legacyRevision": null,
       "coverageCandidates": [
-        4,
-        4
+        "legacy-5-4",
+        "legacy-12-4"
       ],
       "linkedQuizId": "U-12-3",
       "qualityStatus": "unreviewed"
@@ -2202,7 +2202,7 @@
       "title": "統合・検証・回帰テストと品質評価",
       "legacyRevision": null,
       "coverageCandidates": [
-        4
+        "legacy-12-4"
       ],
       "linkedQuizId": "U-12-Y06",
       "qualityStatus": "unreviewed"
@@ -2213,8 +2213,8 @@
       "title": "レビュー・品質測定・CI/CD",
       "legacyRevision": null,
       "coverageCandidates": [
-        4,
-        4
+        "legacy-5-4",
+        "legacy-12-4"
       ],
       "linkedQuizId": "U-12-4",
       "qualityStatus": "unreviewed"
@@ -2225,7 +2225,7 @@
       "title": "エラー埋込み法：残存欠陥の推定",
       "legacyRevision": true,
       "coverageCandidates": [
-        4
+        "legacy-12-4"
       ],
       "linkedQuizId": "U-12-Z01",
       "qualityStatus": "unreviewed"
@@ -2236,9 +2236,9 @@
       "title": "統合試験・移行・保守と廃棄",
       "legacyRevision": null,
       "coverageCandidates": [
-        4,
-        5,
-        6
+        "legacy-12-4",
+        "legacy-12-5",
+        "legacy-12-6"
       ],
       "linkedQuizId": "U-12-X02",
       "qualityStatus": "unreviewed"
@@ -2249,7 +2249,7 @@
       "title": "移行計画・検証と妥当性確認・受入れ",
       "legacyRevision": null,
       "coverageCandidates": [
-        5
+        "legacy-12-5"
       ],
       "linkedQuizId": "U-12-Y07",
       "qualityStatus": "unreviewed"
@@ -2260,7 +2260,7 @@
       "title": "保守の分類・リファクタリングと安全な廃棄",
       "legacyRevision": null,
       "coverageCandidates": [
-        6
+        "legacy-12-6"
       ],
       "linkedQuizId": "U-12-Y08",
       "qualityStatus": "unreviewed"
@@ -2271,7 +2271,7 @@
       "title": "ウォーターフォール・反復・アジャイル",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-13-1"
       ],
       "linkedQuizId": "U-13-1",
       "qualityStatus": "unreviewed"
@@ -2282,7 +2282,7 @@
       "title": "開発プロセス・形式手法・成熟度",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-13-1"
       ],
       "linkedQuizId": "U-13-Y01",
       "qualityStatus": "unreviewed"
@@ -2293,7 +2293,7 @@
       "title": "アジャイルの要求・見積り・実践",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-13-1"
       ],
       "linkedQuizId": "U-13-C01",
       "qualityStatus": "unreviewed"
@@ -2304,7 +2304,7 @@
       "title": "大規模アジャイル・開発モデル",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-13-1"
       ],
       "linkedQuizId": "U-13-C02",
       "qualityStatus": "unreviewed"
@@ -2315,10 +2315,10 @@
       "title": "開発プロセス・知財・環境管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        1,
-        2,
-        3,
-        4
+        "legacy-13-1",
+        "legacy-13-2",
+        "legacy-13-3",
+        "legacy-13-4"
       ],
       "linkedQuizId": "U-13-X01",
       "qualityStatus": "unreviewed"
@@ -2329,7 +2329,7 @@
       "title": "バージョン管理・構成管理・変更管理",
       "legacyRevision": true,
       "coverageCandidates": [
-        4
+        "legacy-13-4"
       ],
       "linkedQuizId": "U-13-2",
       "qualityStatus": "unreviewed"
@@ -2340,7 +2340,7 @@
       "title": "開発環境・ツール・設計データ管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-13-3"
       ],
       "linkedQuizId": "U-13-Y04",
       "qualityStatus": "unreviewed"
@@ -2351,7 +2351,7 @@
       "title": "再利用・マッシュアップ・モバイル開発",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-13-1"
       ],
       "linkedQuizId": "U-13-Y02",
       "qualityStatus": "unreviewed"
@@ -2362,8 +2362,8 @@
       "title": "低コード・再利用・リバースエンジニアリング",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        5
+        "legacy-13-1",
+        "legacy-23-5"
       ],
       "linkedQuizId": "U-13-C05",
       "qualityStatus": "unreviewed"
@@ -2374,7 +2374,7 @@
       "title": "ソフトウェア知財とライセンス・技術的保護",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-13-2"
       ],
       "linkedQuizId": "U-13-Y03",
       "qualityStatus": "unreviewed"
@@ -2385,7 +2385,7 @@
       "title": "構成管理・SBOM・リリースの完全性",
       "legacyRevision": null,
       "coverageCandidates": [
-        4
+        "legacy-13-4"
       ],
       "linkedQuizId": "U-13-Y05",
       "qualityStatus": "unreviewed"
@@ -2396,7 +2396,7 @@
       "title": "PWA：Webアプリを端末に近づける",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-13-1"
       ],
       "linkedQuizId": "U-13-Z01",
       "qualityStatus": "unreviewed"
@@ -2416,7 +2416,7 @@
       "title": "DevOps・MLOps・DevSecOps",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-13-1"
       ],
       "linkedQuizId": "U-13-C03",
       "qualityStatus": "unreviewed"
@@ -2427,7 +2427,7 @@
       "title": "SRE・Four Keys・可観測性",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-13-1"
       ],
       "linkedQuizId": "U-13-C04",
       "qualityStatus": "unreviewed"
@@ -2438,8 +2438,8 @@
       "title": "プロジェクト・プログラム・ポートフォリオ",
       "legacyRevision": null,
       "coverageCandidates": [
-        1,
-        1
+        "legacy-14-1",
+        "legacy-17-1"
       ],
       "linkedQuizId": "U-14-Y01",
       "qualityStatus": "unreviewed"
@@ -2450,11 +2450,11 @@
       "title": "プロジェクト管理の体系と統合",
       "legacyRevision": null,
       "coverageCandidates": [
-        1,
-        2,
-        3,
-        4,
-        5
+        "legacy-14-1",
+        "legacy-14-2",
+        "legacy-14-3",
+        "legacy-14-4",
+        "legacy-14-5"
       ],
       "linkedQuizId": "U-14-X01",
       "qualityStatus": "unreviewed"
@@ -2465,7 +2465,7 @@
       "title": "プロジェクト管理規格とプロセス",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-14-1"
       ],
       "linkedQuizId": "U-14-C01",
       "qualityStatus": "unreviewed"
@@ -2476,7 +2476,7 @@
       "title": "プロジェクト憲章・統合変更管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-14-2"
       ],
       "linkedQuizId": "U-14-Y02",
       "qualityStatus": "unreviewed"
@@ -2487,7 +2487,7 @@
       "title": "ステークホルダーの分析と関与",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-14-3"
       ],
       "linkedQuizId": "U-14-Y03",
       "qualityStatus": "unreviewed"
@@ -2498,7 +2498,7 @@
       "title": "スコープ・WBS・受入基準",
       "legacyRevision": null,
       "coverageCandidates": [
-        4
+        "legacy-14-4"
       ],
       "linkedQuizId": "U-14-Y04",
       "qualityStatus": "unreviewed"
@@ -2509,8 +2509,8 @@
       "title": "WBS・スケジュール・クリティカルパス",
       "legacyRevision": null,
       "coverageCandidates": [
-        4,
-        6
+        "legacy-14-4",
+        "legacy-14-6"
       ],
       "linkedQuizId": "U-14-1",
       "qualityStatus": "unreviewed"
@@ -2521,7 +2521,7 @@
       "title": "資源計画・責任分担・チーム形成",
       "legacyRevision": null,
       "coverageCandidates": [
-        5
+        "legacy-14-5"
       ],
       "linkedQuizId": "U-14-Y05",
       "qualityStatus": "unreviewed"
@@ -2532,7 +2532,7 @@
       "title": "チーム形成・タックマンモデル",
       "legacyRevision": true,
       "coverageCandidates": [
-        5
+        "legacy-14-5"
       ],
       "linkedQuizId": "U-14-Z01",
       "qualityStatus": "unreviewed"
@@ -2543,7 +2543,7 @@
       "title": "PERT・余裕時間・日程短縮",
       "legacyRevision": true,
       "coverageCandidates": [
-        6
+        "legacy-14-6"
       ],
       "linkedQuizId": "U-14-Y06",
       "qualityStatus": "unreviewed"
@@ -2554,7 +2554,7 @@
       "title": "EVM・進捗と費用の統合管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        7
+        "legacy-14-7"
       ],
       "linkedQuizId": "U-14-2",
       "qualityStatus": "unreviewed"
@@ -2565,7 +2565,7 @@
       "title": "コスト予測・EVMの計算",
       "legacyRevision": true,
       "coverageCandidates": [
-        7
+        "legacy-14-7"
       ],
       "linkedQuizId": "U-14-Y07",
       "qualityStatus": "unreviewed"
@@ -2576,8 +2576,8 @@
       "title": "工数・引継ぎ・増員時の費用計算",
       "legacyRevision": true,
       "coverageCandidates": [
-        5,
-        7
+        "legacy-14-5",
+        "legacy-14-7"
       ],
       "linkedQuizId": "U-14-Z02",
       "qualityStatus": "unreviewed"
@@ -2588,7 +2588,7 @@
       "title": "リスク登録簿・定量評価・対応",
       "legacyRevision": null,
       "coverageCandidates": [
-        8
+        "legacy-14-8"
       ],
       "linkedQuizId": "U-14-Y08",
       "qualityStatus": "unreviewed"
@@ -2599,7 +2599,7 @@
       "title": "デシジョンツリーと期待金額評価",
       "legacyRevision": true,
       "coverageCandidates": [
-        8
+        "legacy-14-8"
       ],
       "linkedQuizId": "U-14-Z03",
       "qualityStatus": "unreviewed"
@@ -2610,9 +2610,9 @@
       "title": "人的資源・コミュニケーション・ステークホルダー",
       "legacyRevision": null,
       "coverageCandidates": [
-        3,
-        5,
-        11
+        "legacy-14-3",
+        "legacy-14-5",
+        "legacy-14-11"
       ],
       "linkedQuizId": "U-14-3",
       "qualityStatus": "unreviewed"
@@ -2623,10 +2623,10 @@
       "title": "リスク・品質・調達・コミュニケーション管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        8,
-        9,
-        10,
-        11
+        "legacy-14-8",
+        "legacy-14-9",
+        "legacy-14-10",
+        "legacy-14-11"
       ],
       "linkedQuizId": "U-14-X02",
       "qualityStatus": "unreviewed"
@@ -2637,7 +2637,7 @@
       "title": "品質計画・品質保証・品質管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        9
+        "legacy-14-9"
       ],
       "linkedQuizId": "U-14-Y09",
       "qualityStatus": "unreviewed"
@@ -2648,7 +2648,7 @@
       "title": "調達判断・契約形態・供給者評価",
       "legacyRevision": null,
       "coverageCandidates": [
-        10
+        "legacy-14-10"
       ],
       "linkedQuizId": "U-14-Y10",
       "qualityStatus": "unreviewed"
@@ -2659,7 +2659,7 @@
       "title": "コミュニケーション計画と伝達経路",
       "legacyRevision": null,
       "coverageCandidates": [
-        11
+        "legacy-14-11"
       ],
       "linkedQuizId": "U-14-Y11",
       "qualityStatus": "unreviewed"
@@ -2670,8 +2670,8 @@
       "title": "ITIL・サービス価値・SLA",
       "legacyRevision": null,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-15-1",
+        "legacy-15-2"
       ],
       "linkedQuizId": "U-15-1",
       "qualityStatus": "unreviewed"
@@ -2682,7 +2682,7 @@
       "title": "サービス価値・SLA/SLO/SLI",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-15-1"
       ],
       "linkedQuizId": "U-15-Y01",
       "qualityStatus": "unreviewed"
@@ -2693,7 +2693,7 @@
       "title": "サービス計画・資産・構成・供給者管理",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-15-2"
       ],
       "linkedQuizId": "U-15-Y02",
       "qualityStatus": "unreviewed"
@@ -2704,7 +2704,7 @@
       "title": "サービス需要・費用・変更承認",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-15-2"
       ],
       "linkedQuizId": "U-15-C01",
       "qualityStatus": "unreviewed"
@@ -2715,10 +2715,10 @@
       "title": "サービス管理システム・評価・設備",
       "legacyRevision": null,
       "coverageCandidates": [
-        1,
-        2,
-        3,
-        5
+        "legacy-15-1",
+        "legacy-15-2",
+        "legacy-15-3",
+        "legacy-15-5"
       ],
       "linkedQuizId": "U-15-X01",
       "qualityStatus": "unreviewed"
@@ -2729,8 +2729,8 @@
       "title": "インシデント・問題・変更管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        2,
-        4
+        "legacy-15-2",
+        "legacy-15-4"
       ],
       "linkedQuizId": "U-15-2",
       "qualityStatus": "unreviewed"
@@ -2741,9 +2741,9 @@
       "title": "キャパシティ・可用性・継続性・サービスデスク",
       "legacyRevision": null,
       "coverageCandidates": [
-        2,
-        3,
-        4
+        "legacy-15-2",
+        "legacy-15-3",
+        "legacy-15-4"
       ],
       "linkedQuizId": "U-15-3",
       "qualityStatus": "unreviewed"
@@ -2754,7 +2754,7 @@
       "title": "運用監視・ジョブ・バックアップ・サービスデスク",
       "legacyRevision": null,
       "coverageCandidates": [
-        4
+        "legacy-15-4"
       ],
       "linkedQuizId": "U-15-Y04",
       "qualityStatus": "unreviewed"
@@ -2765,7 +2765,7 @@
       "title": "障害原因分析：FTA・FMEA・CFIA・SPOF",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-15-2"
       ],
       "linkedQuizId": "U-15-Z01",
       "qualityStatus": "unreviewed"
@@ -2776,7 +2776,7 @@
       "title": "サービス評価・是正措置・継続的改善",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-15-3"
       ],
       "linkedQuizId": "U-15-Y03",
       "qualityStatus": "unreviewed"
@@ -2787,7 +2787,7 @@
       "title": "設備管理・電源・データセンター効率",
       "legacyRevision": null,
       "coverageCandidates": [
-        5
+        "legacy-15-5"
       ],
       "linkedQuizId": "U-15-Y05",
       "qualityStatus": "unreviewed"
@@ -2798,7 +2798,7 @@
       "title": "データセンター冷却：空冷・液冷・液浸",
       "legacyRevision": true,
       "coverageCandidates": [
-        5
+        "legacy-15-5"
       ],
       "linkedQuizId": "U-15-Z02",
       "qualityStatus": "unreviewed"
@@ -2809,7 +2809,7 @@
       "title": "監査の目的・独立性・監査証拠",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-16-1"
       ],
       "linkedQuizId": "U-16-1",
       "qualityStatus": "unreviewed"
@@ -2820,7 +2820,7 @@
       "title": "監査の種類・監査規程・監査調書",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-16-1"
       ],
       "linkedQuizId": "U-16-C01",
       "qualityStatus": "unreviewed"
@@ -2831,7 +2831,7 @@
       "title": "監査手続・証拠・保証と助言",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-16-1"
       ],
       "linkedQuizId": "U-16-Y01",
       "qualityStatus": "unreviewed"
@@ -2842,7 +2842,7 @@
       "title": "監査基準・独立性・フォローアップ",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-16-1"
       ],
       "linkedQuizId": "U-16-Z01",
       "qualityStatus": "unreviewed"
@@ -2853,7 +2853,7 @@
       "title": "内部統制・職務分掌・リスク対応",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-16-2"
       ],
       "linkedQuizId": "U-16-2",
       "qualityStatus": "unreviewed"
@@ -2864,7 +2864,7 @@
       "title": "内部統制の六要素とIT統制",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-16-2"
       ],
       "linkedQuizId": "U-16-Y02",
       "qualityStatus": "unreviewed"
@@ -2875,8 +2875,8 @@
       "title": "内部統制と具体的な監査手続",
       "legacyRevision": null,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-16-1",
+        "legacy-16-2"
       ],
       "linkedQuizId": "U-16-X01",
       "qualityStatus": "unreviewed"
@@ -2887,7 +2887,7 @@
       "title": "監査計画・サンプリング・フォローアップ",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-16-1"
       ],
       "linkedQuizId": "U-16-3",
       "qualityStatus": "unreviewed"
@@ -2898,7 +2898,7 @@
       "title": "経営戦略・IT戦略・DX",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-17-1"
       ],
       "linkedQuizId": "U-17-1",
       "qualityStatus": "unreviewed"
@@ -2909,7 +2909,7 @@
       "title": "情報システム戦略の計画・体制",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-17-1"
       ],
       "linkedQuizId": "U-17-C01",
       "qualityStatus": "unreviewed"
@@ -2920,7 +2920,7 @@
       "title": "全社アーキテクチャ・IT戦略とデータ統合",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-17-1"
       ],
       "linkedQuizId": "U-17-Y01",
       "qualityStatus": "unreviewed"
@@ -2931,7 +2931,7 @@
       "title": "SOA・業務機能の連携・全社設計",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-17-1"
       ],
       "linkedQuizId": "U-17-Z01",
       "qualityStatus": "unreviewed"
@@ -2942,7 +2942,7 @@
       "title": "DX推進・情報システム戦略と経営の評価",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-17-1"
       ],
       "linkedQuizId": "U-17-Z02",
       "qualityStatus": "unreviewed"
@@ -2953,9 +2953,9 @@
       "title": "システム戦略・業務プロセス・活用評価",
       "legacyRevision": null,
       "coverageCandidates": [
-        2,
-        3,
-        4
+        "legacy-17-2",
+        "legacy-17-3",
+        "legacy-17-4"
       ],
       "linkedQuizId": "U-17-X01",
       "qualityStatus": "unreviewed"
@@ -2966,7 +2966,7 @@
       "title": "BPR・BPM・業務プロセスの可視化",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-17-2"
       ],
       "linkedQuizId": "U-17-Y02",
       "qualityStatus": "unreviewed"
@@ -2977,7 +2977,7 @@
       "title": "ソリューションサービスとクラウドの責任分界",
       "legacyRevision": true,
       "coverageCandidates": [
-        3
+        "legacy-17-3"
       ],
       "linkedQuizId": "U-17-Y03",
       "qualityStatus": "unreviewed"
@@ -2988,7 +2988,7 @@
       "title": "投資評価・ポートフォリオ・KPI",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-17-1"
       ],
       "linkedQuizId": "U-17-2",
       "qualityStatus": "unreviewed"
@@ -2999,7 +2999,7 @@
       "title": "ITガバナンス・全体最適・データ戦略",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-17-1"
       ],
       "linkedQuizId": "U-17-3",
       "qualityStatus": "unreviewed"
@@ -3010,7 +3010,7 @@
       "title": "全社統治フレームワーク・IT投資と責任分界",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-17-1"
       ],
       "linkedQuizId": "U-17-Z03",
       "qualityStatus": "unreviewed"
@@ -3021,7 +3021,7 @@
       "title": "活用促進・効果測定・データ駆動改善",
       "legacyRevision": null,
       "coverageCandidates": [
-        4
+        "legacy-17-4"
       ],
       "linkedQuizId": "U-17-Y04",
       "qualityStatus": "unreviewed"
@@ -3032,9 +3032,9 @@
       "title": "システム化計画・要件・調達の実現性",
       "legacyRevision": null,
       "coverageCandidates": [
-        1,
-        2,
-        3
+        "legacy-18-1",
+        "legacy-18-2",
+        "legacy-18-3"
       ],
       "linkedQuizId": "U-18-X01",
       "qualityStatus": "unreviewed"
@@ -3045,7 +3045,7 @@
       "title": "システム化計画・投資効果・導入リスク",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-18-1"
       ],
       "linkedQuizId": "U-18-Y01",
       "qualityStatus": "unreviewed"
@@ -3056,7 +3056,7 @@
       "title": "要求分析・要件定義・利害調整",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-18-2"
       ],
       "linkedQuizId": "U-18-Y02",
       "qualityStatus": "unreviewed"
@@ -3067,8 +3067,8 @@
       "title": "システム化構想・SoR/SoE/SoI",
       "legacyRevision": null,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-18-1",
+        "legacy-18-2"
       ],
       "linkedQuizId": "U-18-C01",
       "qualityStatus": "unreviewed"
@@ -3079,8 +3079,8 @@
       "title": "企画書・RFI・RFP",
       "legacyRevision": null,
       "coverageCandidates": [
-        1,
-        3
+        "legacy-18-1",
+        "legacy-18-3"
       ],
       "linkedQuizId": "U-18-1",
       "qualityStatus": "unreviewed"
@@ -3091,7 +3091,7 @@
       "title": "RFI・RFP・提案評価・契約と検収",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-18-3"
       ],
       "linkedQuizId": "U-18-Y03",
       "qualityStatus": "unreviewed"
@@ -3102,7 +3102,7 @@
       "title": "契約・SLA・検収・委託管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-18-3"
       ],
       "linkedQuizId": "U-18-2",
       "qualityStatus": "unreviewed"
@@ -3113,7 +3113,7 @@
       "title": "サービス選定・クラウド・移行計画",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-18-3"
       ],
       "linkedQuizId": "U-18-3",
       "qualityStatus": "unreviewed"
@@ -3124,7 +3124,7 @@
       "title": "3C・SWOT・ファイブフォース",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-19-1"
       ],
       "linkedQuizId": "U-19-1",
       "qualityStatus": "unreviewed"
@@ -3135,7 +3135,7 @@
       "title": "組織変革・経営資源・社会環境",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-19-1"
       ],
       "linkedQuizId": "U-19-C01",
       "qualityStatus": "unreviewed"
@@ -3146,7 +3146,7 @@
       "title": "競争戦略・製品ポートフォリオ",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-19-1"
       ],
       "linkedQuizId": "U-19-3",
       "qualityStatus": "unreviewed"
@@ -3157,7 +3157,7 @@
       "title": "競争戦略・成長戦略・事業ポートフォリオ",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-19-1"
       ],
       "linkedQuizId": "U-19-Y01",
       "qualityStatus": "unreviewed"
@@ -3168,7 +3168,7 @@
       "title": "全社戦略・競争・価値連鎖",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-19-1"
       ],
       "linkedQuizId": "U-19-C02",
       "qualityStatus": "unreviewed"
@@ -3179,7 +3179,7 @@
       "title": "STP・4P・製品ライフサイクル",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-19-2"
       ],
       "linkedQuizId": "U-19-2",
       "qualityStatus": "unreviewed"
@@ -3190,7 +3190,7 @@
       "title": "マーケティング調査・購買行動",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-19-2"
       ],
       "linkedQuizId": "U-19-C03",
       "qualityStatus": "unreviewed"
@@ -3201,7 +3201,7 @@
       "title": "価格戦略・販売経路・Webマーケティング指標",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-19-2"
       ],
       "linkedQuizId": "U-19-Y02",
       "qualityStatus": "unreviewed"
@@ -3212,7 +3212,7 @@
       "title": "顧客体験・サービスデザイン・仮説検証",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-19-2"
       ],
       "linkedQuizId": "U-19-Z01",
       "qualityStatus": "unreviewed"
@@ -3223,8 +3223,8 @@
       "title": "経営管理システム・目標・知識管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        3,
-        4
+        "legacy-19-3",
+        "legacy-19-4"
       ],
       "linkedQuizId": "U-19-X01",
       "qualityStatus": "unreviewed"
@@ -3235,7 +3235,7 @@
       "title": "BSC・CSF・KPIによる戦略実行",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-19-3"
       ],
       "linkedQuizId": "U-19-Y03",
       "qualityStatus": "unreviewed"
@@ -3246,7 +3246,7 @@
       "title": "経営管理システム・知識管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        4
+        "legacy-19-4"
       ],
       "linkedQuizId": "U-19-Y04",
       "qualityStatus": "unreviewed"
@@ -3257,7 +3257,7 @@
       "title": "供給連携と企業内情報共有",
       "legacyRevision": true,
       "coverageCandidates": [
-        4
+        "legacy-19-4"
       ],
       "linkedQuizId": "U-19-C04",
       "qualityStatus": "unreviewed"
@@ -3268,7 +3268,7 @@
       "title": "技術ロードマップ・研究開発管理",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-20-1"
       ],
       "linkedQuizId": "U-20-1",
       "qualityStatus": "unreviewed"
@@ -3279,8 +3279,8 @@
       "title": "技術開発戦略・投資計画",
       "legacyRevision": null,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-20-1",
+        "legacy-20-2"
       ],
       "linkedQuizId": "U-20-X01",
       "qualityStatus": "unreviewed"
@@ -3291,7 +3291,7 @@
       "title": "イノベーション・事業投資・技術市場",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-20-1"
       ],
       "linkedQuizId": "U-20-C01",
       "qualityStatus": "unreviewed"
@@ -3302,7 +3302,7 @@
       "title": "技術ロードマップ・研究開発計画",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-20-2"
       ],
       "linkedQuizId": "U-20-Y02",
       "qualityStatus": "unreviewed"
@@ -3313,7 +3313,7 @@
       "title": "事業化・価値検証・プロトタイプ",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-20-1"
       ],
       "linkedQuizId": "U-20-2",
       "qualityStatus": "unreviewed"
@@ -3324,7 +3324,7 @@
       "title": "技術の事業化障壁・外部資源活用",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-20-1"
       ],
       "linkedQuizId": "U-20-Y01",
       "qualityStatus": "unreviewed"
@@ -3335,7 +3335,7 @@
       "title": "価値創出・普及・事業実証",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-20-1"
       ],
       "linkedQuizId": "U-20-C02",
       "qualityStatus": "unreviewed"
@@ -3346,7 +3346,7 @@
       "title": "標準化・技術移転・知財戦略",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-20-1"
       ],
       "linkedQuizId": "U-20-3",
       "qualityStatus": "unreviewed"
@@ -3357,7 +3357,7 @@
       "title": "外部技術・知的財産・研究開発ロードマップ",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-20-1"
       ],
       "linkedQuizId": "U-20-C03",
       "qualityStatus": "unreviewed"
@@ -3368,7 +3368,7 @@
       "title": "製造・生産管理・サプライチェーン",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-21-1"
       ],
       "linkedQuizId": "U-21-1",
       "qualityStatus": "unreviewed"
@@ -3379,7 +3379,7 @@
       "title": "製造・エンジニアリングシステム",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-21-2"
       ],
       "linkedQuizId": "U-21-X01",
       "qualityStatus": "unreviewed"
@@ -3390,7 +3390,7 @@
       "title": "生産・在庫・物流・販売管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-21-1"
       ],
       "linkedQuizId": "U-21-Y01",
       "qualityStatus": "unreviewed"
@@ -3401,7 +3401,7 @@
       "title": "CAD・CAM・CAE・MESと製造連携",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-21-2"
       ],
       "linkedQuizId": "U-21-Y02",
       "qualityStatus": "unreviewed"
@@ -3412,7 +3412,7 @@
       "title": "社内・基幹業務システム",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-21-1"
       ],
       "linkedQuizId": "U-21-C01",
       "qualityStatus": "unreviewed"
@@ -3423,8 +3423,8 @@
       "title": "電子商取引・決済・顧客管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        1,
-        3
+        "legacy-21-1",
+        "legacy-21-3"
       ],
       "linkedQuizId": "U-21-2",
       "qualityStatus": "unreviewed"
@@ -3435,7 +3435,7 @@
       "title": "電子商取引・決済・EDI・メディア",
       "legacyRevision": true,
       "coverageCandidates": [
-        3
+        "legacy-21-3"
       ],
       "linkedQuizId": "U-21-Y03",
       "qualityStatus": "unreviewed"
@@ -3446,7 +3446,7 @@
       "title": "電子ビジネス・EDI標準・本人確認",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-21-3"
       ],
       "linkedQuizId": "U-21-C04",
       "qualityStatus": "unreviewed"
@@ -3457,7 +3457,7 @@
       "title": "行政情報システム・電子政府",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-21-1"
       ],
       "linkedQuizId": "U-21-C02",
       "qualityStatus": "unreviewed"
@@ -3468,8 +3468,8 @@
       "title": "IoT・AI・業務適用",
       "legacyRevision": null,
       "coverageCandidates": [
-        1,
-        5
+        "legacy-21-1",
+        "legacy-21-5"
       ],
       "linkedQuizId": "U-21-3",
       "qualityStatus": "unreviewed"
@@ -3480,9 +3480,9 @@
       "title": "民生機器・産業機器と電子ビジネス",
       "legacyRevision": null,
       "coverageCandidates": [
-        3,
-        4,
-        5
+        "legacy-21-3",
+        "legacy-21-4",
+        "legacy-21-5"
       ],
       "linkedQuizId": "U-21-X02",
       "qualityStatus": "unreviewed"
@@ -3493,7 +3493,7 @@
       "title": "組込み・民生機器・屋内測位",
       "legacyRevision": true,
       "coverageCandidates": [
-        4
+        "legacy-21-4"
       ],
       "linkedQuizId": "U-21-Y04",
       "qualityStatus": "unreviewed"
@@ -3504,7 +3504,7 @@
       "title": "民生機器・無線接続・屋内測位",
       "legacyRevision": null,
       "coverageCandidates": [
-        4
+        "legacy-21-4"
       ],
       "linkedQuizId": "U-21-C05",
       "qualityStatus": "unreviewed"
@@ -3515,7 +3515,7 @@
       "title": "産業機器・PLC・AGV/AMR・スマート工場",
       "legacyRevision": null,
       "coverageCandidates": [
-        5
+        "legacy-21-5"
       ],
       "linkedQuizId": "U-21-Y05",
       "qualityStatus": "unreviewed"
@@ -3526,7 +3526,7 @@
       "title": "公共交通・エネルギー情報システム",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-21-1"
       ],
       "linkedQuizId": "U-21-C03",
       "qualityStatus": "unreviewed"
@@ -3537,7 +3537,7 @@
       "title": "産業機器・スマートシティ・自動車",
       "legacyRevision": null,
       "coverageCandidates": [
-        5
+        "legacy-21-5"
       ],
       "linkedQuizId": "U-21-C06",
       "qualityStatus": "unreviewed"
@@ -3548,7 +3548,7 @@
       "title": "AIの社会実装・説明可能性・人間の関与",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-21-1"
       ],
       "linkedQuizId": "U-21-Z01",
       "qualityStatus": "unreviewed"
@@ -3559,7 +3559,7 @@
       "title": "生成AIの出力リスク・利用目的・データ管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-21-1"
       ],
       "linkedQuizId": "U-21-Z02",
       "qualityStatus": "unreviewed"
@@ -3570,7 +3570,7 @@
       "title": "企業形態・経営資源・情報開示",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-22-1"
       ],
       "linkedQuizId": "U-22-C01",
       "qualityStatus": "unreviewed"
@@ -3581,7 +3581,7 @@
       "title": "組織構造・経営責任・社会とIT",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-22-1"
       ],
       "linkedQuizId": "U-22-Y01",
       "qualityStatus": "unreviewed"
@@ -3592,8 +3592,8 @@
       "title": "経営・組織論と品質管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-22-1",
+        "legacy-22-2"
       ],
       "linkedQuizId": "U-22-X01",
       "qualityStatus": "unreviewed"
@@ -3604,7 +3604,7 @@
       "title": "経営管理理論・行動科学",
       "legacyRevision": true,
       "coverageCandidates": [
-        1
+        "legacy-22-1"
       ],
       "linkedQuizId": "U-22-C02",
       "qualityStatus": "unreviewed"
@@ -3615,7 +3615,7 @@
       "title": "人的資源・経営組織・社会変化",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-22-1"
       ],
       "linkedQuizId": "U-22-C03",
       "qualityStatus": "unreviewed"
@@ -3626,7 +3626,7 @@
       "title": "財務三表・損益・キャッシュフロー",
       "legacyRevision": true,
       "coverageCandidates": [
-        3
+        "legacy-22-3"
       ],
       "linkedQuizId": "U-22-1",
       "qualityStatus": "unreviewed"
@@ -3637,7 +3637,7 @@
       "title": "損益分岐点・原価計算・利益計画",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-22-3"
       ],
       "linkedQuizId": "U-22-2",
       "qualityStatus": "unreviewed"
@@ -3648,7 +3648,7 @@
       "title": "財務比率・原価配賦・キャッシュフロー",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-22-3"
       ],
       "linkedQuizId": "U-22-Y03",
       "qualityStatus": "unreviewed"
@@ -3659,8 +3659,8 @@
       "title": "財務分析・投資評価・データ活用",
       "legacyRevision": null,
       "coverageCandidates": [
-        2,
-        3
+        "legacy-22-2",
+        "legacy-22-3"
       ],
       "linkedQuizId": "U-22-X02",
       "qualityStatus": "unreviewed"
@@ -3671,7 +3671,7 @@
       "title": "制約資源当たり限界利益・固定費",
       "legacyRevision": true,
       "coverageCandidates": [
-        3
+        "legacy-22-3"
       ],
       "linkedQuizId": "U-22-Z07",
       "qualityStatus": "unreviewed"
@@ -3682,7 +3682,7 @@
       "title": "データ収集の設計・種類・サイロ化",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-22-2"
       ],
       "linkedQuizId": "U-22-Z01",
       "qualityStatus": "unreviewed"
@@ -3693,7 +3693,7 @@
       "title": "前処理・特徴量・加工結果の検証",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-22-2"
       ],
       "linkedQuizId": "U-22-Z02",
       "qualityStatus": "unreviewed"
@@ -3704,8 +3704,8 @@
       "title": "統計・相関・検定・データの読み方",
       "legacyRevision": null,
       "coverageCandidates": [
-        2,
-        2
+        "legacy-1-2",
+        "legacy-22-2"
       ],
       "linkedQuizId": "U-22-3",
       "qualityStatus": "unreviewed"
@@ -3716,7 +3716,7 @@
       "title": "標本抽出・統計バイアス・可視化の読み方",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-22-2"
       ],
       "linkedQuizId": "U-22-Z04",
       "qualityStatus": "unreviewed"
@@ -3727,7 +3727,7 @@
       "title": "アソシエーション分析・リフト値・分析サイクル",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-22-2"
       ],
       "linkedQuizId": "U-22-Z03",
       "qualityStatus": "unreviewed"
@@ -3738,7 +3738,7 @@
       "title": "業務分析・意思決定・最適化",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-22-2"
       ],
       "linkedQuizId": "U-22-4",
       "qualityStatus": "unreviewed"
@@ -3749,7 +3749,7 @@
       "title": "OR・IE・品質分析・データの判断",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-22-2"
       ],
       "linkedQuizId": "U-22-Y02",
       "qualityStatus": "unreviewed"
@@ -3760,8 +3760,8 @@
       "title": "経済的発注量：在庫保管と発注費の最適化",
       "legacyRevision": true,
       "coverageCandidates": [
-        1,
-        2
+        "legacy-21-1",
+        "legacy-22-2"
       ],
       "linkedQuizId": "U-22-Z05",
       "qualityStatus": "unreviewed"
@@ -3772,7 +3772,7 @@
       "title": "線形計画・制約条件・整数の確認",
       "legacyRevision": true,
       "coverageCandidates": [
-        2
+        "legacy-22-2"
       ],
       "linkedQuizId": "U-22-Z06",
       "qualityStatus": "unreviewed"
@@ -3783,7 +3783,7 @@
       "title": "知的財産権・特許・著作権・商標",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-23-1"
       ],
       "linkedQuizId": "U-23-1",
       "qualityStatus": "unreviewed"
@@ -3794,7 +3794,7 @@
       "title": "知的財産権の保護対象と利用許諾",
       "legacyRevision": null,
       "coverageCandidates": [
-        1
+        "legacy-23-1"
       ],
       "linkedQuizId": "U-23-Y01",
       "qualityStatus": "unreviewed"
@@ -3805,8 +3805,8 @@
       "title": "著作権・著作者人格権・画像意匠",
       "legacyRevision": null,
       "coverageCandidates": [
-        2,
-        1
+        "legacy-13-2",
+        "legacy-23-1"
       ],
       "linkedQuizId": "U-23-Z03",
       "qualityStatus": "unreviewed"
@@ -3817,7 +3817,7 @@
       "title": "個人情報保護・情報セキュリティ法制",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-23-2"
       ],
       "linkedQuizId": "U-23-2",
       "qualityStatus": "unreviewed"
@@ -3828,7 +3828,7 @@
       "title": "情報保護・不正アクセス・電子取引関連法",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-23-2"
       ],
       "linkedQuizId": "U-23-Y02",
       "qualityStatus": "unreviewed"
@@ -3839,7 +3839,7 @@
       "title": "デジタル社会・データ活用・情報公開",
       "legacyRevision": null,
       "coverageCandidates": [
-        4
+        "legacy-23-4"
       ],
       "linkedQuizId": "U-23-C01",
       "qualityStatus": "unreviewed"
@@ -3850,7 +3850,7 @@
       "title": "情報倫理・誤情報・技術者の責任",
       "legacyRevision": true,
       "coverageCandidates": [
-        4
+        "legacy-23-4"
       ],
       "linkedQuizId": "U-23-C02",
       "qualityStatus": "unreviewed"
@@ -3861,7 +3861,7 @@
       "title": "情報流通プラットフォーム対処法：責任と手続",
       "legacyRevision": null,
       "coverageCandidates": [
-        2
+        "legacy-23-2"
       ],
       "linkedQuizId": "U-23-Z02",
       "qualityStatus": "unreviewed"
@@ -3872,7 +3872,7 @@
       "title": "労働・取引・契約・コンプライアンス",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-23-3"
       ],
       "linkedQuizId": "U-23-3",
       "qualityStatus": "unreviewed"
@@ -3883,7 +3883,7 @@
       "title": "取適法・労働取引法規の改正",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-23-3"
       ],
       "linkedQuizId": "U-23-X01",
       "qualityStatus": "unreviewed"
@@ -3894,7 +3894,7 @@
       "title": "派遣・請負・準委任・取適法",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-23-3"
       ],
       "linkedQuizId": "U-23-Y03",
       "qualityStatus": "unreviewed"
@@ -3905,7 +3905,7 @@
       "title": "取適法：改正点・適用判定・支払管理",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-23-3"
       ],
       "linkedQuizId": "U-23-Z01",
       "qualityStatus": "unreviewed"
@@ -3916,7 +3916,7 @@
       "title": "労働法規・ハラスメント防止措置",
       "legacyRevision": null,
       "coverageCandidates": [
-        3
+        "legacy-23-3"
       ],
       "linkedQuizId": "U-23-Z04",
       "qualityStatus": "unreviewed"
@@ -3927,7 +3927,7 @@
       "title": "会社法・税法・電子文書・通信関連法",
       "legacyRevision": null,
       "coverageCandidates": [
-        4
+        "legacy-23-4"
       ],
       "linkedQuizId": "U-23-C03",
       "qualityStatus": "unreviewed"
@@ -3938,7 +3938,7 @@
       "title": "その他の法令・ガイドライン・技術者倫理",
       "legacyRevision": null,
       "coverageCandidates": [
-        4
+        "legacy-23-4"
       ],
       "linkedQuizId": "U-23-X02",
       "qualityStatus": "unreviewed"
@@ -3949,7 +3949,7 @@
       "title": "その他の関連法・ガイドライン・技術者倫理",
       "legacyRevision": null,
       "coverageCandidates": [
-        4
+        "legacy-23-4"
       ],
       "linkedQuizId": "U-23-Y04",
       "qualityStatus": "unreviewed"
@@ -3960,7 +3960,7 @@
       "title": "産業機器の安全・製造物責任",
       "legacyRevision": null,
       "coverageCandidates": [
-        4
+        "legacy-23-4"
       ],
       "linkedQuizId": "U-23-C04",
       "qualityStatus": "unreviewed"
@@ -3971,7 +3971,7 @@
       "title": "環境・輸出規制・製品適合",
       "legacyRevision": null,
       "coverageCandidates": [
-        4
+        "legacy-23-4"
       ],
       "linkedQuizId": "U-23-C05",
       "qualityStatus": "unreviewed"
@@ -3982,7 +3982,7 @@
       "title": "標準化・品質・監査関連の規格",
       "legacyRevision": null,
       "coverageCandidates": [
-        5
+        "legacy-23-5"
       ],
       "linkedQuizId": "U-23-4",
       "qualityStatus": "unreviewed"
@@ -3993,7 +3993,7 @@
       "title": "規格・認証・適合性評価",
       "legacyRevision": null,
       "coverageCandidates": [
-        5
+        "legacy-23-5"
       ],
       "linkedQuizId": "U-23-Y05",
       "qualityStatus": "unreviewed"
@@ -4004,7 +4004,7 @@
       "title": "標準化団体・開発規格・データ標準",
       "legacyRevision": null,
       "coverageCandidates": [
-        5
+        "legacy-23-5"
       ],
       "linkedQuizId": "U-23-C06",
       "qualityStatus": "unreviewed"
