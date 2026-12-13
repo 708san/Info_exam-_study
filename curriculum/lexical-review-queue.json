@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "baselineCommit": "2aa4e620fabb77f523b1a0a9aab480bc7637946d",
+  "baselineCommit": "9103d92c721980bc0ff41030dc10cd66c08a32bc",
   "source": "curriculum/coverage.json",
   "method": "原典本文テキストと代表ページ画像から独自の到達目標を設定。用語候補は照合対象。本文の字面検索は発見補助のみ。短語・別名・文脈による誤判定あり。",
   "metrics": {
-    "groups": 381,
-    "keywords": 3736,
-    "noLiteralHits": 1384,
-    "categories": 70
+    "groups": 441,
+    "keywords": 4243,
+    "noLiteralHits": 1501,
+    "categories": 96
   },
   "findings": [
     {
@@ -21749,6 +21749,1614 @@
         "16-2",
         "16-X01",
         "16-Y02"
+      ]
+    },
+    {
+      "id": "AP72-17-1-strategy-K9",
+      "term": "スケーラビリティ",
+      "category": "legacy-17-1",
+      "page": 99,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "17-1",
+        "17-2",
+        "17-3",
+        "17-Y01",
+        "17-Z01",
+        "17-Z02",
+        "17-Z03",
+        "14-Y01",
+        "17-C01"
+      ]
+    },
+    {
+      "id": "AP72-17-1-architecture-K2",
+      "term": "ビジネスアーキテクチャ",
+      "category": "legacy-17-1",
+      "page": 100,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "17-1",
+        "17-2",
+        "17-3",
+        "17-Y01",
+        "17-Z01",
+        "17-Z02",
+        "17-Z03",
+        "14-Y01",
+        "17-C01"
+      ]
+    },
+    {
+      "id": "AP72-17-1-architecture-K5",
+      "term": "テクノロジアーキテクチャ",
+      "category": "legacy-17-1",
+      "page": 100,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "17-1",
+        "17-2",
+        "17-3",
+        "17-Y01",
+        "17-Z01",
+        "17-Z02",
+        "17-Z03",
+        "14-Y01",
+        "17-C01"
+      ]
+    },
+    {
+      "id": "AP72-17-1-governance-K1",
+      "term": "プログラムマネジメント",
+      "category": "legacy-17-1",
+      "page": 101,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "17-1",
+        "17-2",
+        "17-3",
+        "17-Y01",
+        "17-Z01",
+        "17-Z02",
+        "17-Z03",
+        "14-Y01",
+        "17-C01"
+      ]
+    },
+    {
+      "id": "AP72-17-1-governance-K3",
+      "term": "ITポートフォリオ",
+      "category": "legacy-17-1",
+      "page": 101,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "17-1",
+        "17-2",
+        "17-3",
+        "17-Y01",
+        "17-Z01",
+        "17-Z02",
+        "17-Z03",
+        "14-Y01",
+        "17-C01"
+      ]
+    },
+    {
+      "id": "AP72-17-1-governance-K6",
+      "term": "IT投資評価",
+      "category": "legacy-17-1",
+      "page": 101,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "17-1",
+        "17-2",
+        "17-3",
+        "17-Y01",
+        "17-Z01",
+        "17-Z02",
+        "17-Z03",
+        "14-Y01",
+        "17-C01"
+      ]
+    },
+    {
+      "id": "AP72-17-2-process-K7",
+      "term": "プロセスマイニング",
+      "category": "legacy-17-2",
+      "page": 102,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "17-X01",
+        "17-Y02"
+      ]
+    },
+    {
+      "id": "AP72-17-4-adoption-K1",
+      "term": "情報リテラシー",
+      "category": "legacy-17-4",
+      "page": 103,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "17-X01",
+        "17-Y04"
+      ]
+    },
+    {
+      "id": "AP72-17-4-adoption-K2",
+      "term": "デジタルデバイド",
+      "category": "legacy-17-4",
+      "page": 103,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "17-X01",
+        "17-Y04"
+      ]
+    },
+    {
+      "id": "AP72-18-1-plan-K1",
+      "term": "全体システム化計画",
+      "category": "legacy-18-1",
+      "page": 105,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "18-1",
+        "18-X01",
+        "18-Y01",
+        "18-C01"
+      ]
+    },
+    {
+      "id": "AP72-18-1-plan-K2",
+      "term": "個別システム化計画",
+      "category": "legacy-18-1",
+      "page": 105,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "18-1",
+        "18-X01",
+        "18-Y01",
+        "18-C01"
+      ]
+    },
+    {
+      "id": "AP72-18-1-plan-K3",
+      "term": "プロジェクトオーナー",
+      "category": "legacy-18-1",
+      "page": 105,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "18-1",
+        "18-X01",
+        "18-Y01",
+        "18-C01"
+      ]
+    },
+    {
+      "id": "AP72-18-1-plan-K4",
+      "term": "サブシステム",
+      "category": "legacy-18-1",
+      "page": 105,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "18-1",
+        "18-X01",
+        "18-Y01",
+        "18-C01"
+      ]
+    },
+    {
+      "id": "AP72-18-1-plan-K5",
+      "term": "教育訓練",
+      "category": "legacy-18-1",
+      "page": 105,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "18-1",
+        "18-X01",
+        "18-Y01",
+        "18-C01"
+      ]
+    },
+    {
+      "id": "AP72-18-1-investment-K4",
+      "term": "回収期間法",
+      "category": "legacy-18-1",
+      "page": 106,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "18-1",
+        "18-X01",
+        "18-Y01",
+        "18-C01"
+      ]
+    },
+    {
+      "id": "AP72-18-2-requirements-K7",
+      "term": "要件定義書",
+      "category": "legacy-18-2",
+      "page": 106,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "18-X01",
+        "12-1",
+        "18-Y02",
+        "18-C01"
+      ]
+    },
+    {
+      "id": "AP72-18-2-requirements-K8",
+      "term": "合意形成",
+      "category": "legacy-18-2",
+      "page": 106,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "18-X01",
+        "12-1",
+        "18-Y02",
+        "18-C01"
+      ]
+    },
+    {
+      "id": "AP72-18-3-procurement-K9",
+      "term": "調達仕様書",
+      "category": "legacy-18-3",
+      "page": 107,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "18-1",
+        "18-2",
+        "18-3",
+        "18-X01",
+        "18-Y03"
+      ]
+    },
+    {
+      "id": "AP72-19-1-hierarchy-K1",
+      "term": "企業理念",
+      "category": "legacy-19-1",
+      "page": 109,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-1",
+        "19-3",
+        "19-Y01",
+        "19-C01",
+        "19-C02"
+      ]
+    },
+    {
+      "id": "AP72-19-1-hierarchy-K2",
+      "term": "企業戦略",
+      "category": "legacy-19-1",
+      "page": 109,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-1",
+        "19-3",
+        "19-Y01",
+        "19-C01",
+        "19-C02"
+      ]
+    },
+    {
+      "id": "AP72-19-1-hierarchy-K4",
+      "term": "機能別戦略",
+      "category": "legacy-19-1",
+      "page": 109,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-1",
+        "19-3",
+        "19-Y01",
+        "19-C01",
+        "19-C02"
+      ]
+    },
+    {
+      "id": "AP72-19-1-hierarchy-K5",
+      "term": "シナジー効果",
+      "category": "legacy-19-1",
+      "page": 109,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-1",
+        "19-3",
+        "19-Y01",
+        "19-C01",
+        "19-C02"
+      ]
+    },
+    {
+      "id": "AP72-19-1-corporate-K7",
+      "term": "エコシステム",
+      "category": "legacy-19-1",
+      "page": 109,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-1",
+        "19-3",
+        "19-Y01",
+        "19-C01",
+        "19-C02"
+      ]
+    },
+    {
+      "id": "AP72-19-1-portfolio-K3",
+      "term": "花形製品",
+      "category": "legacy-19-1",
+      "page": 109,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-1",
+        "19-3",
+        "19-Y01",
+        "19-C01",
+        "19-C02"
+      ]
+    },
+    {
+      "id": "AP72-19-1-competition-K2",
+      "term": "コストリーダーシップ戦略",
+      "category": "legacy-19-1",
+      "page": 109,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-1",
+        "19-3",
+        "19-Y01",
+        "19-C01",
+        "19-C02"
+      ]
+    },
+    {
+      "id": "AP72-19-1-competition-K3",
+      "term": "差別化戦略",
+      "category": "legacy-19-1",
+      "page": 109,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-1",
+        "19-3",
+        "19-Y01",
+        "19-C01",
+        "19-C02"
+      ]
+    },
+    {
+      "id": "AP72-19-1-competition-K7",
+      "term": "クロスSWOT",
+      "category": "legacy-19-1",
+      "page": 109,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-1",
+        "19-3",
+        "19-Y01",
+        "19-C01",
+        "19-C02"
+      ]
+    },
+    {
+      "id": "AP72-19-2-research-K3",
+      "term": "STP分析",
+      "category": "legacy-19-2",
+      "page": 110,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-2",
+        "19-Y02",
+        "19-Z01",
+        "19-C03"
+      ]
+    },
+    {
+      "id": "AP72-19-2-research-K7",
+      "term": "RFM分析",
+      "category": "legacy-19-2",
+      "page": 110,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-2",
+        "19-Y02",
+        "19-Z01",
+        "19-C03"
+      ]
+    },
+    {
+      "id": "AP72-19-2-mix-K3",
+      "term": "マーチャンダイジング",
+      "category": "legacy-19-2",
+      "page": 110,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-2",
+        "19-Y02",
+        "19-Z01",
+        "19-C03"
+      ]
+    },
+    {
+      "id": "AP72-19-2-experience-K4",
+      "term": "顧客ロイヤルティ",
+      "category": "legacy-19-2",
+      "page": 111,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-2",
+        "19-Y02",
+        "19-Z01",
+        "19-C03"
+      ]
+    },
+    {
+      "id": "AP72-19-2-marketing-K6",
+      "term": "製品ミックス",
+      "category": "legacy-19-2",
+      "page": 111,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-2",
+        "19-Y02",
+        "19-Z01",
+        "19-C03"
+      ]
+    },
+    {
+      "id": "AP72-19-2-marketing-K7",
+      "term": "価格弾力性",
+      "category": "legacy-19-2",
+      "page": 111,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-2",
+        "19-Y02",
+        "19-Z01",
+        "19-C03"
+      ]
+    },
+    {
+      "id": "AP72-19-2-digital-K3",
+      "term": "コンバージョン率",
+      "category": "legacy-19-2",
+      "page": 112,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-2",
+        "19-Y02",
+        "19-Z01",
+        "19-C03"
+      ]
+    },
+    {
+      "id": "AP72-19-2-digital-K5",
+      "term": "CPA",
+      "category": "legacy-19-2",
+      "page": 112,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-2",
+        "19-Y02",
+        "19-Z01",
+        "19-C03"
+      ]
+    },
+    {
+      "id": "AP72-19-2-digital-K6",
+      "term": "CPC",
+      "category": "legacy-19-2",
+      "page": 112,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-2",
+        "19-Y02",
+        "19-Z01",
+        "19-C03"
+      ]
+    },
+    {
+      "id": "AP72-19-2-digital-K7",
+      "term": "アクセス解析",
+      "category": "legacy-19-2",
+      "page": 112,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-2",
+        "19-Y02",
+        "19-Z01",
+        "19-C03"
+      ]
+    },
+    {
+      "id": "AP72-19-2-digital-K9",
+      "term": "デジタルマーケティング",
+      "category": "legacy-19-2",
+      "page": 112,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-2",
+        "19-Y02",
+        "19-Z01",
+        "19-C03"
+      ]
+    },
+    {
+      "id": "AP72-19-3-performance-K2",
+      "term": "財務の視点",
+      "category": "legacy-19-3",
+      "page": 112,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-X01",
+        "19-Y03"
+      ]
+    },
+    {
+      "id": "AP72-19-3-performance-K3",
+      "term": "顧客の視点",
+      "category": "legacy-19-3",
+      "page": 112,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-X01",
+        "19-Y03"
+      ]
+    },
+    {
+      "id": "AP72-19-4-systems-K7",
+      "term": "ナレッジマネジメント",
+      "category": "legacy-19-4",
+      "page": 112,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "19-X01",
+        "19-Y04",
+        "19-C04"
+      ]
+    },
+    {
+      "id": "AP72-20-1-innovation-K2",
+      "term": "プロダクトイノベーション",
+      "category": "legacy-20-1",
+      "page": 114,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "20-1",
+        "20-2",
+        "20-3",
+        "20-X01",
+        "20-Y01",
+        "20-C01",
+        "20-C02",
+        "20-C03"
+      ]
+    },
+    {
+      "id": "AP72-20-1-innovation-K3",
+      "term": "プロセスイノベーション",
+      "category": "legacy-20-1",
+      "page": 114,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "20-1",
+        "20-2",
+        "20-3",
+        "20-X01",
+        "20-Y01",
+        "20-C01",
+        "20-C02",
+        "20-C03"
+      ]
+    },
+    {
+      "id": "AP72-20-1-external-K1",
+      "term": "産学官連携",
+      "category": "legacy-20-1",
+      "page": 114,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "20-1",
+        "20-2",
+        "20-3",
+        "20-X01",
+        "20-Y01",
+        "20-C01",
+        "20-C02",
+        "20-C03"
+      ]
+    },
+    {
+      "id": "AP72-20-1-external-K3",
+      "term": "標準化戦略",
+      "category": "legacy-20-1",
+      "page": 114,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "20-1",
+        "20-2",
+        "20-3",
+        "20-X01",
+        "20-Y01",
+        "20-C01",
+        "20-C02",
+        "20-C03"
+      ]
+    },
+    {
+      "id": "AP72-21-1-ai-principles-K1",
+      "term": "人間中心のAI社会原則",
+      "category": "legacy-21-1",
+      "page": 117,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-1",
+        "21-2",
+        "21-Y01",
+        "21-Z01",
+        "21-Z02",
+        "21-3",
+        "22-Z05",
+        "21-C01",
+        "21-C02",
+        "21-C03"
+      ]
+    },
+    {
+      "id": "AP72-21-1-ai-principles-K6",
+      "term": "社会的受容性",
+      "category": "legacy-21-1",
+      "page": 117,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-1",
+        "21-2",
+        "21-Y01",
+        "21-Z01",
+        "21-Z02",
+        "21-3",
+        "22-Z05",
+        "21-C01",
+        "21-C02",
+        "21-C03"
+      ]
+    },
+    {
+      "id": "AP72-21-1-ai-risk-K6",
+      "term": "アルゴリズムのバイアス",
+      "category": "legacy-21-1",
+      "page": 117,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-1",
+        "21-2",
+        "21-Y01",
+        "21-Z01",
+        "21-Z02",
+        "21-3",
+        "22-Z05",
+        "21-C01",
+        "21-C02",
+        "21-C03"
+      ]
+    },
+    {
+      "id": "AP72-21-2-manufacturing-K1",
+      "term": "かんばん方式",
+      "category": "legacy-21-2",
+      "page": 118,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-X01",
+        "21-Y02"
+      ]
+    },
+    {
+      "id": "AP72-21-2-manufacturing-K2",
+      "term": "リーン生産",
+      "category": "legacy-21-2",
+      "page": 118,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-X01",
+        "21-Y02"
+      ]
+    },
+    {
+      "id": "AP72-21-2-manufacturing-K3",
+      "term": "セル生産",
+      "category": "legacy-21-2",
+      "page": 118,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-X01",
+        "21-Y02"
+      ]
+    },
+    {
+      "id": "AP72-21-2-manufacturing-K4",
+      "term": "個別生産",
+      "category": "legacy-21-2",
+      "page": 118,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-X01",
+        "21-Y02"
+      ]
+    },
+    {
+      "id": "AP72-21-2-manufacturing-K6",
+      "term": "連続生産",
+      "category": "legacy-21-2",
+      "page": 118,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-X01",
+        "21-Y02"
+      ]
+    },
+    {
+      "id": "AP72-21-2-manufacturing-K7",
+      "term": "受注生産",
+      "category": "legacy-21-2",
+      "page": 118,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-X01",
+        "21-Y02"
+      ]
+    },
+    {
+      "id": "AP72-21-2-manufacturing-K8",
+      "term": "見込み生産",
+      "category": "legacy-21-2",
+      "page": 118,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-X01",
+        "21-Y02"
+      ]
+    },
+    {
+      "id": "AP72-21-2-manufacturing-K14",
+      "term": "ファブレス",
+      "category": "legacy-21-2",
+      "page": 118,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-X01",
+        "21-Y02"
+      ]
+    },
+    {
+      "id": "AP72-21-2-engineering-K8",
+      "term": "FMS",
+      "category": "legacy-21-2",
+      "page": 118,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-X01",
+        "21-Y02"
+      ]
+    },
+    {
+      "id": "AP72-21-3-commerce-K6",
+      "term": "電子決済",
+      "category": "legacy-21-3",
+      "page": 118,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-2",
+        "21-X02",
+        "21-Y03",
+        "10-Y07",
+        "21-C04"
+      ]
+    },
+    {
+      "id": "AP72-21-3-commerce-K7",
+      "term": "電子マネー",
+      "category": "legacy-21-3",
+      "page": 118,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-2",
+        "21-X02",
+        "21-Y03",
+        "10-Y07",
+        "21-C04"
+      ]
+    },
+    {
+      "id": "AP72-21-3-commerce-K8",
+      "term": "QRコード決済",
+      "category": "legacy-21-3",
+      "page": 118,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-2",
+        "21-X02",
+        "21-Y03",
+        "10-Y07",
+        "21-C04"
+      ]
+    },
+    {
+      "id": "AP72-21-3-commerce-K9",
+      "term": "エスクロー",
+      "category": "legacy-21-3",
+      "page": 118,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-2",
+        "21-X02",
+        "21-Y03",
+        "10-Y07",
+        "21-C04"
+      ]
+    },
+    {
+      "id": "AP72-21-4-consumer-K2",
+      "term": "スマート家電",
+      "category": "legacy-21-4",
+      "page": 119,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-X02",
+        "21-Y04",
+        "21-C05"
+      ]
+    },
+    {
+      "id": "AP72-21-4-consumer-K4",
+      "term": "ホームネットワーク",
+      "category": "legacy-21-4",
+      "page": 119,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-X02",
+        "21-Y04",
+        "21-C05"
+      ]
+    },
+    {
+      "id": "AP72-21-4-consumer-K7",
+      "term": "スマートホーム",
+      "category": "legacy-21-4",
+      "page": 119,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-X02",
+        "21-Y04",
+        "21-C05"
+      ]
+    },
+    {
+      "id": "AP72-21-5-industrial-K2",
+      "term": "SCADA",
+      "category": "legacy-21-5",
+      "page": 120,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-3",
+        "21-X02",
+        "21-Y05",
+        "21-C06"
+      ]
+    },
+    {
+      "id": "AP72-21-5-industrial-K3",
+      "term": "DCS",
+      "category": "legacy-21-5",
+      "page": 120,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "21-3",
+        "21-X02",
+        "21-Y05",
+        "21-C06"
+      ]
+    },
+    {
+      "id": "AP72-22-1-management-K2",
+      "term": "OODAループ",
+      "category": "legacy-22-1",
+      "page": 122,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-X01",
+        "22-Y01",
+        "22-C01",
+        "22-C02",
+        "22-C03"
+      ]
+    },
+    {
+      "id": "AP72-22-1-management-K3",
+      "term": "TQM",
+      "category": "legacy-22-1",
+      "page": 122,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-X01",
+        "22-Y01",
+        "22-C01",
+        "22-C02",
+        "22-C03"
+      ]
+    },
+    {
+      "id": "AP72-22-1-management-K6",
+      "term": "協働システム",
+      "category": "legacy-22-1",
+      "page": 122,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-X01",
+        "22-Y01",
+        "22-C01",
+        "22-C02",
+        "22-C03"
+      ]
+    },
+    {
+      "id": "AP72-22-1-organization-K1",
+      "term": "職能別組織",
+      "category": "legacy-22-1",
+      "page": 123,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-X01",
+        "22-Y01",
+        "22-C01",
+        "22-C02",
+        "22-C03"
+      ]
+    },
+    {
+      "id": "AP72-22-1-organization-K6",
+      "term": "Off-JT",
+      "category": "legacy-22-1",
+      "page": 123,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-X01",
+        "22-Y01",
+        "22-C01",
+        "22-C02",
+        "22-C03"
+      ]
+    },
+    {
+      "id": "AP72-22-1-society-K1",
+      "term": "Society 5.0",
+      "category": "legacy-22-1",
+      "page": 124,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-X01",
+        "22-Y01",
+        "22-C01",
+        "22-C02",
+        "22-C03"
+      ]
+    },
+    {
+      "id": "AP72-22-1-society-K3",
+      "term": "ダイバーシティ",
+      "category": "legacy-22-1",
+      "page": 124,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-X01",
+        "22-Y01",
+        "22-C01",
+        "22-C02",
+        "22-C03"
+      ]
+    },
+    {
+      "id": "AP72-22-1-society-K4",
+      "term": "デジタルデバイド",
+      "category": "legacy-22-1",
+      "page": 124,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-X01",
+        "22-Y01",
+        "22-C01",
+        "22-C02",
+        "22-C03"
+      ]
+    },
+    {
+      "id": "AP72-22-1-society-K5",
+      "term": "SDGs",
+      "category": "legacy-22-1",
+      "page": 124,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-X01",
+        "22-Y01",
+        "22-C01",
+        "22-C02",
+        "22-C03"
+      ]
+    },
+    {
+      "id": "AP72-22-2-operations-K4",
+      "term": "在庫管理",
+      "category": "legacy-22-2",
+      "page": 124,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-3",
+        "22-4",
+        "22-X01",
+        "22-X02",
+        "22-Y02",
+        "22-Z01",
+        "22-Z02",
+        "22-Z03",
+        "22-Z04",
+        "22-Z05",
+        "22-Z06"
+      ]
+    },
+    {
+      "id": "AP72-22-2-operations-K7",
+      "term": "意思決定木",
+      "category": "legacy-22-2",
+      "page": 124,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-3",
+        "22-4",
+        "22-X01",
+        "22-X02",
+        "22-Y02",
+        "22-Z01",
+        "22-Z02",
+        "22-Z03",
+        "22-Z04",
+        "22-Z05",
+        "22-Z06"
+      ]
+    },
+    {
+      "id": "AP72-22-2-quality-K3",
+      "term": "動作分析",
+      "category": "legacy-22-2",
+      "page": 125,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-3",
+        "22-4",
+        "22-X01",
+        "22-X02",
+        "22-Y02",
+        "22-Z01",
+        "22-Z02",
+        "22-Z03",
+        "22-Z04",
+        "22-Z05",
+        "22-Z06"
+      ]
+    },
+    {
+      "id": "AP72-22-2-quality-K6",
+      "term": "新QC七つ道具",
+      "category": "legacy-22-2",
+      "page": 125,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-3",
+        "22-4",
+        "22-X01",
+        "22-X02",
+        "22-Y02",
+        "22-Z01",
+        "22-Z02",
+        "22-Z03",
+        "22-Z04",
+        "22-Z05",
+        "22-Z06"
+      ]
+    },
+    {
+      "id": "AP72-22-2-data-K10",
+      "term": "データバイアス",
+      "category": "legacy-22-2",
+      "page": 126,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-3",
+        "22-4",
+        "22-X01",
+        "22-X02",
+        "22-Y02",
+        "22-Z01",
+        "22-Z02",
+        "22-Z03",
+        "22-Z04",
+        "22-Z05",
+        "22-Z06"
+      ]
+    },
+    {
+      "id": "AP72-22-3-statements-K8",
+      "term": "棚卸資産",
+      "category": "legacy-22-3",
+      "page": 126,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-1",
+        "22-2",
+        "22-X02",
+        "22-Y03",
+        "22-Z07"
+      ]
+    },
+    {
+      "id": "AP72-22-3-analysis-K4",
+      "term": "当座比率",
+      "category": "legacy-22-3",
+      "page": 127,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-1",
+        "22-2",
+        "22-X02",
+        "22-Y03",
+        "22-Z07"
+      ]
+    },
+    {
+      "id": "AP72-22-3-cost-K8",
+      "term": "全部原価計算",
+      "category": "legacy-22-3",
+      "page": 128,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-1",
+        "22-2",
+        "22-X02",
+        "22-Y03",
+        "22-Z07"
+      ]
+    },
+    {
+      "id": "AP72-22-3-cost-K9",
+      "term": "直接原価計算",
+      "category": "legacy-22-3",
+      "page": 128,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-1",
+        "22-2",
+        "22-X02",
+        "22-Y03",
+        "22-Z07"
+      ]
+    },
+    {
+      "id": "AP72-22-3-cost-K12",
+      "term": "差異分析",
+      "category": "legacy-22-3",
+      "page": 128,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-1",
+        "22-2",
+        "22-X02",
+        "22-Y03",
+        "22-Z07"
+      ]
+    },
+    {
+      "id": "AP72-22-3-investment-K1",
+      "term": "資金繰り",
+      "category": "legacy-22-3",
+      "page": 128,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-1",
+        "22-2",
+        "22-X02",
+        "22-Y03",
+        "22-Z07"
+      ]
+    },
+    {
+      "id": "AP72-22-3-investment-K6",
+      "term": "予算管理",
+      "category": "legacy-22-3",
+      "page": 128,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "22-1",
+        "22-2",
+        "22-X02",
+        "22-Y03",
+        "22-Z07"
+      ]
+    },
+    {
+      "id": "AP72-23-1-rights-K6",
+      "term": "回路配置利用権",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-rights-K7",
+      "term": "パリ条約",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-rights-K8",
+      "term": "ベルヌ条約",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-rights-K9",
+      "term": "PCT",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-rights-K10",
+      "term": "TRIPS",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-rights-K11",
+      "term": "WIPO",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-copyright-K1",
+      "term": "無方式主義",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-copyright-K3",
+      "term": "著作財産権",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-copyright-K4",
+      "term": "複製権",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-copyright-K5",
+      "term": "公衆送信権",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-copyright-K7",
+      "term": "二次的著作物",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-copyright-K8",
+      "term": "引用",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-copyright-K9",
+      "term": "情報解析",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-copyright-K10",
+      "term": "非享受利用",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-copyright-K11",
+      "term": "差止請求権",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-1-industrial-K8",
+      "term": "ソフトウェア特許",
+      "category": "legacy-23-1",
+      "page": 129,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-1",
+        "23-Y01",
+        "23-Z03"
+      ]
+    },
+    {
+      "id": "AP72-23-2-securitylaw-K3",
+      "term": "サイバーセキュリティ基本法",
+      "category": "legacy-23-2",
+      "page": 130,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-2",
+        "23-Y02",
+        "23-Z02"
+      ]
+    },
+    {
+      "id": "AP72-23-2-securitylaw-K4",
+      "term": "刑法",
+      "category": "legacy-23-2",
+      "page": 130,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-2",
+        "23-Y02",
+        "23-Z02"
+      ]
+    },
+    {
+      "id": "AP72-23-2-securitylaw-K5",
+      "term": "不正指令電磁的記録",
+      "category": "legacy-23-2",
+      "page": 130,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-2",
+        "23-Y02",
+        "23-Z02"
+      ]
+    },
+    {
+      "id": "AP72-23-2-securitylaw-K7",
+      "term": "マイナンバー法",
+      "category": "legacy-23-2",
+      "page": 130,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-2",
+        "23-Y02",
+        "23-Z02"
+      ]
+    },
+    {
+      "id": "AP72-23-3-labor-K2",
+      "term": "労働契約法",
+      "category": "legacy-23-3",
+      "page": 131,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-3",
+        "23-X01",
+        "23-Y03",
+        "23-Z01",
+        "23-Z04"
+      ]
+    },
+    {
+      "id": "AP72-23-3-labor-K7",
+      "term": "男女雇用機会均等法",
+      "category": "legacy-23-3",
+      "page": 131,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-3",
+        "23-X01",
+        "23-Y03",
+        "23-Z01",
+        "23-Z04"
+      ]
+    },
+    {
+      "id": "AP72-23-3-trade-K5",
+      "term": "民法",
+      "category": "legacy-23-3",
+      "page": 132,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-3",
+        "23-X01",
+        "23-Y03",
+        "23-Z01",
+        "23-Z04"
+      ]
+    },
+    {
+      "id": "AP72-23-3-trade-K6",
+      "term": "契約不適合責任",
+      "category": "legacy-23-3",
+      "page": 132,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-3",
+        "23-X01",
+        "23-Y03",
+        "23-Z01",
+        "23-Z04"
+      ]
+    },
+    {
+      "id": "AP72-23-4-law-K3",
+      "term": "消費者契約法",
+      "category": "legacy-23-4",
+      "page": 132,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-X02",
+        "23-Y04",
+        "23-C01",
+        "23-C02",
+        "23-C03",
+        "23-C04",
+        "23-C05"
+      ]
+    },
+    {
+      "id": "AP72-23-4-ethics-K4",
+      "term": "AIガバナンス",
+      "category": "legacy-23-4",
+      "page": 133,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-X02",
+        "23-Y04",
+        "23-C01",
+        "23-C02",
+        "23-C03",
+        "23-C04",
+        "23-C05"
+      ]
+    },
+    {
+      "id": "AP72-23-5-standards-K11",
+      "term": "フォーラム標準",
+      "category": "legacy-23-5",
+      "page": 134,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-4",
+        "23-Y05",
+        "23-C06",
+        "13-C05"
+      ]
+    },
+    {
+      "id": "AP72-23-5-conformity-K8",
+      "term": "JISマーク",
+      "category": "legacy-23-5",
+      "page": 135,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-4",
+        "23-Y05",
+        "23-C06",
+        "13-C05"
+      ]
+    },
+    {
+      "id": "AP72-23-5-development-K3",
+      "term": "JIS X25010",
+      "category": "legacy-23-5",
+      "page": 136,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-4",
+        "23-Y05",
+        "23-C06",
+        "13-C05"
+      ]
+    },
+    {
+      "id": "AP72-23-5-development-K4",
+      "term": "SQuaRE",
+      "category": "legacy-23-5",
+      "page": 136,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "23-4",
+        "23-Y05",
+        "23-C06",
+        "13-C05"
       ]
     }
   ]
