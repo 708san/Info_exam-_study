@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "baselineCommit": "73650a461f7a59cc411e53abc312ddc51f110110",
+  "baselineCommit": "d0f02d55d1619e9279d7ba4818445d20c3d48de9",
   "source": "curriculum/coverage.json",
   "method": "原典本文テキストと代表ページ画像から独自の到達目標を設定。用語候補は照合対象。本文の字面検索は発見補助のみ。短語・別名・文脈による誤判定あり。",
   "metrics": {
-    "groups": 222,
-    "keywords": 2134,
-    "noLiteralHits": 694,
-    "categories": 32
+    "groups": 296,
+    "keywords": 2914,
+    "noLiteralHits": 995,
+    "categories": 42
   },
   "findings": [
     {
@@ -11276,6 +11276,5056 @@
         "09-Y05",
         "09-Z01",
         "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-1-1-K2",
+      "term": "ネットワーク社会",
+      "category": "legacy-10-1",
+      "page": 43,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-2-K4",
+      "term": "従量制",
+      "category": "legacy-10-1",
+      "page": 43,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-2-K5",
+      "term": "月額固定料金",
+      "category": "legacy-10-1",
+      "page": 43,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-2-K8",
+      "term": "パケット交換網",
+      "category": "legacy-10-1",
+      "page": 43,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-2-K9",
+      "term": "回線交換網",
+      "category": "legacy-10-1",
+      "page": 43,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-2-K10",
+      "term": "センサーネットワーク",
+      "category": "legacy-10-1",
+      "page": 43,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-3-K3",
+      "term": "光ファイバケーブル",
+      "category": "legacy-10-1",
+      "page": 43,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-6-K6",
+      "term": "トラフィック理論",
+      "category": "legacy-10-1",
+      "page": 43,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-6-K9",
+      "term": "アーランB式",
+      "category": "legacy-10-1",
+      "page": 43,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-6-K11",
+      "term": "トラフィック設計",
+      "category": "legacy-10-1",
+      "page": 43,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-7-K3",
+      "term": "アドレスクラス",
+      "category": "legacy-10-1",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-7-K4",
+      "term": "グローバルIPアドレス",
+      "category": "legacy-10-1",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-7-K5",
+      "term": "プライベートIPアドレス",
+      "category": "legacy-10-1",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-7-K6",
+      "term": "IPマスカレード",
+      "category": "legacy-10-1",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-7-K8",
+      "term": "オーバーレイネットワーク",
+      "category": "legacy-10-1",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-7-K11",
+      "term": "TLD",
+      "category": "legacy-10-1",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-7-K13",
+      "term": "ユビキタス",
+      "category": "legacy-10-1",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-7-K14",
+      "term": "パーベイシブ",
+      "category": "legacy-10-1",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-1-7-K15",
+      "term": "セキュリティプロトコル",
+      "category": "legacy-10-1",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-4",
+        "10-X01",
+        "10-Y01",
+        "10-2",
+        "10-5",
+        "10-Y03"
+      ]
+    },
+    {
+      "id": "AP72-10-2-1b-K1",
+      "term": "OSI基本参照モデル",
+      "category": "legacy-10-2",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-1b-K6",
+      "term": "セション層",
+      "category": "legacy-10-2",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-1c-K2",
+      "term": "Xシリーズ",
+      "category": "legacy-10-2",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-1c-K3",
+      "term": "Vシリーズ",
+      "category": "legacy-10-2",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-2-K6",
+      "term": "公衆回線",
+      "category": "legacy-10-2",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-3-K3",
+      "term": "カスケード接続",
+      "category": "legacy-10-2",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-3-K4",
+      "term": "スイッチングハブ",
+      "category": "legacy-10-2",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-3-K6",
+      "term": "回線接続装置",
+      "category": "legacy-10-2",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-3-K11",
+      "term": "プロキシサーバ",
+      "category": "legacy-10-2",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-3-K12",
+      "term": "リバースプロキシサーバ",
+      "category": "legacy-10-2",
+      "page": 44,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-4-K4",
+      "term": "ベーシック手順",
+      "category": "legacy-10-2",
+      "page": 45,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-4-K7",
+      "term": "セレクティング方式",
+      "category": "legacy-10-2",
+      "page": 45,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-4-K9",
+      "term": "マルチリンク手順",
+      "category": "legacy-10-2",
+      "page": 45,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-4-K10",
+      "term": "相手固定",
+      "category": "legacy-10-2",
+      "page": 45,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-4-K11",
+      "term": "交換方式",
+      "category": "legacy-10-2",
+      "page": 45,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-4-K12",
+      "term": "コネクション方式",
+      "category": "legacy-10-2",
+      "page": 45,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-4-K13",
+      "term": "コネクションレス方式",
+      "category": "legacy-10-2",
+      "page": 45,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-4-K14",
+      "term": "パリティチェック",
+      "category": "legacy-10-2",
+      "page": 45,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-2-4-K19",
+      "term": "フラグ同期",
+      "category": "legacy-10-2",
+      "page": 45,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-X01",
+        "01-X05",
+        "10-Y02",
+        "10-1",
+        "01-Y07",
+        "10-Z01"
+      ]
+    },
+    {
+      "id": "AP72-10-3-1a-K3",
+      "term": "ウェルノウンポート",
+      "category": "legacy-10-3",
+      "page": 45,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ]
+    },
+    {
+      "id": "AP72-10-3-1a-K5",
+      "term": "ヘッダー",
+      "category": "legacy-10-3",
+      "page": 45,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ]
+    },
+    {
+      "id": "AP72-10-3-1c-K2",
+      "term": "サブネットアドレス",
+      "category": "legacy-10-3",
+      "page": 45,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ]
+    },
+    {
+      "id": "AP72-10-3-1e-K6",
+      "term": "TELNET",
+      "category": "legacy-10-3",
+      "page": 45,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ]
+    },
+    {
+      "id": "AP72-10-3-1f-K9",
+      "term": "IEEE802.11b",
+      "category": "legacy-10-3",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ]
+    },
+    {
+      "id": "AP72-10-3-1f-K10",
+      "term": "IEEE802.11g",
+      "category": "legacy-10-3",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ]
+    },
+    {
+      "id": "AP72-10-3-1f-K12",
+      "term": "IEEE802.11ac",
+      "category": "legacy-10-3",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ]
+    },
+    {
+      "id": "AP72-10-3-1f-K13",
+      "term": "IEEE802.11ax",
+      "category": "legacy-10-3",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ]
+    },
+    {
+      "id": "AP72-10-3-1f-K15",
+      "term": "Wi-Fi5",
+      "category": "legacy-10-3",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ]
+    },
+    {
+      "id": "AP72-10-3-1f-K16",
+      "term": "Wi-Fi6",
+      "category": "legacy-10-3",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ]
+    },
+    {
+      "id": "AP72-10-3-1f-K17",
+      "term": "Wi-Fi6E",
+      "category": "legacy-10-3",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ]
+    },
+    {
+      "id": "AP72-10-3-1g-K2",
+      "term": "分散オブジェクト技術",
+      "category": "legacy-10-3",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ]
+    },
+    {
+      "id": "AP72-10-3-1g-K3",
+      "term": "オブジェクトサービス",
+      "category": "legacy-10-3",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ]
+    },
+    {
+      "id": "AP72-10-3-1g-K4",
+      "term": "リクエストアプリケーションオブジェクト",
+      "category": "legacy-10-3",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-1",
+        "10-2",
+        "10-3",
+        "10-X02",
+        "10-Y03",
+        "10-Y04",
+        "10-Z02"
+      ]
+    },
+    {
+      "id": "AP72-10-4-1b-K2",
+      "term": "障害の切分け",
+      "category": "legacy-10-4",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-5",
+        "10-X02",
+        "10-Y05"
+      ]
+    },
+    {
+      "id": "AP72-10-4-1b-K3",
+      "term": "障害原因の特定",
+      "category": "legacy-10-4",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-5",
+        "10-X02",
+        "10-Y05"
+      ]
+    },
+    {
+      "id": "AP72-10-4-1b-K4",
+      "term": "復旧措置",
+      "category": "legacy-10-4",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-5",
+        "10-X02",
+        "10-Y05"
+      ]
+    },
+    {
+      "id": "AP72-10-4-1b-K5",
+      "term": "死活監視",
+      "category": "legacy-10-4",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-5",
+        "10-X02",
+        "10-Y05"
+      ]
+    },
+    {
+      "id": "AP72-10-4-1c-K1",
+      "term": "トラフィック監視",
+      "category": "legacy-10-4",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-5",
+        "10-X02",
+        "10-Y05"
+      ]
+    },
+    {
+      "id": "AP72-10-4-2-K9",
+      "term": "パケットアナライザー",
+      "category": "legacy-10-4",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-5",
+        "10-X02",
+        "10-Y05"
+      ]
+    },
+    {
+      "id": "AP72-10-4-3-K3",
+      "term": "SNMPエージェント",
+      "category": "legacy-10-4",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-5",
+        "10-X02",
+        "10-Y05"
+      ]
+    },
+    {
+      "id": "AP72-10-4-3-K4",
+      "term": "SNMP管理ステーション",
+      "category": "legacy-10-4",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-5",
+        "10-X02",
+        "10-Y05"
+      ]
+    },
+    {
+      "id": "AP72-10-4-3-K5",
+      "term": "get要求",
+      "category": "legacy-10-4",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-5",
+        "10-X02",
+        "10-Y05"
+      ]
+    },
+    {
+      "id": "AP72-10-4-3-K6",
+      "term": "put要求",
+      "category": "legacy-10-4",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-5",
+        "10-X02",
+        "10-Y05"
+      ]
+    },
+    {
+      "id": "AP72-10-4-3-K7",
+      "term": "trap要求",
+      "category": "legacy-10-4",
+      "page": 46,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-5",
+        "10-X02",
+        "10-Y05"
+      ]
+    },
+    {
+      "id": "AP72-10-5-1a-K3",
+      "term": "IMAP4",
+      "category": "legacy-10-5",
+      "page": 47,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-1a-K7",
+      "term": "Webメール",
+      "category": "legacy-10-5",
+      "page": 47,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-1c-K2",
+      "term": "アップロード",
+      "category": "legacy-10-5",
+      "page": 47,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-1c-K3",
+      "term": "ダウンロード",
+      "category": "legacy-10-5",
+      "page": 47,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-1d-K1",
+      "term": "全文検索型",
+      "category": "legacy-10-5",
+      "page": 47,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-1d-K2",
+      "term": "ロボット型",
+      "category": "legacy-10-5",
+      "page": 47,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-2-K3",
+      "term": "相手固定接続",
+      "category": "legacy-10-5",
+      "page": 47,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-2-K4",
+      "term": "プライベートIPアドレス",
+      "category": "legacy-10-5",
+      "page": 47,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-4-K2",
+      "term": "ピアツーピア形式",
+      "category": "legacy-10-5",
+      "page": 47,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-4-K3",
+      "term": "クライアントサーバ形式",
+      "category": "legacy-10-5",
+      "page": 47,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-5-K1",
+      "term": "専用線サービス",
+      "category": "legacy-10-5",
+      "page": 48,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-5-K2",
+      "term": "回線交換サービス",
+      "category": "legacy-10-5",
+      "page": 48,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-5-K3",
+      "term": "パケット交換サービス",
+      "category": "legacy-10-5",
+      "page": 48,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-5-K5",
+      "term": "IPセントレックス",
+      "category": "legacy-10-5",
+      "page": 48,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-5-K8",
+      "term": "衛星通信サービス",
+      "category": "legacy-10-5",
+      "page": 48,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-5-K9",
+      "term": "国際通信サービス",
+      "category": "legacy-10-5",
+      "page": 48,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-6a-K6",
+      "term": "ローカル5G",
+      "category": "legacy-10-5",
+      "page": 48,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-6a-K7",
+      "term": "SA方式",
+      "category": "legacy-10-5",
+      "page": 48,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-6a-K8",
+      "term": "NSA方式",
+      "category": "legacy-10-5",
+      "page": 48,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-6a-K11",
+      "term": "SIMカード",
+      "category": "legacy-10-5",
+      "page": 48,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-6b-K5",
+      "term": "テレマティクス",
+      "category": "legacy-10-5",
+      "page": 48,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-6c-K5",
+      "term": "ドーマント",
+      "category": "legacy-10-5",
+      "page": 48,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-10-5-6c-K14",
+      "term": "IoTエリアネットワーク",
+      "category": "legacy-10-5",
+      "page": 48,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "10-3",
+        "10-5",
+        "10-X02",
+        "10-Y06",
+        "10-Y07",
+        "10-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-1-1-K5",
+      "term": "責任追跡性",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-1-K8",
+      "term": "多層防御",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-1-K9",
+      "term": "セキュリティバイデザイン",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-1-K10",
+      "term": "セキュアバイデザイン",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-1-K11",
+      "term": "プライバシーバイデザイン",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-2-K4",
+      "term": "サイバー攻撃",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3a-K12",
+      "term": "クラッキング",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3a-K15",
+      "term": "アクセス権の誤設定",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3a-K17",
+      "term": "破損",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3a-K22",
+      "term": "故意",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3a-K23",
+      "term": "過失",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3a-K24",
+      "term": "誤謬",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3a-K26",
+      "term": "妨害行為",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3a-K27",
+      "term": "SNSの悪用",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3a-K28",
+      "term": "踏み台",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3a-K29",
+      "term": "スパム",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3a-K30",
+      "term": "AIに対する脅威",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3b-K1",
+      "term": "コンピュータウイルス",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3b-K2",
+      "term": "マクロウイルス",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3b-K6",
+      "term": "C&Cサーバ",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3b-K13",
+      "term": "ポリモーフィック型",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3b-K14",
+      "term": "メタモーフィック型",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3b-K16",
+      "term": "エクスプロイトコード",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-3b-K17",
+      "term": "エクスプロイトキット",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-4-K2",
+      "term": "セキュリティホール",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-4-K3",
+      "term": "人的脆弱性",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-4-K4",
+      "term": "内部統制の不備",
+      "category": "legacy-11-1",
+      "page": 49,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-5-K5",
+      "term": "状況的犯罪予防",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-5-K6",
+      "term": "割れ窓理論",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-5-K7",
+      "term": "防犯環境設計",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-6-K1",
+      "term": "スクリプトキディ",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-6-K2",
+      "term": "ボットハーダー",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-6-K3",
+      "term": "内部犯",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-6-K4",
+      "term": "愉快犯",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-6-K5",
+      "term": "詐欺犯",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-6-K6",
+      "term": "故意犯",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-6-K7",
+      "term": "ダークウェブ",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-6-K8",
+      "term": "金銭奪取",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-6-K9",
+      "term": "ダブルエクストーション",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-6-K10",
+      "term": "ハクティビズム",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-6-K11",
+      "term": "サイバーテロリズム",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-6-K12",
+      "term": "リークサイト",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K5",
+      "term": "クレデンシャルスタッフィング",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K9",
+      "term": "ドライブバイダウンロード",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K14",
+      "term": "オープンリダイレクト",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K17",
+      "term": "オープンリレー",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K27",
+      "term": "クリプトジャッキング",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K30",
+      "term": "やり取り型攻撃",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K31",
+      "term": "SEOポイズニング",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K34",
+      "term": "テンペスト攻撃",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K35",
+      "term": "プローブ攻撃",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K36",
+      "term": "タイミング攻撃",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K37",
+      "term": "電力解析攻撃",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K38",
+      "term": "オープンリゾルバ",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K39",
+      "term": "バージョンロールバック攻撃",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K43",
+      "term": "フットプリンティング",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-7-K44",
+      "term": "ポートスキャン",
+      "category": "legacy-11-1",
+      "page": 50,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8a-K2",
+      "term": "共通鍵暗号方式",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8a-K3",
+      "term": "公開鍵暗号方式",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8a-K4",
+      "term": "RSA暗号",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8a-K13",
+      "term": "一方向性",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8a-K20",
+      "term": "乱数生成",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8a-K22",
+      "term": "ストレージ暗号化",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8a-K23",
+      "term": "ファイル暗号化",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8b-K3",
+      "term": "検証鍵",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8b-K4",
+      "term": "XMLデジタル署名",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8b-K6",
+      "term": "メッセージダイジェスト",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8b-K11",
+      "term": "リスクベース認証",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8c-K8",
+      "term": "FIDO UAF",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8c-K9",
+      "term": "FIDO U2F",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8c-K12",
+      "term": "EMV 3-Dセキュア",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8c-K17",
+      "term": "セキュリティトークン",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8d-K1",
+      "term": "静脈パターン認証",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8d-K2",
+      "term": "虹彩認証",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8d-K3",
+      "term": "顔認証",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8d-K4",
+      "term": "網膜認証",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8d-K5",
+      "term": "声紋認証",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8d-K6",
+      "term": "署名認証",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8e-K2",
+      "term": "デジタル証明書",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8e-K5",
+      "term": "中間CA証明書",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8e-K7",
+      "term": "クライアント証明書",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8e-K12",
+      "term": "GPKI",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-1-8e-K13",
+      "term": "BCA",
+      "category": "legacy-11-1",
+      "page": 51,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-2",
+        "11-Y01",
+        "11-Y02",
+        "11-Y03",
+        "11-Y04",
+        "11-3",
+        "11-4"
+      ]
+    },
+    {
+      "id": "AP72-11-2-1-K1",
+      "term": "情報セキュリティポリシー",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-1-K2",
+      "term": "JIS Q31000",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-1-K3",
+      "term": "情報セキュリティ事象",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-1-K4",
+      "term": "情報セキュリティインシデント",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-1-K5",
+      "term": "アカウント管理",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2a-K1",
+      "term": "情報資産台帳",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2b-K1",
+      "term": "財産損失",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2b-K2",
+      "term": "責任損失",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2b-K3",
+      "term": "純収益の喪失",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2b-K4",
+      "term": "人的損失",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2b-K5",
+      "term": "オペレーショナルリスク",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2b-K6",
+      "term": "サプライチェーンリスク",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2b-K7",
+      "term": "地政学的リスク",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2b-K13",
+      "term": "コスト要因",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2c-K1",
+      "term": "リスク受容基準",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2c-K2",
+      "term": "リスクレベル",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2c-K3",
+      "term": "リスクマトリックス",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2c-K11",
+      "term": "定性的分析",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2c-K12",
+      "term": "定量的分析",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2d-K2",
+      "term": "リスクヘッジ",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2d-K6",
+      "term": "リスク共有",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2d-K7",
+      "term": "リスク移転",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2d-K8",
+      "term": "リスク分散",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2d-K9",
+      "term": "リスク保有",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2d-K12",
+      "term": "リスク対応計画",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-2d-K14",
+      "term": "リスクコミュニケーション",
+      "category": "legacy-11-2",
+      "page": 52,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-3-K1",
+      "term": "緊急事態の区分",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-3-K6",
+      "term": "被害状況の調査",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K1",
+      "term": "情報セキュリティ方針",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K2",
+      "term": "情報セキュリティ目的",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K3",
+      "term": "情報セキュリティ対策基準",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K4",
+      "term": "情報管理規程",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K5",
+      "term": "秘密情報管理規程",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K6",
+      "term": "文書管理規程",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K7",
+      "term": "インシデント対応規程",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K8",
+      "term": "教育の規程",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K9",
+      "term": "プライバシーポリシー",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K10",
+      "term": "職務規程",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K11",
+      "term": "罰則の規程",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K12",
+      "term": "対外説明の規程",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K13",
+      "term": "例外の規程",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K14",
+      "term": "規則更新の規程",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K15",
+      "term": "規程の承認手続",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-4-K16",
+      "term": "ソーシャルメディアガイドライン",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-5-K3",
+      "term": "ISO/IEC27002",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-5-K5",
+      "term": "JIS Q27002",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-6-K3",
+      "term": "インシデントレスポンス",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-7-K1",
+      "term": "情報セキュリティ委員会",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-7-K5",
+      "term": "エシカルハッカー",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-7-K6",
+      "term": "サイバーセキュリティ戦略本部",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-7-K7",
+      "term": "NISC",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-7-K8",
+      "term": "IPAセキュリティセンター",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-7-K14",
+      "term": "Trusted Web",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-7-K15",
+      "term": "コンピュータ不正アクセス届出制度",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-7-K16",
+      "term": "コンピュータウイルス届出制度",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-7-K17",
+      "term": "脆弱性関連情報に関する届出制度",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-7-K18",
+      "term": "情報セキュリティサービス基準",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-7-K19",
+      "term": "情報セキュリティサービス審査登録制度",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-7-K21",
+      "term": "情報セキュリティ早期警戒パートナーシップ",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-7-K22",
+      "term": "NOTICE",
+      "category": "legacy-11-2",
+      "page": 53,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-8-K1",
+      "term": "コンピュータウイルス対策基準",
+      "category": "legacy-11-2",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-8-K2",
+      "term": "コンピュータ不正アクセス対策基準",
+      "category": "legacy-11-2",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-8-K3",
+      "term": "脆弱性関連情報に関する取扱規程",
+      "category": "legacy-11-2",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-8-K4",
+      "term": "統一基準群",
+      "category": "legacy-11-2",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-8-K6",
+      "term": "中小企業の情報セキュリティ対策ガイドライン",
+      "category": "legacy-11-2",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-8-K7",
+      "term": "IoTセキュリティガイドライン",
+      "category": "legacy-11-2",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-8-K8",
+      "term": "サイバー・フィジカル・セキュリティ対策フレームワーク",
+      "category": "legacy-11-2",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-2-8-K9",
+      "term": "金融機関等コンピュータシステムの安全対策基準",
+      "category": "legacy-11-2",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-1",
+        "11-X01",
+        "11-Y05",
+        "11-Y06",
+        "11-5",
+        "04-4",
+        "11-Z01",
+        "11-Z03",
+        "11-Z04",
+        "11-Z06",
+        "11-C01"
+      ]
+    },
+    {
+      "id": "AP72-11-3-1-K1",
+      "term": "セキュリティ機能要件",
+      "category": "legacy-11-3",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-X01",
+        "11-Y07",
+        "11-Z05"
+      ]
+    },
+    {
+      "id": "AP72-11-3-1-K2",
+      "term": "セキュリティ保証要件",
+      "category": "legacy-11-3",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-X01",
+        "11-Y07",
+        "11-Z05"
+      ]
+    },
+    {
+      "id": "AP72-11-3-1-K10",
+      "term": "バグバウンティプログラム",
+      "category": "legacy-11-3",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-X01",
+        "11-Y07",
+        "11-Z05"
+      ]
+    },
+    {
+      "id": "AP72-11-3-1-K12",
+      "term": "セキュリティ要件リスト",
+      "category": "legacy-11-3",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-X01",
+        "11-Y07",
+        "11-Z05"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1a-K1",
+      "term": "内部不正防止ガイドライン",
+      "category": "legacy-11-4",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1a-K2",
+      "term": "情報セキュリティ啓発",
+      "category": "legacy-11-4",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1a-K3",
+      "term": "標的型メール訓練",
+      "category": "legacy-11-4",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1a-K4",
+      "term": "レッドチーム演習",
+      "category": "legacy-11-4",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1a-K5",
+      "term": "認証情報の管理",
+      "category": "legacy-11-4",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1a-K6",
+      "term": "UBA",
+      "category": "legacy-11-4",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1a-K8",
+      "term": "セキュリティクリアランス",
+      "category": "legacy-11-4",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1a-K9",
+      "term": "秘密保持契約",
+      "category": "legacy-11-4",
+      "page": 54,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1b-K1",
+      "term": "セキュリティパッチ",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1b-K3",
+      "term": "脆弱性管理",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1b-K9",
+      "term": "検疫ネットワーク",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1b-K10",
+      "term": "URLフィルタリング",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1b-K11",
+      "term": "コンテンツフィルタリング",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1b-K12",
+      "term": "セキュアエレメント",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1b-K15",
+      "term": "UEFI",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1b-K20",
+      "term": "IoTのセキュリティ",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1b-K21",
+      "term": "制御システムのセキュリティ",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1b-K22",
+      "term": "電子透かし",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1b-K25",
+      "term": "脅威インテリジェンス",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1b-K26",
+      "term": "OSINT",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1b-K27",
+      "term": "AI for Security",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1b-K28",
+      "term": "Security for AI",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1c-K1",
+      "term": "マルウェア対策ソフト",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1c-K11",
+      "term": "許可リスト",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1c-K12",
+      "term": "拒否リスト",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1c-K13",
+      "term": "フォールスネガティブ",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1c-K14",
+      "term": "フォールスポジティブ",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1c-K15",
+      "term": "SSL/TLSアクセラレーター",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1d-K2",
+      "term": "RAS技術",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1d-K3",
+      "term": "耐震耐火設備",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1d-K5",
+      "term": "多重化技術",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1d-K7",
+      "term": "ハウジングセキュリティ",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1d-K9",
+      "term": "セキュリティゲート",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1d-K12",
+      "term": "施錠管理",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1d-K14",
+      "term": "機械警備",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1d-K15",
+      "term": "クリアデスク",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1d-K16",
+      "term": "クリアスクリーン",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1d-K18",
+      "term": "USBキー",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1d-K19",
+      "term": "セキュリティケーブル",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1d-K20",
+      "term": "記憶媒体の管理",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-4-1d-K21",
+      "term": "処分又は再利用",
+      "category": "legacy-11-4",
+      "page": 55,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-3",
+        "11-4",
+        "11-5",
+        "11-X02",
+        "11-Y08",
+        "11-Y10",
+        "11-Z02"
+      ]
+    },
+    {
+      "id": "AP72-11-5-1-K2",
+      "term": "SSL/TLS",
+      "category": "legacy-11-5",
+      "page": 56,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-2-K1",
+      "term": "ベイジアンフィルタリング",
+      "category": "legacy-11-5",
+      "page": 56,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-3-K3",
+      "term": "最小特権",
+      "category": "legacy-11-5",
+      "page": 56,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-3-K4",
+      "term": "トラステッドOS",
+      "category": "legacy-11-5",
+      "page": 56,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-4-K1",
+      "term": "パケットフィルタリング",
+      "category": "legacy-11-5",
+      "page": 56,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-4-K2",
+      "term": "ステートフルパケットフィルタリング",
+      "category": "legacy-11-5",
+      "page": 56,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-4-K3",
+      "term": "MACアドレスフィルタリング",
+      "category": "legacy-11-5",
+      "page": 56,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-5-K1",
+      "term": "データベース暗号化",
+      "category": "legacy-11-5",
+      "page": 56,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-5-K2",
+      "term": "データベースアクセス制御",
+      "category": "legacy-11-5",
+      "page": 56,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-5-K3",
+      "term": "データベースバックアップ",
+      "category": "legacy-11-5",
+      "page": 56,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-5-K4",
+      "term": "ログの取得",
+      "category": "legacy-11-5",
+      "page": 56,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-6-K1",
+      "term": "セキュアプログラミング",
+      "category": "legacy-11-5",
+      "page": 57,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-6-K2",
+      "term": "ソースコード静的検査",
+      "category": "legacy-11-5",
+      "page": 57,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-6-K3",
+      "term": "プログラムの動的検査",
+      "category": "legacy-11-5",
+      "page": 57,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-6-K5",
+      "term": "コンテナセキュリティ",
+      "category": "legacy-11-5",
+      "page": 57,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-6-K6",
+      "term": "Same Origin Policy",
+      "category": "legacy-11-5",
+      "page": 57,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-6-K10",
+      "term": "バッファオーバーフロー対策",
+      "category": "legacy-11-5",
+      "page": 57,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-6-K11",
+      "term": "クロスサイトスクリプティング対策",
+      "category": "legacy-11-5",
+      "page": 57,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
+      ]
+    },
+    {
+      "id": "AP72-11-5-6-K12",
+      "term": "SQLインジェクション対策",
+      "category": "legacy-11-5",
+      "page": 57,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "11-2",
+        "11-3",
+        "11-X02",
+        "11-Y09",
+        "11-Y10",
+        "11-4",
+        "09-Y06"
       ]
     }
   ]
