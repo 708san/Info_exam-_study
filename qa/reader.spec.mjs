@@ -69,13 +69,15 @@ test('continuous reader scroll, full width, zoom, bookmarks and page resume',asy
  await expect(page.locator('#total')).toHaveText('/ 3');await expect(page.locator('.continuous-page[data-page="1"] canvas')).toBeVisible({timeout:30000});
  await expect(page.locator('.continuous-page[data-page="2"] canvas')).toBeAttached({timeout:30000});
  expect(await page.locator('.continuous-page[data-page="1"]').evaluate(e=>e.getBoundingClientRect().width/document.querySelector('#viewport').clientWidth)).toBeGreaterThan(.95);
- await page.waitForTimeout(400);
+ await expect(page.locator('#study')).not.toHaveAttribute('inert','',{timeout:30000});
  await page.locator('#viewport').evaluate(v=>{const p=v.querySelector('[data-page="2"]');v.scrollTop+=p.getBoundingClientRect().top-v.getBoundingClientRect().top});
  await expect(page.locator('#page')).toHaveValue('2',{timeout:15000});
  await page.locator('#mark').click();await expect(page.locator('#mark')).toContainText('解除');await page.locator('#memo').fill('continuous memo');
+ await page.locator('#annotationToolsToggle').click();await page.locator('#annotate').click();await page.locator('.continuous-page[data-page="2"] .continuous-annotations').click({position:{x:20,y:30}});await page.locator('.continuous-page[data-page="2"] .continuous-annotations').click({position:{x:110,y:60}});await expect(page.locator('.continuous-page[data-page="2"] .pdf-highlight')).toHaveCount(1);
+
  await page.locator('#zoom').selectOption('2.5');await expect.poll(()=>page.locator('.continuous-page[data-page="2"]').evaluate(e=>e.getBoundingClientRect().width/document.querySelector('#viewport').clientWidth)).toBeGreaterThan(2.4);
  await expect(page.locator('#page')).toHaveValue('2');
- await page.reload();await expect(page.locator('#page')).toHaveValue('2',{timeout:30000});await expect(page.locator('#memo')).toHaveValue('continuous memo');await expect(page.locator('#zoom')).toHaveValue('2.5');await expect(page.locator('#mark')).toContainText('解除');
+ await page.reload();await expect(page.locator('#page')).toHaveValue('2',{timeout:30000});await expect(page.locator('#memo')).toHaveValue('continuous memo');await expect(page.locator('#zoom')).toHaveValue('2.5');await expect(page.locator('#mark')).toContainText('解除');await expect(page.locator('.continuous-page[data-page="2"] .pdf-highlight')).toHaveCount(1,{timeout:30000});
  await page.locator('#viewMode').click();await expect(page.locator('#paper')).toBeVisible();await expect(page.locator('#page')).toHaveValue('2');
 });
 test('continuous large PDF keeps only nearby canvases',async({page})=>{
@@ -86,5 +88,10 @@ test('continuous large PDF keeps only nearby canvases',async({page})=>{
  await page.locator('#page').fill('400');await page.locator('#page').press('Tab');await expect(page.locator('.continuous-page[data-page="400"] canvas')).toBeAttached({timeout:30000});
  await expect.poll(()=>page.locator('#pageStack canvas').count()).toBeLessThanOrEqual(5);
  await expect(page.locator('.continuous-page[data-page="1"] canvas')).toHaveCount(0,{timeout:30000});
- await page.waitForTimeout(400);await page.locator('#viewport').evaluate(v=>{const p=v.querySelector('[data-page="401"]');v.scrollTop+=p.getBoundingClientRect().top-v.getBoundingClientRect().top});await expect(page.locator('#page')).toHaveValue('401',{timeout:15000});
+ await expect(page.locator('#study')).not.toHaveAttribute('inert','',{timeout:30000});
+ await page.locator('#viewport').evaluate(v=>{const p=v.querySelector('[data-page="401"]');v.scrollTop+=p.getBoundingClientRect().top-v.getBoundingClientRect().top});
+ await expect.poll(()=>page.locator('#viewport').evaluate(v=>{const p=v.querySelector('[data-page="401"]');return Math.abs(p.getBoundingClientRect().top-v.getBoundingClientRect().top)}),{message:'Page 401 physically reaches scroll viewport top'}).toBeLessThan(12);
+ await expect(page.locator('#page')).toHaveValue('401',{timeout:15000});
+ await page.locator('#memo').fill('page 401 note');await page.reload();await expect(page.locator('#page')).toHaveValue('401',{timeout:30000});await expect(page.locator('#memo')).toHaveValue('page 401 note');
+
 });
