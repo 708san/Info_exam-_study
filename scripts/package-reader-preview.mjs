@@ -11,5 +11,6 @@ fs.rmSync(out,{recursive:true,force:true});for(const p of files){const dst=path.
 const index=path.join(out,'index.html'),html=fs.readFileSync(index,'utf8');
 const needle='<span class="hero-label">オフライン対応 / 保存は端末内</span>';
 if(!html.includes(needle))throw Error('Old app navigation anchor changed');
-fs.writeFileSync(index,html.replace(needle,'<a href="./reader/" style="color:white;display:inline-block;padding:8px 12px;border:1px solid currentColor;border-radius:8px">PDF学習室（試用版）</a>'+needle));
+const link='<a href="./reader/" style="color:white;display:inline-block;padding:8px 12px;border:1px solid currentColor;border-radius:8px">PDF学習室（試用版）</a>';
+fs.writeFileSync(index,html.includes(link)?html:html.replace(needle,link+needle));
 console.log('Public preview package: '+files.length+' allowlisted files');
