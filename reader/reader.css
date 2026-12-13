@@ -13,3 +13,17 @@ body:not(.reader-continuous) #annotationToolsToggle,body:not(.reader-continuous)
 @media(max-width:760px){.reader-continuous main{padding:2px;max-width:100%}.reader-continuous .layout{grid-template-columns:minmax(0,1fr);gap:8px}.reader-continuous #viewport{height:calc(100dvh - 155px);min-height:220px;padding:2px}.reader-continuous .main-toolbar{gap:2px;padding-top:env(safe-area-inset-top)}.reader-continuous .main-toolbar label{font-size:.8rem}.reader-continuous .toolbar button{font-size:.8rem;min-height:40px}.reader-continuous #page{width:58px;padding:5px}.reader-continuous #zoom{font-size:.8rem;padding:5px;max-width:110px}.reader-continuous .reading-actions{padding-bottom:env(safe-area-inset-bottom)}}
 
 .reader-continuous .main-toolbar{position:sticky;top:0;z-index:3;background:#f4f6f8}.reader-continuous .reading-actions{position:sticky;bottom:0;z-index:2;background:#f4f6f8}.reader-continuous #viewport{touch-action:pan-x pan-y pinch-zoom;overscroll-behavior-y:contain}.reader-continuous .continuous-page{overflow:hidden;overflow-anchor:none}
+
+/* Study tools are accessible without scrolling away from the PDF. */
+#quickStudy{width:min(680px,calc(100% - 24px));max-height:min(86dvh,850px);padding:0;border:1px solid #bccad7;border-radius:16px;color:#172534;background:#f4f6f8;overflow:hidden}
+#quickStudy[open]{display:flex;flex-direction:column}
+#quickStudy::backdrop{background:#13233470}
+.quick-header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px 4px;background:#fff}
+.quick-header h2{margin:0}.quick-header p{margin:4px 0;overflow-wrap:anywhere}.quick-header button{flex:none}
+.quick-tabs{display:flex;gap:4px;overflow-x:auto;padding:8px 12px;background:#fff;border-bottom:1px solid #d7dfe5;flex:none}.quick-tabs button{white-space:nowrap;flex:none;font-size:.88rem}.quick-tabs button[aria-pressed=true]{background:#143b59;color:white;border-color:#143b59}
+#quickBody{overflow:auto;min-height:0;padding:10px;overscroll-behavior:contain}
+#quickBody>details{margin:0;border:0;padding:8px;background:#fff}#quickBody>details>summary{display:none}#quickBody label{display:block}#quickBody select,#quickBody input[type=search]{width:100%}#quickBody textarea{font-size:16px}#quickBody h3,#memoPanel h3{font-size:.95rem;margin:12px 0 4px}
+.outline-browse{margin:8px 0}#outlineQuery{width:100%}#outlineList{max-height:240px;overflow:auto;border:1px solid #d7dfe5;border-radius:8px;padding:3px}#outlineList button,#memoPages button{display:flex;width:100%;margin:2px 0;text-align:left;gap:8px;justify-content:space-between;overflow-wrap:anywhere;white-space:normal}#outlineList button small{flex:none}#outlineList button[aria-current=page]{border:2px solid #1264a3;background:#e9f4ff}#quickBody #outlineList{max-height:36dvh}#quickBody #marks button{overflow-wrap:anywhere}
+body:not(.reader-continuous) #outlineButton,body:not(.reader-continuous) #memoButton{display:none}
+.reader-continuous .reading-actions{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}.reader-continuous .reading-actions button{flex:none;white-space:nowrap;min-height:44px}
+@media(max-width:760px){#quickStudy{width:100%;max-width:none;max-height:82dvh;margin:auto 0 0;border-radius:16px 16px 0 0;border-bottom:0;padding-bottom:env(safe-area-inset-bottom)}.quick-header{padding:9px 10px 3px}.quick-header button{font-size:.85rem}.quick-tabs{padding:5px 7px}#quickBody{padding:6px}#quickBody input,#quickBody select{font-size:16px}}

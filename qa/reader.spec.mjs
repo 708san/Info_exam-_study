@@ -105,3 +105,20 @@ test('resume checkpoint restores latest position if IndexedDB transaction was in
  await page.addInitScript(()=>{const id=sessionStorage.getItem('qa-checkpoint-id');if(id){localStorage.setItem('ap-pdf-resume-v1:'+id,JSON.stringify({revision:Date.now()+100000,page:3,zoom:1.5,scrollTop:0,scrollLeft:0,note:'recovered note'}));sessionStorage.removeItem('qa-checkpoint-id')}});
  await page.reload();await expect(page.locator('#page')).toHaveValue('3',{timeout:30000});await expect(page.locator('#memo')).toHaveValue('recovered note');await expect(page.locator('#zoom')).toHaveValue('1.5');
 });
+
+test('quick study panels return to the same PDF position, jump from outline and memo, work in focus mode',async({page})=>{
+ await page.goto('http://127.0.0.1:8000/reader/');await expect(page.locator('#files')).toBeEnabled({timeout:30000});
+ await page.locator('#files').setInputFiles({name:'quick.pdf',mimeType:'application/pdf',buffer:fs.readFileSync('qa/synthetic-reader.pdf')});
+ await expect(page.locator('#total')).toHaveText('/ 3');await expect(page.locator('#study')).not.toHaveAttribute('inert','',{timeout:30000});
+ await page.locator('#outlineButton').click();await expect(page.locator('#quickStudy')).toBeVisible();await expect(page.locator('#quickBody #outlineList button')).toHaveCount(2);
+ await page.locator('#outlineQuery').fill('Chapter 2');await expect(page.locator('#outlineList button')).toHaveCount(1);await page.locator('#outlineList button').click();
+ await expect(page.locator('#quickStudy')).not.toBeVisible();await expect(page.locator('#page')).toHaveValue('3');await expect(page.locator('.continuous-page[data-page="3"] canvas')).toBeAttached({timeout:30000});
+ await page.locator('#memoButton').click();await expect(page.locator('#quickBody #memo')).toBeVisible();await page.locator('#memo').fill('third page review');await expect(page.locator('#memoPages button')).toContainText('3ページ');
+ await page.locator('#quickStudy [data-panel="outlinePanel"]').click();await expect(page.locator('#quickBody #outlineList')).toBeVisible();await expect(page.locator('#quickContext')).toContainText('3 / 3');
+ await page.locator('#quickClose').click();await expect(page.locator('#quickStudy')).not.toBeVisible();await expect(page.locator('#page')).toHaveValue('3');
+ await page.locator('#focusRead').click();await expect(page.locator('#focusRead')).toHaveAttribute('aria-pressed','true');await expect(page.locator('#study')).not.toHaveAttribute('inert','',{timeout:30000});
+ await page.locator('#suppButton').click();await expect(page.locator('#quickBody #query')).toBeVisible();await page.locator('#query').fill('待ち行列');await page.locator('#search').click();await expect(page.locator('#results article').first()).toBeVisible({timeout:30000});
+ await page.locator('#quickClose').click();await expect(page.locator('#page')).toHaveValue('3');await expect(page.locator('#focusRead')).toHaveAttribute('aria-pressed','true');
+ await page.locator('#prev').click();await expect(page.locator('#page')).toHaveValue('2');await expect(page.locator('#study')).not.toHaveAttribute('inert','',{timeout:30000});
+ await page.locator('#memoButton').click();await page.locator('#memoPages button').click();await expect(page.locator('#page')).toHaveValue('3');await expect(page.locator('#quickStudy')).not.toBeVisible();
+});
