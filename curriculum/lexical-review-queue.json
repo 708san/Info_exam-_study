@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "baselineCommit": "ab7813250adb54e933ef4db54747bce8d93d2f32",
+  "baselineCommit": "73650a461f7a59cc411e53abc312ddc51f110110",
   "source": "curriculum/coverage.json",
   "method": "原典本文テキストと代表ページ画像から独自の到達目標を設定。用語候補は照合対象。本文の字面検索は発見補助のみ。短語・別名・文脈による誤判定あり。",
   "metrics": {
-    "groups": 169,
-    "keywords": 1593,
-    "noLiteralHits": 488,
-    "categories": 23
+    "groups": 222,
+    "keywords": 2134,
+    "noLiteralHits": 694,
+    "categories": 32
   },
   "findings": [
     {
@@ -8365,6 +8365,2917 @@
         "06-Z01",
         "06-Z02",
         "06-Z03"
+      ]
+    },
+    {
+      "id": "AP72-7-1-1-K8",
+      "term": "フォークソノミー型",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K4",
+      "term": "インタラクティブシステム",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K5",
+      "term": "インタラクションの原則",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K6",
+      "term": "ヒューマンインタフェース",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K9",
+      "term": "動画認識",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K10",
+      "term": "特徴抽出",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K11",
+      "term": "学習機能",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K12",
+      "term": "選択的知覚",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K13",
+      "term": "ユーザー操作の分析",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K14",
+      "term": "身体的適合性",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K16",
+      "term": "ノンバーバルインタフェース",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K17",
+      "term": "マルチモーダルインタフェース",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K18",
+      "term": "空間型インタフェース",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K19",
+      "term": "自然言語インタフェース",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K22",
+      "term": "ジェスチャーインタフェース",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K23",
+      "term": "マルチタッチ",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-2-K28",
+      "term": "ロングプレス",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-3-K5",
+      "term": "トグルボタン",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-3-K8",
+      "term": "プルダウンメニュー",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-1-3-K9",
+      "term": "ポップアップメニュー",
+      "category": "legacy-7-1",
+      "page": 32,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-2",
+        "07-X01",
+        "07-Y01",
+        "07-Z01",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-7-2-2-K6",
+      "term": "インフォグラフィック",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-2-K7",
+      "term": "タイポグラフィ",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3a-K1",
+      "term": "画面構成",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3a-K2",
+      "term": "情報の検索",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3a-K3",
+      "term": "情報の関係性",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3a-K4",
+      "term": "利用者の用語",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3a-K5",
+      "term": "情報提示ストーリー",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3a-K7",
+      "term": "部分送信",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3a-K8",
+      "term": "ニューメリックチェック",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3a-K14",
+      "term": "チェックキャラクター",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3a-K15",
+      "term": "穴埋め方式",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3a-K16",
+      "term": "メニューインプット方式",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3a-K17",
+      "term": "フォーマットエラー",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3a-K18",
+      "term": "論理エラー",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3b-K1",
+      "term": "帳票設計",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3b-K3",
+      "term": "事前印刷用紙",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3b-K4",
+      "term": "出力特性",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-3b-K5",
+      "term": "入力特性",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-4-K3",
+      "term": "分類コード",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-5-K2",
+      "term": "空間近接原理",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-5-K4",
+      "term": "サイト内検索",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-5-K6",
+      "term": "サイトマップ",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-5-K7",
+      "term": "クロスブラウザ",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-5-K9",
+      "term": "モバイルファースト",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-5-K10",
+      "term": "レスポンシブWebデザイン",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-5-K11",
+      "term": "UXライティング",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-5-K13",
+      "term": "メディアクエリ",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-5-K14",
+      "term": "カルーセル",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-5-K15",
+      "term": "スクローリーテリング",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-5-K16",
+      "term": "ビジュアルリグレッション",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-5-K17",
+      "term": "ナビゲーションデザイン",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-6-K2",
+      "term": "JIS Z 8530",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-6-K3",
+      "term": "ISO9241-210",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-6-K5",
+      "term": "ユーザ要求事項",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-6-K7",
+      "term": "設計の評価",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-7-K2",
+      "term": "7原則",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-7-K5",
+      "term": "JIS X 8341",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-7-K7",
+      "term": "エルゴノミクス",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-7-K8",
+      "term": "ピクトグラム",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-7-K9",
+      "term": "UDフォント",
+      "category": "legacy-7-2",
+      "page": 33,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-7-2-8-K6",
+      "term": "アイトラッキング分析",
+      "category": "legacy-7-2",
+      "page": 34,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "07-1",
+        "07-2",
+        "07-3",
+        "07-X01",
+        "07-Y02",
+        "07-Y03"
+      ]
+    },
+    {
+      "id": "AP72-8-1-1-K2",
+      "term": "インタラクティブ性",
+      "category": "legacy-8-1",
+      "page": 35,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-1",
+        "08-2",
+        "08-3",
+        "08-X01",
+        "08-Y01",
+        "01-4",
+        "08-Z01"
+      ]
+    },
+    {
+      "id": "AP72-8-1-1-K6",
+      "term": "コンテナフォーマット",
+      "category": "legacy-8-1",
+      "page": 35,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-1",
+        "08-2",
+        "08-3",
+        "08-X01",
+        "08-Y01",
+        "01-4",
+        "08-Z01"
+      ]
+    },
+    {
+      "id": "AP72-8-1-1-K8",
+      "term": "オーサリング環境",
+      "category": "legacy-8-1",
+      "page": 35,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-1",
+        "08-2",
+        "08-3",
+        "08-X01",
+        "08-Y01",
+        "01-4",
+        "08-Z01"
+      ]
+    },
+    {
+      "id": "AP72-8-1-1-K9",
+      "term": "メディア統合",
+      "category": "legacy-8-1",
+      "page": 35,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-1",
+        "08-2",
+        "08-3",
+        "08-X01",
+        "08-Y01",
+        "01-4",
+        "08-Z01"
+      ]
+    },
+    {
+      "id": "AP72-8-1-2-K9",
+      "term": "MIDI音源",
+      "category": "legacy-8-1",
+      "page": 35,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-1",
+        "08-2",
+        "08-3",
+        "08-X01",
+        "08-Y01",
+        "01-4",
+        "08-Z01"
+      ]
+    },
+    {
+      "id": "AP72-8-1-3-K8",
+      "term": "ラスターデータ",
+      "category": "legacy-8-1",
+      "page": 35,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-1",
+        "08-2",
+        "08-3",
+        "08-X01",
+        "08-Y01",
+        "01-4",
+        "08-Z01"
+      ]
+    },
+    {
+      "id": "AP72-8-1-3-K10",
+      "term": "ベクターデータ",
+      "category": "legacy-8-1",
+      "page": 35,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-1",
+        "08-2",
+        "08-3",
+        "08-X01",
+        "08-Y01",
+        "01-4",
+        "08-Z01"
+      ]
+    },
+    {
+      "id": "AP72-8-1-4-K10",
+      "term": "インターレース方式",
+      "category": "legacy-8-1",
+      "page": 35,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-1",
+        "08-2",
+        "08-3",
+        "08-X01",
+        "08-Y01",
+        "01-4",
+        "08-Z01"
+      ]
+    },
+    {
+      "id": "AP72-8-1-4-K11",
+      "term": "プログレッシブ方式",
+      "category": "legacy-8-1",
+      "page": 35,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-1",
+        "08-2",
+        "08-3",
+        "08-X01",
+        "08-Y01",
+        "01-4",
+        "08-Z01"
+      ]
+    },
+    {
+      "id": "AP72-8-2-1a-K10",
+      "term": "YUV411",
+      "category": "legacy-8-2",
+      "page": 36,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-8-2-1a-K11",
+      "term": "YUV420",
+      "category": "legacy-8-2",
+      "page": 36,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-8-2-1a-K12",
+      "term": "YUV422",
+      "category": "legacy-8-2",
+      "page": 36,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-8-2-1a-K13",
+      "term": "YUV444",
+      "category": "legacy-8-2",
+      "page": 36,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-8-2-1c-K3",
+      "term": "フォトレタッチ",
+      "category": "legacy-8-2",
+      "page": 36,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-8-2-2-K4",
+      "term": "シミュレーター",
+      "category": "legacy-8-2",
+      "page": 36,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-8-2-2-K5",
+      "term": "テレビゲーム",
+      "category": "legacy-8-2",
+      "page": 36,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-8-2-2-K9",
+      "term": "メタバース",
+      "category": "legacy-8-2",
+      "page": 36,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-8-2-2-K10",
+      "term": "マルチメディアデータ合成",
+      "category": "legacy-8-2",
+      "page": 36,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-8-2-2-K11",
+      "term": "ビデオオンデマンド",
+      "category": "legacy-8-2",
+      "page": 36,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-8-2-2-K13",
+      "term": "デジタル放送",
+      "category": "legacy-8-2",
+      "page": 36,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-8-2-2-K14",
+      "term": "3次元映像",
+      "category": "legacy-8-2",
+      "page": 36,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-8-2-2-K17",
+      "term": "バーチャルサラウンド",
+      "category": "legacy-8-2",
+      "page": 36,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-8-2-2-K22",
+      "term": "グローシェーディング",
+      "category": "legacy-8-2",
+      "page": 36,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "08-X01",
+        "08-Y02",
+        "08-1",
+        "07-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1a-K2",
+      "term": "構造型データベース",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1a-K5",
+      "term": "OODB",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1a-K6",
+      "term": "XMLデータベース",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1a-K8",
+      "term": "ドキュメント指向データベース",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1a-K9",
+      "term": "列指向データベース",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1a-K10",
+      "term": "グラフデータベース",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1a-K11",
+      "term": "キーバリュー型データベース",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1b-K5",
+      "term": "副スキーマ",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1b-K6",
+      "term": "記憶スキーマ",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1b-K7",
+      "term": "データの独立性",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1c-K1",
+      "term": "論理データモデル",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1c-K2",
+      "term": "物理データモデル",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1c-K4",
+      "term": "階層モデル",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1c-K5",
+      "term": "ネットワークモデル",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1c-K6",
+      "term": "網モデル",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1d-K4",
+      "term": "フィールド",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1d-K5",
+      "term": "実現値",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-1d-K6",
+      "term": "定義域",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-2a-K2",
+      "term": "データベース定義機能",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-2a-K3",
+      "term": "データベース操作機能",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-2a-K4",
+      "term": "データベース制御機能",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-2a-K5",
+      "term": "保全機能",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-2a-K6",
+      "term": "データ機密保護機能",
+      "category": "legacy-9-1",
+      "page": 37,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-2d-K1",
+      "term": "データセキュリティ",
+      "category": "legacy-9-1",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-2e-K5",
+      "term": "Apache Cassandra",
+      "category": "legacy-9-1",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-1-2e-K6",
+      "term": "Apache CouchDB",
+      "category": "legacy-9-1",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X01",
+        "09-5",
+        "09-Y01",
+        "09-3"
+      ]
+    },
+    {
+      "id": "AP72-9-2-1-K3",
+      "term": "トップダウンアプローチ",
+      "category": "legacy-9-2",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-1-K4",
+      "term": "ボトムアップアプローチ",
+      "category": "legacy-9-2",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-1-K5",
+      "term": "データ重複の排除",
+      "category": "legacy-9-2",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2a-K1",
+      "term": "システム分析",
+      "category": "legacy-9-2",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2a-K2",
+      "term": "要求定義",
+      "category": "legacy-9-2",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2a-K3",
+      "term": "企業データモデル",
+      "category": "legacy-9-2",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2a-K4",
+      "term": "概念データモデル",
+      "category": "legacy-9-2",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2a-K5",
+      "term": "論理データモデル",
+      "category": "legacy-9-2",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2a-K6",
+      "term": "物理データモデル",
+      "category": "legacy-9-2",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2a-K7",
+      "term": "副次索引",
+      "category": "legacy-9-2",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2a-K8",
+      "term": "分割法",
+      "category": "legacy-9-2",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2b-K3",
+      "term": "カーディナリティ",
+      "category": "legacy-9-2",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2b-K7",
+      "term": "バックマン線図",
+      "category": "legacy-9-2",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2b-K10",
+      "term": "リレーションシップ",
+      "category": "legacy-9-2",
+      "page": 38,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2c-K4",
+      "term": "参照制約",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2c-K5",
+      "term": "検査制約",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2c-K7",
+      "term": "配置モード",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2c-K8",
+      "term": "親子集合順序",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2c-K9",
+      "term": "親子集合",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-2c-K11",
+      "term": "フィールド",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-3-K4",
+      "term": "完全関数従属",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-3-K6",
+      "term": "推移関数従属",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-5-K1",
+      "term": "ディスク容量見積り",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-5-K2",
+      "term": "論理データ構造のマッピング",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-5-K4",
+      "term": "最適ブロック設計",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-5-K5",
+      "term": "物理入出力",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-5-K7",
+      "term": "コンプレッション",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-5-K8",
+      "term": "デコンプレッション",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-5-K9",
+      "term": "性能改善ポイント",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-6-K1",
+      "term": "データベース定義情報",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-6-K2",
+      "term": "レコード形式",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-6-K5",
+      "term": "存在制約",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-6-K6",
+      "term": "インバーテッドファイル",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-2-7-K3",
+      "term": "再編成",
+      "category": "legacy-9-2",
+      "page": 39,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-1",
+        "09-4",
+        "09-Y02",
+        "05-Y05"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2a-K3",
+      "term": "独立言語方式",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2a-K4",
+      "term": "親言語方式",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2a-K5",
+      "term": "会話型SQL",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2a-K7",
+      "term": "モジュール言語",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2a-K8",
+      "term": "コマンド方式",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2ba-K2",
+      "term": "ビュー表",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2ba-K4",
+      "term": "数値型",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2ba-K5",
+      "term": "日付型",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2ba-K7",
+      "term": "参照制約",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2ba-K8",
+      "term": "検査制約",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2ba-K9",
+      "term": "非NULL制約",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2ba-K13",
+      "term": "更新可能なビュー",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2bb-K4",
+      "term": "集合関数",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2bb-K7",
+      "term": "集約関数",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2bb-K8",
+      "term": "パターン文字列",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-3-2bd-K3",
+      "term": "非カーソル操作",
+      "category": "legacy-9-3",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-2",
+        "09-X01",
+        "09-Y03",
+        "09-Y04",
+        "09-Z02",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-4-1-K1",
+      "term": "ロック方式",
+      "category": "legacy-9-4",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-1-K2",
+      "term": "セマフォ方式",
+      "category": "legacy-9-4",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-1-K3",
+      "term": "コミットメント制御",
+      "category": "legacy-9-4",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-1-K12",
+      "term": "2相コミットメント",
+      "category": "legacy-9-4",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-1-K16",
+      "term": "隔離性水準",
+      "category": "legacy-9-4",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-1-K17",
+      "term": "補償トランザクション",
+      "category": "legacy-9-4",
+      "page": 40,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-2-K2",
+      "term": "差分バックアップ",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-2-K3",
+      "term": "増分バックアップ",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-2-K4",
+      "term": "ダンプファイル",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-2-K5",
+      "term": "リストア",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-2-K6",
+      "term": "データディレクトリ",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-2-K7",
+      "term": "ジャーナルファイル",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-2-K8",
+      "term": "ログファイル",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-2-K10",
+      "term": "フォワードリカバリ",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-2-K12",
+      "term": "バックワードリカバリ",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-4-K1",
+      "term": "インデックス数",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-4-K3",
+      "term": "ユニークインデックス",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-4-K4",
+      "term": "クラスタ化インデックス",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-4-K5",
+      "term": "B-treeインデックス",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-4-K6",
+      "term": "ビットマップインデックス",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-4-K7",
+      "term": "ハッシュインデックス",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-4-K8",
+      "term": "カバリングインデックス",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-5-K1",
+      "term": "接続権限",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-5-K2",
+      "term": "参照権限",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-5-K3",
+      "term": "挿入権限",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-4-5-K5",
+      "term": "削除権限",
+      "category": "legacy-9-4",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-3",
+        "09-5",
+        "09-Y05",
+        "09-Y06",
+        "09-4",
+        "09-Z03"
+      ]
+    },
+    {
+      "id": "AP72-9-5-1-K9",
+      "term": "ビッグデータ",
+      "category": "legacy-9-5",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-1-K10",
+      "term": "文書管理システム",
+      "category": "legacy-9-5",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-1-K11",
+      "term": "営業支援システム",
+      "category": "legacy-9-5",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-2-K2",
+      "term": "クライアントキャッシュ",
+      "category": "legacy-9-5",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-2-K3",
+      "term": "コミットメント制御",
+      "category": "legacy-9-5",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-2-K4",
+      "term": "2相コミットメント",
+      "category": "legacy-9-5",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-2-K5",
+      "term": "コミットシーケンス",
+      "category": "legacy-9-5",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-2-K11",
+      "term": "結合演算",
+      "category": "legacy-9-5",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-2-K12",
+      "term": "分散トランザクション",
+      "category": "legacy-9-5",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-2-K14",
+      "term": "OSI-RDA",
+      "category": "legacy-9-5",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-2-K16",
+      "term": "コンセンサスアルゴリズム",
+      "category": "legacy-9-5",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-2-K18",
+      "term": "Apache Hadoop",
+      "category": "legacy-9-5",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-2-K19",
+      "term": "Apache Spark",
+      "category": "legacy-9-5",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-2-K21",
+      "term": "BASE特性",
+      "category": "legacy-9-5",
+      "page": 41,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-3-K9",
+      "term": "ファクトデータベース",
+      "category": "legacy-9-5",
+      "page": 42,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-3-K10",
+      "term": "リファレンスデータベース",
+      "category": "legacy-9-5",
+      "page": 42,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-3-K11",
+      "term": "データベースサービス",
+      "category": "legacy-9-5",
+      "page": 42,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-3-K13",
+      "term": "半構造化データ",
+      "category": "legacy-9-5",
+      "page": 42,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-3-K15",
+      "term": "ストリーミングデータ",
+      "category": "legacy-9-5",
+      "page": 42,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
+      ]
+    },
+    {
+      "id": "AP72-9-5-3-K17",
+      "term": "Apache Hive",
+      "category": "legacy-9-5",
+      "page": 42,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "09-X02",
+        "09-Y07",
+        "09-Y05",
+        "09-Z01",
+        "09-C01"
       ]
     }
   ]
