@@ -1,0 +1,31 @@
+// Promote only the generated public files from the successful QA artifact.
+// No runtime data, external textbook, or test fixture may enter the Git tree.
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
+const src='dist-reader', manifest=JSON.parse(fs.readFileSync('src/manifest.json','utf8'));
+const header=manifest.prefix;
+const link='<a href="./reader/" style="color:white;display:inline-block;padding:8px 12px;border:1px solid currentColor;border-radius:8px">PDF学習室（試用版）</a>';
+const needle='<span class="hero-label">オフライン対応 / 保存は端末内</span>';
+const walk=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>{const p=path.join(dir,e.name);if(e.isSymbolicLink())throw Error('Symlink in release artifact');return e.isDirectory()?walk(p):[p]});
+const vendor=walk(path.join(src,'reader/vendor'));
+assert(vendor.length>100,'Missing PDF.js files');
+const expectedIntegrity='sha512-vg8Pw1x+AFKy4AMDvhuWl5cOYV8d698UoEANoFFhc79hqXDnZQqnOXoxw3HG907WHOg1JYOvLhP756boddFxpA==';
+const version=JSON.parse(fs.readFileSync(path.join(src,'reader/vendor/version.json'),'utf8'));
+assert.equal(version.version,'6.5.438');assert.equal(version.integrity,expectedIntegrity);
+const allowed=['index.html','sw.js','manifest.webmanifest','icon-192.png','icon-512.png','textbook.pdf','.nojekyll','reader/index.html','reader/reader.css','reader/reader.mjs','reader/offline.mjs','reader/offline-sw.js','reader/offline-assets.js','reader/manifest.webmanifest','src/manifest.json',...manifest.chapters.map(p=>'src/'+p),'src/'+manifest.questions,...vendor.map(p=>path.relative(src,p))];
+assert.deepEqual(walk(src).map(p=>path.relative(src,p)).sort(),allowed.sort(),'Unexpected release contents');
+for(const p of allowed.filter(p=>p!=='index.html'&&p!=='reader/offline-assets.js'&&!p.startsWith('reader/vendor/')))assert(fs.readFileSync(p).equals(fs.readFileSync(path.join(src,p))),p+' differs from tested source');
+const original=fs.readFileSync('index.html','utf8'),preview=fs.readFileSync(path.join(src,'index.html'),'utf8');
+assert.equal(preview,original.includes(link)?original:original.replace(needle,link+needle),'Unexpected legacy index change');
+fs.rmSync('reader/vendor',{recursive:true,force:true});fs.cpSync(path.join(src,'reader/vendor'),'reader/vendor',{recursive:true});
+fs.copyFileSync(path.join(src,'reader/offline-assets.js'),'reader/offline-assets.js');
+const before=fs.readFileSync(path.join('src',header),'utf8');assert(before.includes(needle));
+if(!before.includes(link))fs.writeFileSync(path.join('src',header),before.replace(needle,link+needle));
+execFileSync('node',['scripts/build-app.mjs','--write'],{stdio:'inherit'});
+assert.equal(fs.readFileSync('index.html','utf8'),preview);
+execFileSync('node',['scripts/build-app.mjs','--check'],{stdio:'inherit'});
+execFileSync('node',['qa/smoke.mjs'],{stdio:'inherit'});
+const hash=createHash('sha256');for(const p of allowed){hash.update(p);hash.update(fs.readFileSync(path.join(src,p)))}console.log('Verified '+allowed.length+' release files, SHA256 '+hash.digest('hex'));
