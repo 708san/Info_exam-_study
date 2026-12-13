@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const version='6.5.438';
+const expectedIntegrity='sha512-vg8Pw1x+AFKy4AMDvhuWl5cOYV8d698UoEANoFFhc79hqXDnZQqnOXoxw3HG907WHOg1JYOvLhP756boddFxpA==';
 const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'ap-pdfjs-'));
 const vendor=path.join(root,'reader/vendor');
 try{
@@ -14,7 +15,7 @@ try{
  if(result.version!==version||!result.integrity)throw Error('Unexpected package metadata');
  const tar=path.join(tmp,result.filename);
  const actual='sha512-'+createHash('sha512').update(fs.readFileSync(tar)).digest('base64');
- if(actual!==result.integrity)throw Error('Package integrity mismatch');
+ if(actual!==result.integrity||actual!==expectedIntegrity)throw Error('Package integrity mismatch');
  execFileSync('tar',['-xzf',tar,'-C',tmp]);
  const src=path.join(tmp,'package');
  if(JSON.parse(fs.readFileSync(path.join(src,'package.json'),'utf8')).version!==version)throw Error('Unexpected package version');
