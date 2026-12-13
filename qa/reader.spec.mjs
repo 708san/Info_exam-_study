@@ -5,7 +5,7 @@ test('local PDF, real rendering, progress, reopen, backup, re-register',async({p
  page.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1:8000/')&&!r.url().startsWith('blob:')&&!r.url().startsWith('data:'))external.push(r.url());if(!['GET','HEAD'].includes(r.method()))uploads.push(r.method()+' '+r.url())});
  page.on('dialog',d=>d.accept());
  const status=page.locator('#status');const wait=()=>expect(status).toContainText('表示中：',{timeout:30000});
- await page.goto('http://127.0.0.1:8000/reader/');
+ await page.addInitScript(()=>localStorage.setItem('ap-pdf-view-mode','single'));await page.goto('http://127.0.0.1:8000/reader/');
  await expect(status).toContainText('PDFを登録してください',{timeout:30000});await expect(page.locator('#files')).toBeEnabled({timeout:30000});
  await page.locator('#files').setInputFiles({name:'synthetic-reader.pdf',mimeType:'application/pdf',buffer:fs.readFileSync('qa/synthetic-reader.pdf')});
  await wait();await expect(page.locator('#total')).toHaveText('/ 3');
@@ -35,7 +35,7 @@ test('local PDF, real rendering, progress, reopen, backup, re-register',async({p
 test('848-page multi-book offline learning and resume',async({page,context,browserName})=>{
  test.setTimeout(240000);
  const status=page.locator('#status');const wait=()=>expect(status).toContainText('表示中：',{timeout:60000});
- await page.goto('http://127.0.0.1:8000/reader/');
+ await page.addInitScript(()=>localStorage.setItem('ap-pdf-view-mode','single'));await page.goto('http://127.0.0.1:8000/reader/');
  await expect(page.locator('#files')).toBeEnabled({timeout:30000});
  const big=fs.readFileSync('qa/synthetic-reader-large.pdf');expect(big.length).toBeGreaterThan(23000000);
  await page.locator('#files').setInputFiles({name:'synthetic-large.pdf',mimeType:'application/pdf',buffer:big});await wait();await expect(page.locator('#total')).toHaveText('/ 848');
@@ -58,6 +58,33 @@ test('existing database v1 migrates without losing PDF or study record',async({p
   const data=new Uint8Array(bytes);const id=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),x=>x.toString(16).padStart(2,'0')).join('');
   await new Promise((resolve,reject)=>{const req=indexedDB.open('ap-pdf-study-v1',1);req.onupgradeneeded=()=>{for(const s of ['books','records','settings'])req.result.createObjectStore(s,{keyPath:'id'})};req.onerror=()=>reject(req.error);req.onsuccess=()=>{const d=req.result,tx=d.transaction(['books','records','settings'],'readwrite');tx.objectStore('books').put({id,name:'legacy.pdf',...(blob?{blob:new Blob([data],{type:'application/pdf'})}:{bytes:data.buffer})});tx.objectStore('records').put({id,page:2,zoom:1,scrollTop:0,scrollLeft:0,round:2,notes:{2:'legacy memo'},marks:[2],rounds:{2:{read:[2],understanding:{}}},sections:[],links:{}});tx.objectStore('settings').put({id:'last',value:id});tx.oncomplete=()=>{d.close();resolve()};tx.onerror=()=>reject(tx.error)}});
  },{bytes,blob:browserName!=='webkit'});
- await page.goto('http://127.0.0.1:8000/reader/');
+ await page.addInitScript(()=>localStorage.setItem('ap-pdf-view-mode','single'));await page.goto('http://127.0.0.1:8000/reader/');
  await expect(page.locator('#status')).toContainText('表示中：legacy.pdf',{timeout:30000});await expect(page.locator('#page')).toHaveValue('2');await expect(page.locator('#memo')).toHaveValue('legacy memo');await expect(page.locator('#progress')).toContainText('1 / 3');await expect(page.locator('#books option')).toHaveCount(2);
+});
+
+test('continuous reader scroll, full width, zoom, bookmarks and page resume',async({page})=>{
+ await page.goto('http://127.0.0.1:8000/reader/');
+ await expect(page.locator('#files')).toBeEnabled({timeout:30000});
+ await page.locator('#files').setInputFiles({name:'continuous.pdf',mimeType:'application/pdf',buffer:fs.readFileSync('qa/synthetic-reader.pdf')});
+ await expect(page.locator('#total')).toHaveText('/ 3');await expect(page.locator('.continuous-page[data-page="1"] canvas')).toBeVisible({timeout:30000});
+ await expect(page.locator('.continuous-page[data-page="2"] canvas')).toBeAttached({timeout:30000});
+ expect(await page.locator('.continuous-page[data-page="1"]').evaluate(e=>e.getBoundingClientRect().width/document.querySelector('#viewport').clientWidth)).toBeGreaterThan(.95);
+ await page.waitForTimeout(400);
+ await page.locator('#viewport').evaluate(v=>{const p=v.querySelector('[data-page="2"]');v.scrollTop+=p.getBoundingClientRect().top-v.getBoundingClientRect().top});
+ await expect(page.locator('#page')).toHaveValue('2',{timeout:15000});
+ await page.locator('#mark').click();await expect(page.locator('#mark')).toContainText('解除');await page.locator('#memo').fill('continuous memo');
+ await page.locator('#zoom').selectOption('2.5');await expect.poll(()=>page.locator('.continuous-page[data-page="2"]').evaluate(e=>e.getBoundingClientRect().width/document.querySelector('#viewport').clientWidth)).toBeGreaterThan(2.4);
+ await expect(page.locator('#page')).toHaveValue('2');
+ await page.reload();await expect(page.locator('#page')).toHaveValue('2',{timeout:30000});await expect(page.locator('#memo')).toHaveValue('continuous memo');await expect(page.locator('#zoom')).toHaveValue('2.5');await expect(page.locator('#mark')).toContainText('解除');
+ await page.locator('#viewMode').click();await expect(page.locator('#paper')).toBeVisible();await expect(page.locator('#page')).toHaveValue('2');
+});
+test('continuous large PDF keeps only nearby canvases',async({page})=>{
+ test.setTimeout(180000);
+ await page.goto('http://127.0.0.1:8000/reader/');await expect(page.locator('#files')).toBeEnabled({timeout:30000});
+ await page.locator('#files').setInputFiles({name:'large.pdf',mimeType:'application/pdf',buffer:fs.readFileSync('qa/synthetic-reader-large.pdf')});
+ await expect(page.locator('#total')).toHaveText('/ 848',{timeout:60000});await expect(page.locator('.continuous-page[data-page="1"] canvas')).toBeAttached({timeout:30000});
+ await page.locator('#page').fill('400');await page.locator('#page').press('Tab');await expect(page.locator('.continuous-page[data-page="400"] canvas')).toBeAttached({timeout:30000});
+ await expect.poll(()=>page.locator('#pageStack canvas').count()).toBeLessThanOrEqual(5);
+ await expect(page.locator('.continuous-page[data-page="1"] canvas')).toHaveCount(0,{timeout:30000});
+ await page.waitForTimeout(400);await page.locator('#viewport').evaluate(v=>{const p=v.querySelector('[data-page="401"]');v.scrollTop+=p.getBoundingClientRect().top-v.getBoundingClientRect().top});await expect(page.locator('#page')).toHaveValue('401',{timeout:15000});
 });
