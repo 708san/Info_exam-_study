@@ -95,3 +95,13 @@ test('continuous large PDF keeps only nearby canvases',async({page})=>{
  await page.locator('#memo').fill('page 401 note');await page.reload();await expect(page.locator('#page')).toHaveValue('401',{timeout:30000});await expect(page.locator('#memo')).toHaveValue('page 401 note');
 
 });
+
+test('resume checkpoint restores latest position if IndexedDB transaction was interrupted',async({page})=>{
+ await page.goto('http://127.0.0.1:8000/reader/');await expect(page.locator('#files')).toBeEnabled({timeout:30000});
+ await page.locator('#files').setInputFiles({name:'checkpoint.pdf',mimeType:'application/pdf',buffer:fs.readFileSync('qa/synthetic-reader.pdf')});
+ await expect(page.locator('#total')).toHaveText('/ 3');await expect(page.locator('#study')).not.toHaveAttribute('inert','');
+ // Simulate a checkpoint newer than the durable record, without modifying PDF bytes.
+ await page.evaluate(async()=>{const db=await new Promise((resolve,reject)=>{const r=indexedDB.open('ap-pdf-study-v1');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)});const id=await new Promise((resolve,reject)=>{const r=db.transaction('settings').objectStore('settings').get('last');r.onsuccess=()=>resolve(r.result.value);r.onerror=()=>reject(r.error)});db.close();sessionStorage.setItem('qa-checkpoint-id',id)});
+ await page.addInitScript(()=>{const id=sessionStorage.getItem('qa-checkpoint-id');if(id){localStorage.setItem('ap-pdf-resume-v1:'+id,JSON.stringify({revision:Date.now()+100000,page:3,zoom:1.5,scrollTop:0,scrollLeft:0,note:'recovered note'}));sessionStorage.removeItem('qa-checkpoint-id')}});
+ await page.reload();await expect(page.locator('#page')).toHaveValue('3',{timeout:30000});await expect(page.locator('#memo')).toHaveValue('recovered note');await expect(page.locator('#zoom')).toHaveValue('1.5');
+});
