@@ -1,0 +1,7 @@
+# Personal materials and learning data (never commit)
+/private/
+/reader/private/
+AP_tokuten*.pdf
+Touanyoushi*.pdf
+ap-pdf-study-records*.json
+node_modules/
