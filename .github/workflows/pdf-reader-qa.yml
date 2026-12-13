@@ -20,6 +20,7 @@ jobs:
         run: |
           node --check reader/reader.mjs
           node scripts/build-app.mjs --check
+          node qa/smoke.mjs
           node scripts/setup-pdfjs.mjs
           node scripts/build-reader-offline.mjs
           node --check reader/offline-sw.js

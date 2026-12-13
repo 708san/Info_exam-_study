@@ -49,3 +49,15 @@ test('848-page multi-book offline learning and resume',async({page,context})=>{
  await page.locator('#memo').fill('offline note');await page.reload();await wait();await expect(page.locator('#page')).toHaveValue('847');await expect(page.locator('#memo')).toHaveValue('offline note');
  }finally{await context.setOffline(false)}
 });
+
+test('existing database v1 migrates without losing PDF or study record',async({page})=>{
+ const bytes=Array.from(fs.readFileSync('qa/synthetic-reader.pdf'));
+ await page.route('**/migration-seed',route=>route.fulfill({contentType:'text/html',body:'<!doctype html><title>Seed</title>'}));
+ await page.goto('http://127.0.0.1:8000/migration-seed');
+ await page.evaluate(async bytes=>{
+  const data=new Uint8Array(bytes);const id=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),x=>x.toString(16).padStart(2,'0')).join('');
+  await new Promise((resolve,reject)=>{const req=indexedDB.open('ap-pdf-study-v1',1);req.onupgradeneeded=()=>{for(const s of ['books','records','settings'])req.result.createObjectStore(s,{keyPath:'id'})};req.onerror=()=>reject(req.error);req.onsuccess=()=>{const d=req.result,tx=d.transaction(['books','records','settings'],'readwrite');tx.objectStore('books').put({id,name:'legacy.pdf',blob:new Blob([data],{type:'application/pdf'})});tx.objectStore('records').put({id,page:2,zoom:1,scrollTop:0,scrollLeft:0,round:2,notes:{2:'legacy memo'},marks:[2],rounds:{2:{read:[2],understanding:{}}},sections:[],links:{}});tx.objectStore('settings').put({id:'last',value:id});tx.oncomplete=()=>{d.close();resolve()};tx.onerror=()=>reject(tx.error)}});
+ },bytes);
+ await page.goto('http://127.0.0.1:8000/reader/');
+ await expect(page.locator('#status')).toContainText('表示中：legacy.pdf',{timeout:30000});await expect(page.locator('#page')).toHaveValue('2');await expect(page.locator('#memo')).toHaveValue('legacy memo');await expect(page.locator('#progress')).toContainText('1 / 3');await expect(page.locator('#books option')).toHaveCount(2);
+});
