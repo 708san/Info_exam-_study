@@ -21,7 +21,11 @@ jobs:
           node --check reader/reader.mjs
           node scripts/build-app.mjs --check
           node scripts/setup-pdfjs.mjs
+          node scripts/build-reader-offline.mjs
+          node --check reader/offline-sw.js
+          node --check reader/offline.mjs
           node qa/make-reader-fixture.mjs
+          node qa/make-large-reader-fixture.mjs
       - name: Install browser test runner
         run: |
           npm install --no-save --ignore-scripts @playwright/test@1.56.1

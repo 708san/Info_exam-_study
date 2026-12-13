@@ -30,3 +30,22 @@ test('local PDF, real rendering, progress, reopen, backup, re-register',async({p
  await page.locator('#memo').fill('changed');await page.locator('#restore').setInputFiles({name:'records.json',mimeType:'application/json',buffer:fs.readFileSync(saved)});await expect(status).toContainText('復元しました');await expect(page.locator('#memo')).toHaveValue('page two memo');
  expect(external).toEqual([]);expect(uploads).toEqual([]);expect(errors).toEqual([]);
 });
+
+test('848-page multi-book offline learning and resume',async({page,context})=>{
+ test.setTimeout(240000);
+ const status=page.locator('#status');const wait=()=>expect(status).toContainText('表示中：',{timeout:60000});
+ await page.goto('http://127.0.0.1:8000/reader/');
+ await expect(page.locator('#files')).toBeEnabled({timeout:30000});
+ const big=fs.readFileSync('qa/synthetic-reader-large.pdf');expect(big.length).toBeGreaterThan(23000000);
+ await page.locator('#files').setInputFiles({name:'synthetic-large.pdf',mimeType:'application/pdf',buffer:big});await wait();await expect(page.locator('#total')).toHaveText('/ 848');
+ await page.locator('#page').fill('848');await page.locator('#page').press('Tab');await expect(page.locator('#page')).toHaveValue('848');await expect(page.locator('#next')).toBeDisabled();
+ await page.locator('#memo').fill('last page');await page.locator('#mark').click();
+ await page.locator('#files').setInputFiles({name:'synthetic-reader.pdf',mimeType:'application/pdf',buffer:fs.readFileSync('qa/synthetic-reader.pdf')});await wait();await expect(page.locator('#total')).toHaveText('/ 3');await expect(page.locator('#books option')).toHaveCount(3);
+ await page.locator('#books').selectOption({label:'synthetic-large.pdf'});await wait();await expect(page.locator('#total')).toHaveText('/ 848');await expect(page.locator('#memo')).toHaveValue('last page');
+ await page.locator('#offlinePrepare').click();await expect(page.locator('#offlineStatus')).toContainText('オフライン準備済み',{timeout:120000});
+ await context.setOffline(true);try{await page.reload();await wait();await expect(page.locator('#page')).toHaveValue('848');await expect(page.locator('#memo')).toHaveValue('last page');
+ await page.locator('#prev').click();await expect(page.locator('#page')).toHaveValue('847');await expect(page.locator('#next')).toBeEnabled();
+ await page.locator('#suppButton').click();await page.locator('#query').fill('待ち行列');await page.locator('#search').click();await expect(page.locator('#results article').first()).toBeVisible({timeout:30000});
+ await page.locator('#memo').fill('offline note');await page.reload();await wait();await expect(page.locator('#page')).toHaveValue('847');await expect(page.locator('#memo')).toHaveValue('offline note');
+ }finally{await context.setOffline(false)}
+});

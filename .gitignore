@@ -10,3 +10,6 @@ node_modules/
 /qa/synthetic-reader.pdf
 /test-results/
 /playwright-report/
+
+/reader/offline-assets.js
+/qa/synthetic-reader-large.pdf
