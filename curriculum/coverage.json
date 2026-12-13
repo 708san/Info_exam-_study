@@ -46187,6 +46187,4243 @@
           ]
         }
       ]
+    },
+    {
+      "id": "AP72-14-1-purpose",
+      "sourceVersion": "7.2",
+      "page": 79,
+      "category": "legacy-14-1",
+      "paraphrasedObjective": "期限付きの固有の活動を定常業務と区別し複数案件の統括方法を選ぶ",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "14-X01",
+        "14-Y01",
+        "14-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-14-1-purpose-K1",
+          "term": "プロジェクト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C01",
+            "14-Y01",
+            "14-X01",
+            "14-C01",
+            "14-Y02",
+            "14-Y04",
+            "14-1",
+            "14-Z01",
+            "14-Y06",
+            "14-Y07",
+            "14-3",
+            "17-C01",
+            "17-Z03",
+            "22-X01",
+            "22-C03"
+          ]
+        },
+        {
+          "id": "AP72-14-1-purpose-K2",
+          "term": "プログラム",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y04",
+            "01-X04",
+            "01-X07",
+            "02-5",
+            "02-X02",
+            "02-Y04",
+            "02-Y05",
+            "02-Z02",
+            "03-1",
+            "03-Y01",
+            "03-Y02",
+            "03-2",
+            "05-Y01",
+            "05-1",
+            "05-Y02",
+            "05-3",
+            "05-Y03",
+            "05-C01",
+            "05-4",
+            "05-X01",
+            "05-Y04",
+            "05-Y06",
+            "06-1",
+            "06-X01",
+            "06-3",
+            "06-Y02",
+            "07-3",
+            "09-Y01",
+            "09-Y04",
+            "10-Y06",
+            "11-Y04",
+            "11-4",
+            "11-Y01",
+            "12-Y03",
+            "12-Y05",
+            "12-3",
+            "12-Z01",
+            "13-2",
+            "13-C05",
+            "13-Y03",
+            "14-Y01",
+            "16-X01",
+            "17-C01",
+            "17-Z03",
+            "22-C03",
+            "23-1",
+            "23-Z03"
+          ]
+        },
+        {
+          "id": "AP72-14-1-purpose-K3",
+          "term": "ポートフォリオ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y01",
+            "15-Y02",
+            "17-2",
+            "19-3",
+            "19-Y01",
+            "20-1"
+          ]
+        },
+        {
+          "id": "AP72-14-1-purpose-K4",
+          "term": "プロジェクトガバナンス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-1-purpose-K5",
+          "term": "ライフサイクル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y01",
+            "15-Y02",
+            "18-X01",
+            "19-2",
+            "21-Y02",
+            "21-X02",
+            "22-C01",
+            "23-C06"
+          ]
+        },
+        {
+          "id": "AP72-14-1-purpose-K6",
+          "term": "テーラリング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y01",
+            "14-Y01",
+            "14-C01"
+          ]
+        },
+        {
+          "id": "AP72-14-1-purpose-K7",
+          "term": "PMBOK",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-X01",
+            "14-C01"
+          ]
+        },
+        {
+          "id": "AP72-14-1-purpose-K8",
+          "term": "JIS Q 21500",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-C01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-14-1-process",
+      "sourceVersion": "7.2",
+      "page": 79,
+      "category": "legacy-14-1",
+      "paraphrasedObjective": "開始から終了までの管理活動と成果物作成・支援活動を分類する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "14-X01",
+        "14-Y01",
+        "14-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-14-1-process-K1",
+          "term": "立ち上げ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-1-process-K2",
+          "term": "計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-X03",
+            "01-Y05",
+            "02-1",
+            "02-3",
+            "02-Y03",
+            "03-Z02",
+            "04-Y01",
+            "04-3",
+            "04-4",
+            "04-Y03",
+            "09-4",
+            "09-Z02",
+            "11-Y05",
+            "11-Y06",
+            "11-Z04",
+            "12-1",
+            "12-X02",
+            "12-Y07",
+            "12-Y08",
+            "13-C01",
+            "13-C02",
+            "13-X01",
+            "13-3",
+            "13-C04",
+            "14-Y01",
+            "14-X01",
+            "14-C01",
+            "14-Y02",
+            "14-Y03",
+            "14-Y05",
+            "14-Y06",
+            "14-2",
+            "14-Y07",
+            "14-Z02",
+            "14-3",
+            "14-X02",
+            "14-Y09",
+            "14-Y10",
+            "14-Y11",
+            "15-1",
+            "15-Y02",
+            "15-C01",
+            "15-X01",
+            "15-2",
+            "15-3",
+            "15-Y03",
+            "16-1",
+            "16-C01",
+            "16-Y01",
+            "16-Z01",
+            "16-3",
+            "17-1",
+            "17-C01",
+            "17-Y01",
+            "17-Z03",
+            "18-X01",
+            "18-Y01",
+            "18-1",
+            "18-3",
+            "19-C01",
+            "19-X01",
+            "19-Y04",
+            "19-C04",
+            "20-1",
+            "20-X01",
+            "20-Y02",
+            "20-C03",
+            "21-1",
+            "21-X01",
+            "21-Y01",
+            "21-Y02",
+            "21-X02",
+            "21-Y05",
+            "22-C02",
+            "22-2",
+            "22-Z07",
+            "22-4",
+            "22-Y02",
+            "22-Z06"
+          ]
+        },
+        {
+          "id": "AP72-14-1-process-K3",
+          "term": "実行",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-C01",
+            "02-Y03",
+            "02-4",
+            "02-X02",
+            "02-Y04",
+            "02-Y05",
+            "02-Z02",
+            "02-Y06",
+            "03-1",
+            "03-Y01",
+            "03-Y02",
+            "03-X01",
+            "03-Y03",
+            "03-C01",
+            "03-2",
+            "03-4",
+            "04-X01",
+            "04-Y01",
+            "04-1",
+            "04-Y03",
+            "05-Y01",
+            "05-1",
+            "05-Y02",
+            "05-Z02",
+            "05-2",
+            "05-Z03",
+            "05-3",
+            "05-Y03",
+            "05-C01",
+            "05-4",
+            "05-X01",
+            "05-Y04",
+            "05-Y06",
+            "05-Y07",
+            "06-2",
+            "06-Z03",
+            "07-1",
+            "07-X01",
+            "07-2",
+            "07-3",
+            "09-X01",
+            "09-2",
+            "09-Y03",
+            "09-Y04",
+            "09-4",
+            "09-Z02",
+            "09-3",
+            "09-Y05",
+            "09-Y06",
+            "09-Z03",
+            "10-Y06",
+            "10-Y05",
+            "11-4",
+            "11-Y01",
+            "11-Y02",
+            "11-Y08",
+            "11-Y10",
+            "11-Z02",
+            "12-Y02",
+            "12-X01",
+            "12-Y04",
+            "12-C01",
+            "12-Y05",
+            "12-3",
+            "12-4",
+            "13-2",
+            "13-Z01",
+            "14-Y01",
+            "14-X01",
+            "14-C01",
+            "14-Y05",
+            "14-3",
+            "15-X01",
+            "15-Y04",
+            "15-Y03",
+            "16-1",
+            "16-Z01",
+            "16-2",
+            "17-C01",
+            "17-Y01",
+            "17-Y03",
+            "17-Z03",
+            "18-X01",
+            "18-3",
+            "19-C01",
+            "19-Y03",
+            "20-2",
+            "21-Y02",
+            "21-C01",
+            "21-Z02",
+            "22-C02",
+            "22-4",
+            "22-Z05",
+            "22-Z06"
+          ]
+        },
+        {
+          "id": "AP72-14-1-process-K4",
+          "term": "管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-2",
+            "01-X08",
+            "02-Y02",
+            "02-Y04",
+            "02-Y05",
+            "03-1",
+            "03-Y02",
+            "03-2",
+            "03-3",
+            "03-Y05",
+            "03-Y06",
+            "04-X01",
+            "04-Y01",
+            "04-Y02",
+            "05-Y01",
+            "05-1",
+            "05-Y02",
+            "05-2",
+            "05-Z03",
+            "05-3",
+            "05-Z01",
+            "05-Y05",
+            "05-Y03",
+            "05-C01",
+            "05-4",
+            "05-X01",
+            "05-Y04",
+            "05-Y07",
+            "07-2",
+            "08-3",
+            "09-Y01",
+            "09-1",
+            "09-Y02",
+            "09-2",
+            "09-4",
+            "09-3",
+            "09-Y05",
+            "09-Y06",
+            "09-Y07",
+            "10-1",
+            "10-X01",
+            "10-Y02",
+            "10-Y04",
+            "10-Y03",
+            "10-Z02",
+            "10-3",
+            "10-Y06",
+            "10-C01",
+            "10-X02",
+            "10-5",
+            "10-Y05",
+            "11-1",
+            "11-Y05",
+            "11-Z03",
+            "11-C01",
+            "11-Y06",
+            "11-Z04",
+            "11-X01",
+            "11-Z05",
+            "11-2",
+            "11-Y03",
+            "11-3",
+            "11-Y04",
+            "11-X02",
+            "11-4",
+            "11-Y01",
+            "11-Y08",
+            "11-Y10",
+            "11-Z02",
+            "11-5",
+            "11-Z06",
+            "12-1",
+            "12-Y02",
+            "12-2",
+            "12-C01",
+            "12-Y06",
+            "12-4",
+            "12-Z01",
+            "13-1",
+            "13-Y01",
+            "13-C02",
+            "13-X01",
+            "13-2",
+            "13-Y04",
+            "13-C05",
+            "13-Y03",
+            "13-Y05",
+            "13-3",
+            "13-C03",
+            "13-C04",
+            "14-Y01",
+            "14-X01",
+            "14-C01",
+            "14-Y02",
+            "14-Y03",
+            "14-Y04",
+            "14-1",
+            "14-Z01",
+            "14-2",
+            "14-Y07",
+            "14-3",
+            "14-X02",
+            "14-Y09",
+            "14-Y10",
+            "14-Y11",
+            "15-1",
+            "15-Y01",
+            "15-Y02",
+            "15-C01",
+            "15-X01",
+            "15-2",
+            "15-3",
+            "15-Y04",
+            "15-Y03",
+            "15-Y05",
+            "16-1",
+            "16-C01",
+            "16-Y01",
+            "16-Z01",
+            "16-Y02",
+            "16-X01",
+            "16-3",
+            "17-Y01",
+            "17-Z01",
+            "17-X01",
+            "17-Y02",
+            "17-Y03",
+            "17-3",
+            "17-Z03",
+            "18-X01",
+            "18-C01",
+            "18-2",
+            "18-3",
+            "19-C01",
+            "19-3",
+            "19-Y01",
+            "19-X01",
+            "19-Y04",
+            "19-C04",
+            "20-1",
+            "20-2",
+            "20-3",
+            "21-1",
+            "21-X01",
+            "21-Y01",
+            "21-Y02",
+            "21-C01",
+            "21-2",
+            "21-Y03",
+            "21-C04",
+            "21-C02",
+            "21-X02",
+            "21-Y04",
+            "21-C05",
+            "21-C03",
+            "21-Z01",
+            "21-Z02",
+            "22-X01",
+            "22-C02",
+            "22-C03",
+            "22-1",
+            "22-2",
+            "22-Z03",
+            "22-4",
+            "22-Y02",
+            "23-1",
+            "23-Y01",
+            "23-2",
+            "23-Y02",
+            "23-C02",
+            "23-3",
+            "23-Y03",
+            "23-Z01",
+            "23-C05",
+            "23-4",
+            "23-Y05",
+            "23-C06"
+          ]
+        },
+        {
+          "id": "AP72-14-1-process-K5",
+          "term": "終結",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y01",
+            "14-X01",
+            "14-C01",
+            "14-Y02"
+          ]
+        },
+        {
+          "id": "AP72-14-1-process-K6",
+          "term": "対象群",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y04"
+          ]
+        },
+        {
+          "id": "AP72-14-1-process-K7",
+          "term": "引渡し",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y08",
+            "14-C01",
+            "14-Z01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-14-1-organization",
+      "sourceVersion": "7.2",
+      "page": 79,
+      "category": "legacy-14-1",
+      "paraphrasedObjective": "責任と決裁権を分担する体制を説明する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "14-X01",
+        "14-Y01",
+        "14-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-14-1-organization-K1",
+          "term": "スポンサー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y01"
+          ]
+        },
+        {
+          "id": "AP72-14-1-organization-K2",
+          "term": "プロジェクトマネージャ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-1-organization-K3",
+          "term": "PMO",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y01",
+            "14-X01",
+            "14-C01"
+          ]
+        },
+        {
+          "id": "AP72-14-1-organization-K4",
+          "term": "プロジェクトチーム",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "17-C01"
+          ]
+        },
+        {
+          "id": "AP72-14-1-organization-K5",
+          "term": "自己管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-14-2-integration",
+      "sourceVersion": "7.2",
+      "page": 80,
+      "category": "legacy-14-2",
+      "paraphrasedObjective": "目的と計画を統合し変更の影響を評価して承認につなげる",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "14-X01",
+        "14-Y02"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-14-2-integration-K1",
+          "term": "プロジェクト憲章",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y02"
+          ]
+        },
+        {
+          "id": "AP72-14-2-integration-K2",
+          "term": "プロジェクト計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-2-integration-K3",
+          "term": "変更要求",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-2",
+            "13-Y05",
+            "14-Y02",
+            "14-3",
+            "15-C01",
+            "18-2"
+          ]
+        },
+        {
+          "id": "AP72-14-2-integration-K4",
+          "term": "統合変更管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y02"
+          ]
+        },
+        {
+          "id": "AP72-14-2-integration-K5",
+          "term": "教訓",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-X01",
+            "14-Y02"
+          ]
+        },
+        {
+          "id": "AP72-14-2-integration-K6",
+          "term": "終結",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y01",
+            "14-X01",
+            "14-C01",
+            "14-Y02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-14-3-stakeholder",
+      "sourceVersion": "7.2",
+      "page": 80,
+      "category": "legacy-14-3",
+      "paraphrasedObjective": "影響を受ける人を洗い出し関心・権限に応じて関与方法を決める",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "14-3",
+        "14-X01",
+        "14-Y03"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-14-3-stakeholder-K1",
+          "term": "ステークホルダ登録簿",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-3-stakeholder-K2",
+          "term": "ステークホルダ分析",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-14-4-scope",
+      "sourceVersion": "7.2",
+      "page": 81,
+      "category": "legacy-14-4",
+      "paraphrasedObjective": "必要な作業と成果物を分解し追加要求が計画に及ぼす影響を判断する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "14-1",
+        "14-X01",
+        "14-Y04"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-14-4-scope-K1",
+          "term": "WBS",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-X01",
+            "14-Y04",
+            "14-1"
+          ]
+        },
+        {
+          "id": "AP72-14-4-scope-K2",
+          "term": "WBS辞書",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y04"
+          ]
+        },
+        {
+          "id": "AP72-14-4-scope-K3",
+          "term": "活動リスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-4-scope-K4",
+          "term": "スコープ規定書",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-4-scope-K5",
+          "term": "ワークパッケージ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y04"
+          ]
+        },
+        {
+          "id": "AP72-14-4-scope-K6",
+          "term": "100パーセントルール",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-4-scope-K7",
+          "term": "スコープクリープ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y04",
+            "14-3"
+          ]
+        },
+        {
+          "id": "AP72-14-4-scope-K8",
+          "term": "進捗データ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-14-5-resources",
+      "sourceVersion": "7.2",
+      "page": 81,
+      "category": "legacy-14-5",
+      "paraphrasedObjective": "必要な人員と設備の確保・配分・育成を計画する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "14-3",
+        "14-X01",
+        "14-Y05",
+        "14-Z01",
+        "14-Z02"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-14-5-resources-K1",
+          "term": "資源計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-Y03",
+            "14-Y05",
+            "19-X01",
+            "19-Y04",
+            "21-1",
+            "21-Y02"
+          ]
+        },
+        {
+          "id": "AP72-14-5-resources-K2",
+          "term": "責任分担",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y07",
+            "14-Y05",
+            "17-3"
+          ]
+        },
+        {
+          "id": "AP72-14-5-resources-K3",
+          "term": "RACI",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y05",
+            "14-3"
+          ]
+        },
+        {
+          "id": "AP72-14-5-resources-K4",
+          "term": "資源ヒストグラム",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-5-resources-K5",
+          "term": "チーム形成",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y05",
+            "14-Z01"
+          ]
+        },
+        {
+          "id": "AP72-14-5-resources-K6",
+          "term": "資源平準化",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-14-6-schedule",
+      "sourceVersion": "7.2",
+      "page": 82,
+      "category": "legacy-14-6",
+      "paraphrasedObjective": "作業依存関係から完了日と余裕を求め遅延対策を評価する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "14-1",
+        "14-Y06"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-14-6-schedule-K1",
+          "term": "PERT",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y03",
+            "02-X02",
+            "02-Y06",
+            "03-Y07",
+            "07-Y02",
+            "10-1",
+            "10-3",
+            "14-1",
+            "14-Y06"
+          ]
+        },
+        {
+          "id": "AP72-14-6-schedule-K2",
+          "term": "クリティカルパス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-3",
+            "14-1",
+            "14-Y06"
+          ]
+        },
+        {
+          "id": "AP72-14-6-schedule-K3",
+          "term": "フロート",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-1"
+          ]
+        },
+        {
+          "id": "AP72-14-6-schedule-K4",
+          "term": "ガントチャート",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-1"
+          ]
+        },
+        {
+          "id": "AP72-14-6-schedule-K5",
+          "term": "クラッシング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-1",
+            "14-Y06"
+          ]
+        },
+        {
+          "id": "AP72-14-6-schedule-K6",
+          "term": "ファストトラッキング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-1",
+            "14-Y06"
+          ]
+        },
+        {
+          "id": "AP72-14-6-schedule-K7",
+          "term": "リード",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "09-3",
+            "13-C04",
+            "21-1",
+            "21-X01",
+            "21-Y01",
+            "22-Z05"
+          ]
+        },
+        {
+          "id": "AP72-14-6-schedule-K8",
+          "term": "ラグ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y07",
+            "01-C02",
+            "03-Y08",
+            "03-Y06",
+            "12-Y03"
+          ]
+        },
+        {
+          "id": "AP72-14-6-schedule-K9",
+          "term": "傾向分析",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-6-schedule-K10",
+          "term": "差異分析",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-6-schedule-K11",
+          "term": "EVM",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-2",
+            "14-Y07"
+          ]
+        },
+        {
+          "id": "AP72-14-6-schedule-K12",
+          "term": "コンティンジェンシー予備",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-6-schedule-K13",
+          "term": "マスタスケジュール",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-14-7-estimation",
+      "sourceVersion": "7.2",
+      "page": 83,
+      "category": "legacy-14-7",
+      "paraphrasedObjective": "作業量の推定と予備の設定を行いコスト計画を立てる",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "14-2",
+        "14-Y07",
+        "14-Z02"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-14-7-estimation-K1",
+          "term": "類推見積り",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-3"
+          ]
+        },
+        {
+          "id": "AP72-14-7-estimation-K2",
+          "term": "パラメトリック見積り",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-7-estimation-K3",
+          "term": "三点見積り",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y06"
+          ]
+        },
+        {
+          "id": "AP72-14-7-estimation-K4",
+          "term": "ボトムアップ見積り",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-7-estimation-K5",
+          "term": "ファンクションポイント法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-3"
+          ]
+        },
+        {
+          "id": "AP72-14-7-estimation-K6",
+          "term": "LOC",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-1",
+            "03-2",
+            "03-Y08",
+            "05-1",
+            "05-2",
+            "05-Y05",
+            "07-Y02",
+            "07-3",
+            "09-1",
+            "09-3",
+            "10-1",
+            "10-2",
+            "10-3",
+            "10-Y06",
+            "11-2",
+            "21-C02"
+          ]
+        },
+        {
+          "id": "AP72-14-7-estimation-K7",
+          "term": "COCOMO",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-3"
+          ]
+        },
+        {
+          "id": "AP72-14-7-estimation-K8",
+          "term": "COCOMOⅡ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-7-estimation-K9",
+          "term": "コストベースライン",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-7-estimation-K10",
+          "term": "マネジメント予備",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-14-7-control",
+      "sourceVersion": "7.2",
+      "page": 83,
+      "category": "legacy-14-7",
+      "paraphrasedObjective": "計画価値と実績価値・実費を比較して完了時費用を予測する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "14-2",
+        "14-Y07",
+        "14-Z02"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-14-7-control-K1",
+          "term": "EVM",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-2",
+            "14-Y07"
+          ]
+        },
+        {
+          "id": "AP72-14-7-control-K2",
+          "term": "PV",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "10-2",
+            "10-Y03",
+            "10-3",
+            "10-X02",
+            "10-Y05",
+            "10-Y07",
+            "14-2",
+            "14-Y07",
+            "17-2",
+            "18-Y01",
+            "22-X02"
+          ]
+        },
+        {
+          "id": "AP72-14-7-control-K3",
+          "term": "EV",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y04",
+            "01-Z05",
+            "02-Y06",
+            "04-Y03",
+            "05-Y06",
+            "08-Y01",
+            "09-Y04",
+            "09-Z02",
+            "09-Y06",
+            "09-Z01",
+            "10-Y02",
+            "11-Y07",
+            "11-Z05",
+            "11-Y04",
+            "11-Y08",
+            "13-Y01",
+            "13-C01",
+            "13-X01",
+            "13-C03",
+            "13-C04",
+            "14-Y06",
+            "14-2",
+            "14-Y07",
+            "15-1",
+            "15-Y01",
+            "15-C01",
+            "19-2",
+            "19-Z01",
+            "21-Z02"
+          ]
+        },
+        {
+          "id": "AP72-14-7-control-K4",
+          "term": "AC",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y04",
+            "01-Z03",
+            "02-Y04",
+            "02-Y05",
+            "02-Z02",
+            "03-Y01",
+            "03-2",
+            "03-Y04",
+            "03-4",
+            "03-X02",
+            "03-Y05",
+            "03-Y06",
+            "03-Y07",
+            "04-Y01",
+            "04-Y02",
+            "04-Y03",
+            "05-2",
+            "05-Z03",
+            "05-Y03",
+            "05-4",
+            "05-X01",
+            "05-Y04",
+            "05-Y07",
+            "06-3",
+            "07-1",
+            "07-X01",
+            "07-Y01",
+            "07-Z01",
+            "07-3",
+            "08-X01",
+            "08-Y01",
+            "09-Y02",
+            "09-Y04",
+            "09-Z02",
+            "09-3",
+            "09-X02",
+            "09-Z01",
+            "10-1",
+            "10-X01",
+            "10-4",
+            "10-Y02",
+            "10-2",
+            "10-Y04",
+            "10-Y03",
+            "10-Z02",
+            "10-3",
+            "10-X02",
+            "10-5",
+            "10-Y05",
+            "11-Y06",
+            "11-2",
+            "11-Y03",
+            "11-3",
+            "11-Y04",
+            "11-X02",
+            "11-Y09",
+            "11-Y01",
+            "11-Y10",
+            "11-Z01",
+            "12-Y03",
+            "12-Y04",
+            "13-Y02",
+            "13-C05",
+            "13-C03",
+            "14-1",
+            "14-Y05",
+            "14-2",
+            "14-Y07",
+            "14-3",
+            "15-Z01",
+            "15-Y03",
+            "17-Z01",
+            "18-Y01",
+            "19-C02",
+            "19-2",
+            "19-Y03",
+            "21-Y02",
+            "21-C04",
+            "21-Y05",
+            "22-C02",
+            "22-2",
+            "22-Y03"
+          ]
+        },
+        {
+          "id": "AP72-14-7-control-K5",
+          "term": "CPI",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-1",
+            "14-2",
+            "14-Y07"
+          ]
+        },
+        {
+          "id": "AP72-14-7-control-K6",
+          "term": "SPI",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "06-3",
+            "14-2",
+            "14-Y07"
+          ]
+        },
+        {
+          "id": "AP72-14-7-control-K7",
+          "term": "EAC",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "10-X01",
+            "11-Y04",
+            "11-Y01",
+            "14-2",
+            "14-Y07",
+            "15-Z01"
+          ]
+        },
+        {
+          "id": "AP72-14-7-control-K8",
+          "term": "アーンドスケジュール",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-14-8-risk",
+      "sourceVersion": "7.2",
+      "page": 83,
+      "category": "legacy-14-8",
+      "paraphrasedObjective": "不確実な事象を評価し対策と残余リスクを記録する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "14-X02",
+        "14-Y08",
+        "14-Z03"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-14-8-risk-K1",
+          "term": "リスク登録簿",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y05",
+            "14-Y08",
+            "14-3",
+            "14-X02"
+          ]
+        },
+        {
+          "id": "AP72-14-8-risk-K2",
+          "term": "定性的分析",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-8-risk-K3",
+          "term": "定量的分析",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-8-risk-K4",
+          "term": "期待金額",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Z03",
+            "14-Y08",
+            "14-Z03"
+          ]
+        },
+        {
+          "id": "AP72-14-8-risk-K5",
+          "term": "リスク対応",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-1",
+            "11-Y05",
+            "11-Y06",
+            "16-2"
+          ]
+        },
+        {
+          "id": "AP72-14-8-risk-K6",
+          "term": "リスク監視",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-14-9-quality",
+      "sourceVersion": "7.2",
+      "page": 83,
+      "category": "legacy-14-9",
+      "paraphrasedObjective": "要求された品質とその達成を保証する活動を区別する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "14-X02",
+        "14-Y09"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-14-9-quality-K1",
+          "term": "品質計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y09"
+          ]
+        },
+        {
+          "id": "AP72-14-9-quality-K2",
+          "term": "品質保証",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-X02",
+            "14-Y09"
+          ]
+        },
+        {
+          "id": "AP72-14-9-quality-K3",
+          "term": "品質管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "10-X01",
+            "13-C03",
+            "14-X02",
+            "14-Y09",
+            "17-3",
+            "20-2",
+            "22-X01",
+            "22-Y02",
+            "23-Y05"
+          ]
+        },
+        {
+          "id": "AP72-14-9-quality-K4",
+          "term": "品質コスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-X02",
+            "14-Y09"
+          ]
+        },
+        {
+          "id": "AP72-14-9-quality-K5",
+          "term": "パレート図",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y09",
+            "22-X01",
+            "22-4",
+            "22-Y02"
+          ]
+        },
+        {
+          "id": "AP72-14-9-quality-K6",
+          "term": "特性要因図",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y09",
+            "22-X01",
+            "22-4",
+            "22-Y02"
+          ]
+        },
+        {
+          "id": "AP72-14-9-quality-K7",
+          "term": "管理図",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-X02",
+            "14-Y09",
+            "22-X01",
+            "22-4",
+            "22-Y02"
+          ]
+        },
+        {
+          "id": "AP72-14-9-quality-K8",
+          "term": "検査",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-4",
+            "01-Z04",
+            "01-X05",
+            "01-Y07",
+            "02-4",
+            "02-5",
+            "02-X02",
+            "02-Y04",
+            "02-Z02",
+            "04-Y03",
+            "05-4",
+            "05-Y06",
+            "07-Y03",
+            "07-3",
+            "09-1",
+            "09-Y03",
+            "10-1",
+            "11-X01",
+            "11-Y09",
+            "11-Y01",
+            "11-Y02",
+            "11-Y08",
+            "11-Y10",
+            "11-Z02",
+            "11-5",
+            "12-4",
+            "13-Y01",
+            "13-X01",
+            "13-3",
+            "13-C03",
+            "14-X02",
+            "14-Y09",
+            "16-1",
+            "16-3",
+            "23-C04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-14-10-procurement",
+      "sourceVersion": "7.2",
+      "page": 84,
+      "category": "legacy-14-10",
+      "paraphrasedObjective": "外部調達の条件を定め供給者の選定と契約履行を管理する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "14-X02",
+        "14-Y10"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-14-10-procurement-K1",
+          "term": "調達計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y10"
+          ]
+        },
+        {
+          "id": "AP72-14-10-procurement-K2",
+          "term": "RFI",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-Y06",
+            "18-X01",
+            "18-1",
+            "18-Y03"
+          ]
+        },
+        {
+          "id": "AP72-14-10-procurement-K3",
+          "term": "RFP",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "18-X01",
+            "18-1",
+            "18-Y03"
+          ]
+        },
+        {
+          "id": "AP72-14-10-procurement-K4",
+          "term": "見積り依頼",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-10-procurement-K5",
+          "term": "契約",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-Y03",
+            "10-Y07",
+            "11-Y05",
+            "11-Z03",
+            "11-Z02",
+            "11-Z06",
+            "12-X02",
+            "12-Y07",
+            "13-1",
+            "13-Y01",
+            "13-X01",
+            "13-Y04",
+            "13-Y02",
+            "13-C05",
+            "13-Y03",
+            "14-C01",
+            "14-X02",
+            "14-Y10",
+            "15-1",
+            "15-Y01",
+            "15-Y02",
+            "17-Y03",
+            "18-X01",
+            "18-1",
+            "18-Y03",
+            "18-2",
+            "19-Y03",
+            "20-Y01",
+            "20-3",
+            "21-C01",
+            "21-2",
+            "21-Y03",
+            "21-Z02",
+            "23-Y01",
+            "23-Z03",
+            "23-2",
+            "23-3",
+            "23-Y03",
+            "23-Z01",
+            "23-C04",
+            "23-Y05"
+          ]
+        },
+        {
+          "id": "AP72-14-10-procurement-K6",
+          "term": "SOW",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-10-procurement-K7",
+          "term": "供給者選定",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-14-11-communication",
+      "sourceVersion": "7.2",
+      "page": 85,
+      "category": "legacy-14-11",
+      "paraphrasedObjective": "情報の受け手と目的に応じて伝達方式と報告頻度を選ぶ",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "14-3",
+        "14-X02",
+        "14-Y11"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-14-11-communication-K1",
+          "term": "進捗報告書",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-11-communication-K2",
+          "term": "双方向コミュニケーション",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-11-communication-K3",
+          "term": "プッシュ型",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y11"
+          ]
+        },
+        {
+          "id": "AP72-14-11-communication-K4",
+          "term": "プル型",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y11"
+          ]
+        },
+        {
+          "id": "AP72-14-11-communication-K5",
+          "term": "コミュニケーションチャネル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-11-communication-K6",
+          "term": "積極的傾聴",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-14-11-communication-K7",
+          "term": "フィードバック",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-X06",
+            "01-Y08",
+            "01-X08",
+            "01-Y06",
+            "05-Y02",
+            "06-1",
+            "07-X01",
+            "07-2",
+            "21-Y04"
+          ]
+        },
+        {
+          "id": "AP72-14-11-communication-K8",
+          "term": "非言語コミュニケーション",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-1-value",
+      "sourceVersion": "7.2",
+      "page": 86,
+      "category": "legacy-15-1",
+      "paraphrasedObjective": "サービス提供による価値とライフサイクルを説明する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "15-1",
+        "15-X01",
+        "15-Y01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-1-value-K1",
+          "term": "サービス品質",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "10-X01"
+          ]
+        },
+        {
+          "id": "AP72-15-1-value-K2",
+          "term": "サービスコンポーネント",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-1-value-K3",
+          "term": "サービスマネジメント",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-1",
+            "15-Y01",
+            "15-X01",
+            "23-4"
+          ]
+        },
+        {
+          "id": "AP72-15-1-value-K4",
+          "term": "ITIL",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-1",
+            "15-Y01",
+            "15-X01",
+            "17-Z03"
+          ]
+        },
+        {
+          "id": "AP72-15-1-value-K5",
+          "term": "JIS Q 20000",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-1-value-K6",
+          "term": "ISO/IEC 20000",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-Y01",
+            "15-X01",
+            "23-4",
+            "23-Y05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-1-agreement",
+      "sourceVersion": "7.2",
+      "page": 86,
+      "category": "legacy-15-1",
+      "paraphrasedObjective": "顧客との合意・目標値・測定指標を区別し稼働率を計算する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "15-1",
+        "15-X01",
+        "15-Y01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-1-agreement-K1",
+          "term": "SLA",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-2",
+            "05-Y02",
+            "10-2",
+            "13-C04",
+            "15-1",
+            "15-Y01",
+            "15-X01",
+            "18-2",
+            "21-C06"
+          ]
+        },
+        {
+          "id": "AP72-15-1-agreement-K2",
+          "term": "SLO",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C04",
+            "15-1",
+            "15-Y01",
+            "15-X01"
+          ]
+        },
+        {
+          "id": "AP72-15-1-agreement-K3",
+          "term": "SLI",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C04",
+            "15-1",
+            "15-Y01"
+          ]
+        },
+        {
+          "id": "AP72-15-1-agreement-K4",
+          "term": "サービス可用性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-1-agreement-K5",
+          "term": "サービス時間",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-5"
+          ]
+        },
+        {
+          "id": "AP72-15-1-agreement-K6",
+          "term": "応答時間",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-Y01",
+            "04-1",
+            "04-Y03",
+            "05-Y06",
+            "06-2",
+            "09-C01",
+            "10-X02",
+            "12-1",
+            "15-1",
+            "15-3",
+            "15-Y04",
+            "15-Y03",
+            "18-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-2-plan",
+      "sourceVersion": "7.2",
+      "page": 86,
+      "category": "legacy-15-2",
+      "paraphrasedObjective": "サービスの要求を整理し組織の資源と知識を確保する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-2-plan-K1",
+          "term": "PDCA",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-X01",
+            "15-Y03",
+            "22-X01",
+            "22-C02"
+          ]
+        },
+        {
+          "id": "AP72-15-2-plan-K2",
+          "term": "JIS Q 9001",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-plan-K3",
+          "term": "力量",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "06-Y02",
+            "15-Z02"
+          ]
+        },
+        {
+          "id": "AP72-15-2-plan-K4",
+          "term": "文書化",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-plan-K5",
+          "term": "サービス計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-Y02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-2-portfolio",
+      "sourceVersion": "7.2",
+      "page": 87,
+      "category": "legacy-15-2",
+      "paraphrasedObjective": "提供対象のサービス・資産・構成を一覧で管理する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-2-portfolio-K1",
+          "term": "サービスポートフォリオ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-Y02"
+          ]
+        },
+        {
+          "id": "AP72-15-2-portfolio-K2",
+          "term": "サービスカタログ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-1",
+            "15-Y02",
+            "15-X01"
+          ]
+        },
+        {
+          "id": "AP72-15-2-portfolio-K3",
+          "term": "資産管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-Y02"
+          ]
+        },
+        {
+          "id": "AP72-15-2-portfolio-K4",
+          "term": "構成管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y07",
+            "13-X01",
+            "13-2",
+            "13-Y05",
+            "15-Y02",
+            "15-2"
+          ]
+        },
+        {
+          "id": "AP72-15-2-portfolio-K5",
+          "term": "構成品目",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-2",
+            "13-Y05",
+            "15-Y02"
+          ]
+        },
+        {
+          "id": "AP72-15-2-portfolio-K6",
+          "term": "CMDB",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-Y02",
+            "15-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-2-relationships",
+      "sourceVersion": "7.2",
+      "page": 87,
+      "category": "legacy-15-2",
+      "paraphrasedObjective": "顧客と外部供給者との合意やサービス提供責任を管理する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-2-relationships-K1",
+          "term": "事業関係管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-relationships-K2",
+          "term": "サービスレベル管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-1"
+          ]
+        },
+        {
+          "id": "AP72-15-2-relationships-K3",
+          "term": "供給者管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y10",
+            "15-Y02",
+            "15-C01"
+          ]
+        },
+        {
+          "id": "AP72-15-2-relationships-K4",
+          "term": "契約",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-Y03",
+            "10-Y07",
+            "11-Y05",
+            "11-Z03",
+            "11-Z02",
+            "11-Z06",
+            "12-X02",
+            "12-Y07",
+            "13-1",
+            "13-Y01",
+            "13-X01",
+            "13-Y04",
+            "13-Y02",
+            "13-C05",
+            "13-Y03",
+            "14-C01",
+            "14-X02",
+            "14-Y10",
+            "15-1",
+            "15-Y01",
+            "15-Y02",
+            "17-Y03",
+            "18-X01",
+            "18-1",
+            "18-Y03",
+            "18-2",
+            "19-Y03",
+            "20-Y01",
+            "20-3",
+            "21-C01",
+            "21-2",
+            "21-Y03",
+            "21-Z02",
+            "23-Y01",
+            "23-Z03",
+            "23-2",
+            "23-3",
+            "23-Y03",
+            "23-Z01",
+            "23-C04",
+            "23-Y05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-2-budget",
+      "sourceVersion": "7.2",
+      "page": 88,
+      "category": "legacy-15-2",
+      "paraphrasedObjective": "実績費用と予算の差を分析し費用負担を計算する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-2-budget-K1",
+          "term": "財務管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-budget-K2",
+          "term": "課金",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-budget-K3",
+          "term": "配賦",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-C01",
+            "22-2",
+            "22-Y03"
+          ]
+        },
+        {
+          "id": "AP72-15-2-budget-K4",
+          "term": "直接費",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-Y03",
+            "22-2"
+          ]
+        },
+        {
+          "id": "AP72-15-2-budget-K5",
+          "term": "間接費",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-Y03",
+            "22-2",
+            "22-Y03",
+            "22-X02"
+          ]
+        },
+        {
+          "id": "AP72-15-2-budget-K6",
+          "term": "減価償却",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "22-1"
+          ]
+        },
+        {
+          "id": "AP72-15-2-budget-K7",
+          "term": "TCO",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-X01",
+            "04-X01",
+            "04-Y03",
+            "05-Y02",
+            "05-Z02",
+            "10-Z02",
+            "10-3",
+            "14-2",
+            "14-Y07",
+            "18-1",
+            "18-Y03",
+            "18-3",
+            "19-C04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-2-demand",
+      "sourceVersion": "7.2",
+      "page": 88,
+      "category": "legacy-15-2",
+      "paraphrasedObjective": "需要変動を予測し監視結果から資源増強を判断する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-2-demand-K1",
+          "term": "需要管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-C01"
+          ]
+        },
+        {
+          "id": "AP72-15-2-demand-K2",
+          "term": "需要予測",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-3",
+            "17-1",
+            "21-1",
+            "21-X01"
+          ]
+        },
+        {
+          "id": "AP72-15-2-demand-K3",
+          "term": "容量・能力管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-demand-K4",
+          "term": "しきい値",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "21-3"
+          ]
+        },
+        {
+          "id": "AP72-15-2-demand-K5",
+          "term": "CPU使用率",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-demand-K6",
+          "term": "メモリ使用率",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-2-change",
+      "sourceVersion": "7.2",
+      "page": 88,
+      "category": "legacy-15-2",
+      "paraphrasedObjective": "変更の影響と緊急度を評価し承認・試験・切戻しを計画する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-2-change-K1",
+          "term": "RFC",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y09",
+            "15-C01"
+          ]
+        },
+        {
+          "id": "AP72-15-2-change-K2",
+          "term": "変更管理方針",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-change-K3",
+          "term": "標準変更",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-C01"
+          ]
+        },
+        {
+          "id": "AP72-15-2-change-K4",
+          "term": "通常の変更",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-change-K5",
+          "term": "緊急変更",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-C01"
+          ]
+        },
+        {
+          "id": "AP72-15-2-change-K6",
+          "term": "リリース",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-4",
+            "12-Y07",
+            "13-X01",
+            "13-2",
+            "13-Y05",
+            "13-C03",
+            "15-Y02",
+            "15-X01",
+            "15-2"
+          ]
+        },
+        {
+          "id": "AP72-15-2-change-K7",
+          "term": "展開管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-2-transition",
+      "sourceVersion": "7.2",
+      "page": 89,
+      "category": "legacy-15-2",
+      "paraphrasedObjective": "新規・変更サービスを設計し受入基準に基づいて本番へ移行する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-2-transition-K1",
+          "term": "サービスの設計及び移行",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-transition-K2",
+          "term": "サービス受入基準",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-transition-K3",
+          "term": "リリース管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-Y02",
+            "15-2"
+          ]
+        },
+        {
+          "id": "AP72-15-2-transition-K4",
+          "term": "展開",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y04",
+            "05-Y06",
+            "07-Z01",
+            "15-2",
+            "15-Z01",
+            "21-X01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-2-incident",
+      "sourceVersion": "7.2",
+      "page": 89,
+      "category": "legacy-15-2",
+      "paraphrasedObjective": "障害や品質低下を分類し緊急度と影響度から復旧を優先する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-2-incident-K1",
+          "term": "インシデント管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-1",
+            "15-C01",
+            "15-2"
+          ]
+        },
+        {
+          "id": "AP72-15-2-incident-K2",
+          "term": "エスカレーション",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y11"
+          ]
+        },
+        {
+          "id": "AP72-15-2-incident-K3",
+          "term": "重大なインシデント",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-incident-K4",
+          "term": "解決目標時間",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-incident-K5",
+          "term": "回避策",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Z01",
+            "13-3",
+            "15-2"
+          ]
+        },
+        {
+          "id": "AP72-15-2-incident-K6",
+          "term": "インシデントモデル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-2-request",
+      "sourceVersion": "7.2",
+      "page": 90,
+      "category": "legacy-15-2",
+      "paraphrasedObjective": "定型的な利用者の依頼を障害対応と区別して処理する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-2-request-K1",
+          "term": "サービス要求管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-2"
+          ]
+        },
+        {
+          "id": "AP72-15-2-request-K2",
+          "term": "サービス要求",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-Y02",
+            "15-X01",
+            "15-2",
+            "15-3",
+            "15-Y04"
+          ]
+        },
+        {
+          "id": "AP72-15-2-request-K3",
+          "term": "優先順位",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y04",
+            "03-Y05",
+            "05-Y02",
+            "06-2",
+            "06-3",
+            "10-X01",
+            "11-1",
+            "11-C01",
+            "11-Y06",
+            "11-X01",
+            "11-Y07",
+            "11-Z06",
+            "12-1",
+            "13-C01",
+            "13-C02",
+            "13-3",
+            "14-Y09",
+            "15-Y02",
+            "15-Y04",
+            "15-Y03",
+            "17-C01",
+            "17-2",
+            "17-Z03",
+            "18-X01",
+            "18-Y02"
+          ]
+        },
+        {
+          "id": "AP72-15-2-request-K4",
+          "term": "実現",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-C01",
+            "02-C01",
+            "02-5",
+            "03-Y02",
+            "03-C01",
+            "05-Y01",
+            "06-1",
+            "06-3",
+            "10-1",
+            "10-Y03",
+            "10-3",
+            "11-Y05",
+            "11-3",
+            "12-1",
+            "12-Y01",
+            "12-Y02",
+            "12-2",
+            "14-Y01",
+            "17-C01",
+            "17-Y01",
+            "17-Z01",
+            "17-Z03",
+            "18-X01",
+            "18-Y01",
+            "18-Y03",
+            "19-1",
+            "19-C01",
+            "20-1",
+            "20-2",
+            "20-Y01",
+            "20-C02",
+            "21-Y04",
+            "21-C06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-2-problem",
+      "sourceVersion": "7.2",
+      "page": 90,
+      "category": "legacy-15-2",
+      "paraphrasedObjective": "障害の根本原因を調査し恒久対策と回避策を管理する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-2-problem-K1",
+          "term": "問題管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-Y02",
+            "15-C01",
+            "15-2",
+            "15-Y04"
+          ]
+        },
+        {
+          "id": "AP72-15-2-problem-K2",
+          "term": "既知の誤り",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-problem-K3",
+          "term": "根本原因",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-5",
+            "15-Y02",
+            "15-C01",
+            "15-2",
+            "15-Y04"
+          ]
+        },
+        {
+          "id": "AP72-15-2-problem-K4",
+          "term": "回避策",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Z01",
+            "13-3",
+            "15-2"
+          ]
+        },
+        {
+          "id": "AP72-15-2-problem-K5",
+          "term": "再発防止",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "06-3",
+            "11-5",
+            "11-Z06",
+            "14-Y09",
+            "15-2",
+            "15-Y03",
+            "23-Z04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-2-assurance",
+      "sourceVersion": "7.2",
+      "page": 90,
+      "category": "legacy-15-2",
+      "paraphrasedObjective": "可用性・継続性・情報保護の要求に応じて運用対策を決める",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-2-assurance-K1",
+          "term": "サービス可用性管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-2-assurance-K2",
+          "term": "サービス継続管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-3"
+          ]
+        },
+        {
+          "id": "AP72-15-2-assurance-K3",
+          "term": "情報セキュリティ管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Z04",
+            "23-Y05"
+          ]
+        },
+        {
+          "id": "AP72-15-2-assurance-K4",
+          "term": "RTO",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-Y01",
+            "04-4",
+            "06-2",
+            "10-Y01",
+            "11-Z06",
+            "12-1",
+            "15-3",
+            "18-1",
+            "21-Y03"
+          ]
+        },
+        {
+          "id": "AP72-15-2-assurance-K5",
+          "term": "RPO",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-Y01",
+            "04-4",
+            "04-Y03",
+            "09-5",
+            "10-Y06",
+            "10-C01",
+            "11-Y09",
+            "11-Z06",
+            "12-1",
+            "15-3",
+            "22-Y01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-3-evaluation",
+      "sourceVersion": "7.2",
+      "page": 91,
+      "category": "legacy-15-3",
+      "paraphrasedObjective": "監視・内部監査・経営層の評価を改善へつなげる",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "15-3",
+        "15-X01",
+        "15-Y03"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-3-evaluation-K1",
+          "term": "パフォーマンス評価",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-3-evaluation-K2",
+          "term": "内部監査",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y06",
+            "15-Y03"
+          ]
+        },
+        {
+          "id": "AP72-15-3-evaluation-K3",
+          "term": "マネジメントレビュー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-Y03"
+          ]
+        },
+        {
+          "id": "AP72-15-3-evaluation-K4",
+          "term": "不適合",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "07-Y03",
+            "14-Y09",
+            "15-Y03",
+            "18-2"
+          ]
+        },
+        {
+          "id": "AP72-15-3-evaluation-K5",
+          "term": "是正処置",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-3-evaluation-K6",
+          "term": "継続的改善",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-1",
+            "15-Y03"
+          ]
+        },
+        {
+          "id": "AP72-15-3-evaluation-K7",
+          "term": "ギャップ分析",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "17-Z01"
+          ]
+        },
+        {
+          "id": "AP72-15-3-evaluation-K8",
+          "term": "CSF",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y06",
+            "11-Z06",
+            "19-Y03"
+          ]
+        },
+        {
+          "id": "AP72-15-3-evaluation-K9",
+          "term": "KPI",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "17-2",
+            "17-Y04",
+            "19-X01",
+            "19-Y03"
+          ]
+        },
+        {
+          "id": "AP72-15-3-evaluation-K10",
+          "term": "KGI",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "17-2",
+            "17-Y04",
+            "19-X01",
+            "19-Y03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-4-operations",
+      "sourceVersion": "7.2",
+      "page": 91,
+      "category": "legacy-15-4",
+      "paraphrasedObjective": "日常運用・障害時運用・資源管理を計画する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "15-2",
+        "15-3",
+        "15-Y04"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-4-operations-K1",
+          "term": "システム運用管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-4-operations-K2",
+          "term": "ジョブ管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y01",
+            "15-Y04"
+          ]
+        },
+        {
+          "id": "AP72-15-4-operations-K3",
+          "term": "データ管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-X01",
+            "09-Y07",
+            "11-Y01",
+            "12-2",
+            "13-Y04",
+            "17-3",
+            "21-Y02",
+            "21-Z02"
+          ]
+        },
+        {
+          "id": "AP72-15-4-operations-K4",
+          "term": "利用者管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y03"
+          ]
+        },
+        {
+          "id": "AP72-15-4-operations-K5",
+          "term": "コールドスタート",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "09-Y06"
+          ]
+        },
+        {
+          "id": "AP72-15-4-operations-K6",
+          "term": "ウォームスタート",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "09-Y06"
+          ]
+        },
+        {
+          "id": "AP72-15-4-operations-K7",
+          "term": "AIOps",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-4-execution",
+      "sourceVersion": "7.2",
+      "page": 92,
+      "category": "legacy-15-4",
+      "paraphrasedObjective": "ジョブの順序や出力とバックアップを管理する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "15-2",
+        "15-3",
+        "15-Y04"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-4-execution-K1",
+          "term": "運用オペレーション",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-4-execution-K2",
+          "term": "作業指示書",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-4-execution-K3",
+          "term": "ジョブスケジューリング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-4-execution-K4",
+          "term": "アウトプット管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-4-execution-K5",
+          "term": "バックアップ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-3",
+            "04-Y02",
+            "04-4",
+            "05-Y05",
+            "05-Y03",
+            "05-X01",
+            "09-3",
+            "09-Y06",
+            "09-5",
+            "11-C01",
+            "11-Z04",
+            "11-X02",
+            "11-4",
+            "11-Y01",
+            "11-Y08",
+            "11-Z06",
+            "12-Y07",
+            "15-3",
+            "15-Y04",
+            "16-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-4-desk",
+      "sourceVersion": "7.2",
+      "page": 92,
+      "category": "legacy-15-4",
+      "paraphrasedObjective": "利用者からの問い合わせを受け付け担当者へ引き継ぐ",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "15-2",
+        "15-3",
+        "15-Y04"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-4-desk-K1",
+          "term": "サービスデスク",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-X01",
+            "15-3",
+            "15-Y04"
+          ]
+        },
+        {
+          "id": "AP72-15-4-desk-K2",
+          "term": "単一窓口",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-Y04"
+          ]
+        },
+        {
+          "id": "AP72-15-4-desk-K3",
+          "term": "FAQ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-4-desk-K4",
+          "term": "エスカレーション",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-Y11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-5-facility",
+      "sourceVersion": "7.2",
+      "page": 92,
+      "category": "legacy-15-5",
+      "paraphrasedObjective": "建物と電源・空調・防災の設計および維持費を評価する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "15-X01",
+        "15-Y05",
+        "15-Z02"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-5-facility-K1",
+          "term": "ファシリティマネジメント",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-X01",
+            "15-Y05"
+          ]
+        },
+        {
+          "id": "AP72-15-5-facility-K2",
+          "term": "UPS",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y08",
+            "15-X01",
+            "15-Y05"
+          ]
+        },
+        {
+          "id": "AP72-15-5-facility-K3",
+          "term": "非常用発電機",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-5-facility-K4",
+          "term": "空調",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-X01",
+            "15-Y05",
+            "17-Y03"
+          ]
+        },
+        {
+          "id": "AP72-15-5-facility-K5",
+          "term": "耐震",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-5-facility-K6",
+          "term": "ライフサイクル費用",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-15-5-energy",
+      "sourceVersion": "7.2",
+      "page": 93,
+      "category": "legacy-15-5",
+      "paraphrasedObjective": "IT設備のエネルギー利用効率を比較する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "15-X01",
+        "15-Y05",
+        "15-Z02"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-15-5-energy-K1",
+          "term": "グリーンIT",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "18-X01"
+          ]
+        },
+        {
+          "id": "AP72-15-5-energy-K2",
+          "term": "GEC",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y04",
+            "14-Y02"
+          ]
+        },
+        {
+          "id": "AP72-15-5-energy-K3",
+          "term": "PUE",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-Y05",
+            "15-Z02"
+          ]
+        },
+        {
+          "id": "AP72-15-5-energy-K4",
+          "term": "ITEE",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-5-energy-K5",
+          "term": "ITEU",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-5-energy-K6",
+          "term": "ZEB",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-5-energy-K7",
+          "term": "LEED",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-15-5-energy-K8",
+          "term": "GHGプロトコル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-16-1-types",
+      "sourceVersion": "7.2",
+      "page": 94,
+      "category": "legacy-16-1",
+      "paraphrasedObjective": "監査の目的と実施主体の違いを説明する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-16-1-types-K1",
+          "term": "会計監査",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-C01"
+          ]
+        },
+        {
+          "id": "AP72-16-1-types-K2",
+          "term": "業務監査",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-types-K3",
+          "term": "システム監査",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-1",
+            "16-C01",
+            "16-Y01"
+          ]
+        },
+        {
+          "id": "AP72-16-1-types-K4",
+          "term": "情報セキュリティ監査",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-types-K5",
+          "term": "法定監査",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-C01"
+          ]
+        },
+        {
+          "id": "AP72-16-1-types-K6",
+          "term": "任意監査",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-C01"
+          ]
+        },
+        {
+          "id": "AP72-16-1-types-K7",
+          "term": "内部監査",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y06",
+            "15-Y03"
+          ]
+        },
+        {
+          "id": "AP72-16-1-types-K8",
+          "term": "外部監査",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-types-K9",
+          "term": "保証",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y04",
+            "01-Z02",
+            "01-4",
+            "01-X04",
+            "01-X08",
+            "02-1",
+            "02-3",
+            "02-Y03",
+            "03-3",
+            "04-Y01",
+            "04-Y02",
+            "05-4",
+            "05-X01",
+            "05-Y06",
+            "06-2",
+            "07-3",
+            "09-1",
+            "09-Z02",
+            "09-3",
+            "09-Y05",
+            "09-X02",
+            "09-Z01",
+            "10-1",
+            "10-Z02",
+            "10-3",
+            "10-5",
+            "10-Y07",
+            "11-Y06",
+            "11-X01",
+            "11-Y07",
+            "11-Z05",
+            "11-2",
+            "11-Y03",
+            "11-Y04",
+            "11-X02",
+            "11-Y09",
+            "12-3",
+            "12-4",
+            "12-Z01",
+            "13-2",
+            "14-X02",
+            "14-Y09",
+            "16-Y01",
+            "16-2",
+            "20-1",
+            "20-2",
+            "23-X02",
+            "23-4"
+          ]
+        },
+        {
+          "id": "AP72-16-1-types-K10",
+          "term": "助言",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-C01",
+            "16-1",
+            "16-Y01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-16-1-independence",
+      "sourceVersion": "7.2",
+      "page": 94,
+      "category": "legacy-16-1",
+      "paraphrasedObjective": "監査人の独立性と客観性が確保されているか判断する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-16-1-independence-K1",
+          "term": "監査人の倫理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-independence-K2",
+          "term": "誠実性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-independence-K3",
+          "term": "専門的能力",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-independence-K4",
+          "term": "正当な注意",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-Z01"
+          ]
+        },
+        {
+          "id": "AP72-16-1-independence-K5",
+          "term": "秘密保持",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "18-2",
+            "20-1",
+            "20-C03",
+            "23-X02"
+          ]
+        },
+        {
+          "id": "AP72-16-1-independence-K6",
+          "term": "独立性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y02",
+            "09-Y01",
+            "16-1",
+            "16-Y01",
+            "16-Z01",
+            "16-X01",
+            "19-C02"
+          ]
+        },
+        {
+          "id": "AP72-16-1-independence-K7",
+          "term": "客観性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-1",
+            "16-Z01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-16-1-scope",
+      "sourceVersion": "7.2",
+      "page": 94,
+      "category": "legacy-16-1",
+      "paraphrasedObjective": "情報システムの全ライフサイクルに関わる統制とリスクを監査対象として定める",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-16-1-scope-K1",
+          "term": "ガバナンス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y06",
+            "11-Z04",
+            "16-Z01",
+            "17-1",
+            "17-3",
+            "17-Z03",
+            "19-C01",
+            "22-C01"
+          ]
+        },
+        {
+          "id": "AP72-16-1-scope-K2",
+          "term": "コントロール",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y02",
+            "11-C01",
+            "16-Z01",
+            "23-C02"
+          ]
+        },
+        {
+          "id": "AP72-16-1-scope-K3",
+          "term": "準拠性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-scope-K4",
+          "term": "適時性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "17-3"
+          ]
+        },
+        {
+          "id": "AP72-16-1-scope-K5",
+          "term": "監査規程",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-C01"
+          ]
+        },
+        {
+          "id": "AP72-16-1-scope-K6",
+          "term": "監査委託契約書",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-16-1-plan",
+      "sourceVersion": "7.2",
+      "page": 95,
+      "category": "legacy-16-1",
+      "paraphrasedObjective": "リスクの重要度を踏まえて監査範囲・方法・時期を計画する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-16-1-plan-K1",
+          "term": "リスクアプローチ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-C01",
+            "16-3"
+          ]
+        },
+        {
+          "id": "AP72-16-1-plan-K2",
+          "term": "中長期計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-plan-K3",
+          "term": "年度計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-plan-K4",
+          "term": "個別監査計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-16-1-evidence",
+      "sourceVersion": "7.2",
+      "page": 95,
+      "category": "legacy-16-1",
+      "paraphrasedObjective": "検証対象に適した証拠収集手段を選び結論を裏付ける",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-16-1-evidence-K1",
+          "term": "監査証拠",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-1",
+            "16-X01",
+            "23-4"
+          ]
+        },
+        {
+          "id": "AP72-16-1-evidence-K2",
+          "term": "監査調書",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-C01",
+            "16-3"
+          ]
+        },
+        {
+          "id": "AP72-16-1-evidence-K3",
+          "term": "監査証跡",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y03",
+            "12-4"
+          ]
+        },
+        {
+          "id": "AP72-16-1-evidence-K4",
+          "term": "アクセスログ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-evidence-K5",
+          "term": "トランザクションログ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-evidence-K6",
+          "term": "インタビュー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-evidence-K7",
+          "term": "文書閲覧",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-1"
+          ]
+        },
+        {
+          "id": "AP72-16-1-evidence-K8",
+          "term": "サンプリング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "08-2",
+            "08-Z01",
+            "16-X01",
+            "16-3"
+          ]
+        },
+        {
+          "id": "AP72-16-1-evidence-K9",
+          "term": "CAAT",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-Y01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-16-1-report",
+      "sourceVersion": "7.2",
+      "page": 96,
+      "category": "legacy-16-1",
+      "paraphrasedObjective": "証拠から監査報告と改善提案を作成し実施状況を追跡する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-16-1-report-K1",
+          "term": "監査報告書",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-report-K2",
+          "term": "指摘事項",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-report-K3",
+          "term": "改善計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-1",
+            "16-Z01"
+          ]
+        },
+        {
+          "id": "AP72-16-1-report-K4",
+          "term": "フォローアップ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-Y01",
+            "16-Z01",
+            "16-3"
+          ]
+        },
+        {
+          "id": "AP72-16-1-report-K5",
+          "term": "フォローアップ報告書",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-16-1-standards",
+      "sourceVersion": "7.2",
+      "page": 96,
+      "category": "legacy-16-1",
+      "paraphrasedObjective": "監査基準・法規・他の監査との関係を説明する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-16-1-standards-K1",
+          "term": "システム監査基準",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-standards-K2",
+          "term": "システム管理基準",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-standards-K3",
+          "term": "IPPF",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-standards-K4",
+          "term": "金融商品取引法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "23-C03",
+            "23-Y04"
+          ]
+        },
+        {
+          "id": "AP72-16-1-standards-K5",
+          "term": "会社法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "23-C03",
+            "23-Y04"
+          ]
+        },
+        {
+          "id": "AP72-16-1-standards-K6",
+          "term": "個人情報保護法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "23-2",
+            "23-Y02",
+            "23-C01",
+            "23-Z02",
+            "23-X02"
+          ]
+        },
+        {
+          "id": "AP72-16-1-standards-K7",
+          "term": "JIS Q15001",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-standards-K8",
+          "term": "著作権法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-standards-K9",
+          "term": "特許法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-1-standards-K10",
+          "term": "労働基準法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "23-3",
+            "23-X01",
+            "23-Z04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-16-2-control",
+      "sourceVersion": "7.2",
+      "page": 97,
+      "category": "legacy-16-2",
+      "paraphrasedObjective": "健全な業務運営のための統制の基本要素を事例に適用する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "16-2",
+        "16-X01",
+        "16-Y02"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-16-2-control-K1",
+          "term": "統制環境",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-Y02"
+          ]
+        },
+        {
+          "id": "AP72-16-2-control-K2",
+          "term": "リスクの評価と対応",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-16-2-control-K3",
+          "term": "統制活動",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-Y02"
+          ]
+        },
+        {
+          "id": "AP72-16-2-control-K4",
+          "term": "情報と伝達",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-Y02"
+          ]
+        },
+        {
+          "id": "AP72-16-2-control-K5",
+          "term": "モニタリング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-Z01",
+            "16-Y02"
+          ]
+        },
+        {
+          "id": "AP72-16-2-control-K6",
+          "term": "ITへの対応",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-Y02"
+          ]
+        },
+        {
+          "id": "AP72-16-2-control-K7",
+          "term": "職務分掌",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y01",
+            "16-2"
+          ]
+        },
+        {
+          "id": "AP72-16-2-control-K8",
+          "term": "COSO",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "17-Z03"
+          ]
+        },
+        {
+          "id": "AP72-16-2-control-K9",
+          "term": "ERM",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Z05",
+            "02-Y02"
+          ]
+        },
+        {
+          "id": "AP72-16-2-control-K10",
+          "term": "内部統制報告制度",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-16-2-it",
+      "sourceVersion": "7.2",
+      "page": 98,
+      "category": "legacy-16-2",
+      "paraphrasedObjective": "全社・IT全般・個別業務の統制と経営層の統治責任を区別する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "16-2",
+        "16-X01",
+        "16-Y02"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "sourceAudit": "partial_primary_source",
+      "keywords": [
+        {
+          "id": "AP72-16-2-it-K1",
+          "term": "IT全般統制",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-Y02",
+            "16-X01"
+          ]
+        },
+        {
+          "id": "AP72-16-2-it-K2",
+          "term": "IT業務処理統制",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "16-Y02"
+          ]
+        },
+        {
+          "id": "AP72-16-2-it-K3",
+          "term": "ITガバナンス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "17-3"
+          ]
+        },
+        {
+          "id": "AP72-16-2-it-K4",
+          "term": "COBIT",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "17-Z03"
+          ]
+        },
+        {
+          "id": "AP72-16-2-it-K5",
+          "term": "システム管理基準追補版",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
     }
   ],
   "extraction": {
@@ -46299,19 +50536,43 @@
       "legacy-13-1",
       "legacy-13-2",
       "legacy-13-3",
-      "legacy-13-4"
+      "legacy-13-4",
+      "legacy-14-1",
+      "legacy-14-2",
+      "legacy-14-3",
+      "legacy-14-4",
+      "legacy-14-5",
+      "legacy-14-6",
+      "legacy-14-7",
+      "legacy-14-8",
+      "legacy-14-9",
+      "legacy-14-10",
+      "legacy-14-11",
+      "legacy-15-1",
+      "legacy-15-2",
+      "legacy-15-3",
+      "legacy-15-4",
+      "legacy-15-5",
+      "legacy-16-1",
+      "legacy-16-2"
     ],
     "status": "first_pass_not_independently_verified",
     "denominator": "unknown",
     "method": "原典本文テキストと代表ページ画像から独自の到達目標を設定。用語候補は照合対象。本文の字面検索は発見補助のみ。短語・別名・文脈による誤判定あり。",
     "pageConvention": "printed page = PDF physical page - 4 (1-based); web viewer zero-based page index = printed page + 3",
-    "note": "本文3〜57の初回整理、第5バッチは本文58〜78の代表ページ・段落を参照した暫定目標一覧。58〜78全ページ確認済みとはしない。未読段落、正式番号、全用語例の補完・独立照合が必要。要求深度は暫定。",
+    "note": "本文3〜57初回整理、58〜98部分抽出。全段落・全用語例・要求深度の独立照合未完了。",
     "partialPageRanges": [
       {
         "from": 58,
         "to": 78,
         "status": "partial_text_and_representative_page_images",
         "todo": "全段落・用語例・正式項目番号を原典から照合"
+      },
+      {
+        "from": 79,
+        "to": 98,
+        "status": "partial_text_and_representative_page_images",
+        "todo": "全段落、用語例、正式細目番号の照合。補助学習語と原典用語を区別する"
       }
     ]
   }

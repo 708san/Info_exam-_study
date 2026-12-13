@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "baselineCommit": "7b2ff98fbe792613997aded367d68e6b72d46e9c",
+  "baselineCommit": "2aa4e620fabb77f523b1a0a9aab480bc7637946d",
   "source": "curriculum/coverage.json",
   "method": "原典本文テキストと代表ページ画像から独自の到達目標を設定。用語候補は照合対象。本文の字面検索は発見補助のみ。短語・別名・文脈による誤判定あり。",
   "metrics": {
-    "groups": 339,
-    "keywords": 3457,
-    "noLiteralHits": 1288,
-    "categories": 52
+    "groups": 381,
+    "keywords": 3736,
+    "noLiteralHits": 1384,
+    "categories": 70
   },
   "findings": [
     {
@@ -20466,6 +20466,1289 @@
         "13-2",
         "13-X01",
         "13-Y05"
+      ]
+    },
+    {
+      "id": "AP72-14-1-purpose-K4",
+      "term": "プロジェクトガバナンス",
+      "category": "legacy-14-1",
+      "page": 79,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-X01",
+        "14-Y01",
+        "14-C01"
+      ]
+    },
+    {
+      "id": "AP72-14-1-process-K1",
+      "term": "立ち上げ",
+      "category": "legacy-14-1",
+      "page": 79,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-X01",
+        "14-Y01",
+        "14-C01"
+      ]
+    },
+    {
+      "id": "AP72-14-1-organization-K2",
+      "term": "プロジェクトマネージャ",
+      "category": "legacy-14-1",
+      "page": 79,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-X01",
+        "14-Y01",
+        "14-C01"
+      ]
+    },
+    {
+      "id": "AP72-14-1-organization-K5",
+      "term": "自己管理",
+      "category": "legacy-14-1",
+      "page": 79,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-X01",
+        "14-Y01",
+        "14-C01"
+      ]
+    },
+    {
+      "id": "AP72-14-2-integration-K2",
+      "term": "プロジェクト計画",
+      "category": "legacy-14-2",
+      "page": 80,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-X01",
+        "14-Y02"
+      ]
+    },
+    {
+      "id": "AP72-14-3-stakeholder-K1",
+      "term": "ステークホルダ登録簿",
+      "category": "legacy-14-3",
+      "page": 80,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-3",
+        "14-X01",
+        "14-Y03"
+      ]
+    },
+    {
+      "id": "AP72-14-3-stakeholder-K2",
+      "term": "ステークホルダ分析",
+      "category": "legacy-14-3",
+      "page": 80,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-3",
+        "14-X01",
+        "14-Y03"
+      ]
+    },
+    {
+      "id": "AP72-14-4-scope-K3",
+      "term": "活動リスト",
+      "category": "legacy-14-4",
+      "page": 81,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-1",
+        "14-X01",
+        "14-Y04"
+      ]
+    },
+    {
+      "id": "AP72-14-4-scope-K4",
+      "term": "スコープ規定書",
+      "category": "legacy-14-4",
+      "page": 81,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-1",
+        "14-X01",
+        "14-Y04"
+      ]
+    },
+    {
+      "id": "AP72-14-4-scope-K6",
+      "term": "100パーセントルール",
+      "category": "legacy-14-4",
+      "page": 81,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-1",
+        "14-X01",
+        "14-Y04"
+      ]
+    },
+    {
+      "id": "AP72-14-4-scope-K8",
+      "term": "進捗データ",
+      "category": "legacy-14-4",
+      "page": 81,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-1",
+        "14-X01",
+        "14-Y04"
+      ]
+    },
+    {
+      "id": "AP72-14-5-resources-K4",
+      "term": "資源ヒストグラム",
+      "category": "legacy-14-5",
+      "page": 81,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-3",
+        "14-X01",
+        "14-Y05",
+        "14-Z01",
+        "14-Z02"
+      ]
+    },
+    {
+      "id": "AP72-14-6-schedule-K9",
+      "term": "傾向分析",
+      "category": "legacy-14-6",
+      "page": 82,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-1",
+        "14-Y06"
+      ]
+    },
+    {
+      "id": "AP72-14-6-schedule-K10",
+      "term": "差異分析",
+      "category": "legacy-14-6",
+      "page": 82,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-1",
+        "14-Y06"
+      ]
+    },
+    {
+      "id": "AP72-14-6-schedule-K12",
+      "term": "コンティンジェンシー予備",
+      "category": "legacy-14-6",
+      "page": 82,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-1",
+        "14-Y06"
+      ]
+    },
+    {
+      "id": "AP72-14-6-schedule-K13",
+      "term": "マスタスケジュール",
+      "category": "legacy-14-6",
+      "page": 82,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-1",
+        "14-Y06"
+      ]
+    },
+    {
+      "id": "AP72-14-7-estimation-K2",
+      "term": "パラメトリック見積り",
+      "category": "legacy-14-7",
+      "page": 83,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-2",
+        "14-Y07",
+        "14-Z02"
+      ]
+    },
+    {
+      "id": "AP72-14-7-estimation-K4",
+      "term": "ボトムアップ見積り",
+      "category": "legacy-14-7",
+      "page": 83,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-2",
+        "14-Y07",
+        "14-Z02"
+      ]
+    },
+    {
+      "id": "AP72-14-7-estimation-K8",
+      "term": "COCOMOⅡ",
+      "category": "legacy-14-7",
+      "page": 83,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-2",
+        "14-Y07",
+        "14-Z02"
+      ]
+    },
+    {
+      "id": "AP72-14-7-estimation-K9",
+      "term": "コストベースライン",
+      "category": "legacy-14-7",
+      "page": 83,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-2",
+        "14-Y07",
+        "14-Z02"
+      ]
+    },
+    {
+      "id": "AP72-14-7-estimation-K10",
+      "term": "マネジメント予備",
+      "category": "legacy-14-7",
+      "page": 83,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-2",
+        "14-Y07",
+        "14-Z02"
+      ]
+    },
+    {
+      "id": "AP72-14-7-control-K8",
+      "term": "アーンドスケジュール",
+      "category": "legacy-14-7",
+      "page": 83,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-2",
+        "14-Y07",
+        "14-Z02"
+      ]
+    },
+    {
+      "id": "AP72-14-8-risk-K2",
+      "term": "定性的分析",
+      "category": "legacy-14-8",
+      "page": 83,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-X02",
+        "14-Y08",
+        "14-Z03"
+      ]
+    },
+    {
+      "id": "AP72-14-8-risk-K3",
+      "term": "定量的分析",
+      "category": "legacy-14-8",
+      "page": 83,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-X02",
+        "14-Y08",
+        "14-Z03"
+      ]
+    },
+    {
+      "id": "AP72-14-8-risk-K6",
+      "term": "リスク監視",
+      "category": "legacy-14-8",
+      "page": 83,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-X02",
+        "14-Y08",
+        "14-Z03"
+      ]
+    },
+    {
+      "id": "AP72-14-10-procurement-K4",
+      "term": "見積り依頼",
+      "category": "legacy-14-10",
+      "page": 84,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-X02",
+        "14-Y10"
+      ]
+    },
+    {
+      "id": "AP72-14-10-procurement-K6",
+      "term": "SOW",
+      "category": "legacy-14-10",
+      "page": 84,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-X02",
+        "14-Y10"
+      ]
+    },
+    {
+      "id": "AP72-14-10-procurement-K7",
+      "term": "供給者選定",
+      "category": "legacy-14-10",
+      "page": 84,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-X02",
+        "14-Y10"
+      ]
+    },
+    {
+      "id": "AP72-14-11-communication-K1",
+      "term": "進捗報告書",
+      "category": "legacy-14-11",
+      "page": 85,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-3",
+        "14-X02",
+        "14-Y11"
+      ]
+    },
+    {
+      "id": "AP72-14-11-communication-K2",
+      "term": "双方向コミュニケーション",
+      "category": "legacy-14-11",
+      "page": 85,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-3",
+        "14-X02",
+        "14-Y11"
+      ]
+    },
+    {
+      "id": "AP72-14-11-communication-K5",
+      "term": "コミュニケーションチャネル",
+      "category": "legacy-14-11",
+      "page": 85,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-3",
+        "14-X02",
+        "14-Y11"
+      ]
+    },
+    {
+      "id": "AP72-14-11-communication-K6",
+      "term": "積極的傾聴",
+      "category": "legacy-14-11",
+      "page": 85,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-3",
+        "14-X02",
+        "14-Y11"
+      ]
+    },
+    {
+      "id": "AP72-14-11-communication-K8",
+      "term": "非言語コミュニケーション",
+      "category": "legacy-14-11",
+      "page": 85,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "14-3",
+        "14-X02",
+        "14-Y11"
+      ]
+    },
+    {
+      "id": "AP72-15-1-value-K2",
+      "term": "サービスコンポーネント",
+      "category": "legacy-15-1",
+      "page": 86,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-X01",
+        "15-Y01"
+      ]
+    },
+    {
+      "id": "AP72-15-1-value-K5",
+      "term": "JIS Q 20000",
+      "category": "legacy-15-1",
+      "page": 86,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-X01",
+        "15-Y01"
+      ]
+    },
+    {
+      "id": "AP72-15-1-agreement-K4",
+      "term": "サービス可用性",
+      "category": "legacy-15-1",
+      "page": 86,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-X01",
+        "15-Y01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-plan-K2",
+      "term": "JIS Q 9001",
+      "category": "legacy-15-2",
+      "page": 86,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-plan-K4",
+      "term": "文書化",
+      "category": "legacy-15-2",
+      "page": 86,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-relationships-K1",
+      "term": "事業関係管理",
+      "category": "legacy-15-2",
+      "page": 87,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-budget-K1",
+      "term": "財務管理",
+      "category": "legacy-15-2",
+      "page": 88,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-budget-K2",
+      "term": "課金",
+      "category": "legacy-15-2",
+      "page": 88,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-demand-K3",
+      "term": "容量・能力管理",
+      "category": "legacy-15-2",
+      "page": 88,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-demand-K5",
+      "term": "CPU使用率",
+      "category": "legacy-15-2",
+      "page": 88,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-demand-K6",
+      "term": "メモリ使用率",
+      "category": "legacy-15-2",
+      "page": 88,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-change-K2",
+      "term": "変更管理方針",
+      "category": "legacy-15-2",
+      "page": 88,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-change-K4",
+      "term": "通常の変更",
+      "category": "legacy-15-2",
+      "page": 88,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-transition-K1",
+      "term": "サービスの設計及び移行",
+      "category": "legacy-15-2",
+      "page": 89,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-transition-K2",
+      "term": "サービス受入基準",
+      "category": "legacy-15-2",
+      "page": 89,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-incident-K3",
+      "term": "重大なインシデント",
+      "category": "legacy-15-2",
+      "page": 89,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-incident-K4",
+      "term": "解決目標時間",
+      "category": "legacy-15-2",
+      "page": 89,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-incident-K6",
+      "term": "インシデントモデル",
+      "category": "legacy-15-2",
+      "page": 89,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-problem-K2",
+      "term": "既知の誤り",
+      "category": "legacy-15-2",
+      "page": 90,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-2-assurance-K1",
+      "term": "サービス可用性管理",
+      "category": "legacy-15-2",
+      "page": 90,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-1",
+        "15-2",
+        "15-3",
+        "15-X01",
+        "15-Y02",
+        "15-Z01",
+        "15-C01"
+      ]
+    },
+    {
+      "id": "AP72-15-3-evaluation-K1",
+      "term": "パフォーマンス評価",
+      "category": "legacy-15-3",
+      "page": 91,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-3",
+        "15-X01",
+        "15-Y03"
+      ]
+    },
+    {
+      "id": "AP72-15-3-evaluation-K5",
+      "term": "是正処置",
+      "category": "legacy-15-3",
+      "page": 91,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-3",
+        "15-X01",
+        "15-Y03"
+      ]
+    },
+    {
+      "id": "AP72-15-4-operations-K1",
+      "term": "システム運用管理",
+      "category": "legacy-15-4",
+      "page": 91,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-2",
+        "15-3",
+        "15-Y04"
+      ]
+    },
+    {
+      "id": "AP72-15-4-operations-K7",
+      "term": "AIOps",
+      "category": "legacy-15-4",
+      "page": 91,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-2",
+        "15-3",
+        "15-Y04"
+      ]
+    },
+    {
+      "id": "AP72-15-4-execution-K1",
+      "term": "運用オペレーション",
+      "category": "legacy-15-4",
+      "page": 92,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-2",
+        "15-3",
+        "15-Y04"
+      ]
+    },
+    {
+      "id": "AP72-15-4-execution-K2",
+      "term": "作業指示書",
+      "category": "legacy-15-4",
+      "page": 92,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-2",
+        "15-3",
+        "15-Y04"
+      ]
+    },
+    {
+      "id": "AP72-15-4-execution-K3",
+      "term": "ジョブスケジューリング",
+      "category": "legacy-15-4",
+      "page": 92,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-2",
+        "15-3",
+        "15-Y04"
+      ]
+    },
+    {
+      "id": "AP72-15-4-execution-K4",
+      "term": "アウトプット管理",
+      "category": "legacy-15-4",
+      "page": 92,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-2",
+        "15-3",
+        "15-Y04"
+      ]
+    },
+    {
+      "id": "AP72-15-4-desk-K3",
+      "term": "FAQ",
+      "category": "legacy-15-4",
+      "page": 92,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-2",
+        "15-3",
+        "15-Y04"
+      ]
+    },
+    {
+      "id": "AP72-15-5-facility-K3",
+      "term": "非常用発電機",
+      "category": "legacy-15-5",
+      "page": 92,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-X01",
+        "15-Y05",
+        "15-Z02"
+      ]
+    },
+    {
+      "id": "AP72-15-5-facility-K5",
+      "term": "耐震",
+      "category": "legacy-15-5",
+      "page": 92,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-X01",
+        "15-Y05",
+        "15-Z02"
+      ]
+    },
+    {
+      "id": "AP72-15-5-facility-K6",
+      "term": "ライフサイクル費用",
+      "category": "legacy-15-5",
+      "page": 92,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-X01",
+        "15-Y05",
+        "15-Z02"
+      ]
+    },
+    {
+      "id": "AP72-15-5-energy-K4",
+      "term": "ITEE",
+      "category": "legacy-15-5",
+      "page": 93,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-X01",
+        "15-Y05",
+        "15-Z02"
+      ]
+    },
+    {
+      "id": "AP72-15-5-energy-K5",
+      "term": "ITEU",
+      "category": "legacy-15-5",
+      "page": 93,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-X01",
+        "15-Y05",
+        "15-Z02"
+      ]
+    },
+    {
+      "id": "AP72-15-5-energy-K6",
+      "term": "ZEB",
+      "category": "legacy-15-5",
+      "page": 93,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-X01",
+        "15-Y05",
+        "15-Z02"
+      ]
+    },
+    {
+      "id": "AP72-15-5-energy-K7",
+      "term": "LEED",
+      "category": "legacy-15-5",
+      "page": 93,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-X01",
+        "15-Y05",
+        "15-Z02"
+      ]
+    },
+    {
+      "id": "AP72-15-5-energy-K8",
+      "term": "GHGプロトコル",
+      "category": "legacy-15-5",
+      "page": 93,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "15-X01",
+        "15-Y05",
+        "15-Z02"
+      ]
+    },
+    {
+      "id": "AP72-16-1-types-K2",
+      "term": "業務監査",
+      "category": "legacy-16-1",
+      "page": 94,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-types-K4",
+      "term": "情報セキュリティ監査",
+      "category": "legacy-16-1",
+      "page": 94,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-types-K8",
+      "term": "外部監査",
+      "category": "legacy-16-1",
+      "page": 94,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-independence-K1",
+      "term": "監査人の倫理",
+      "category": "legacy-16-1",
+      "page": 94,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-independence-K2",
+      "term": "誠実性",
+      "category": "legacy-16-1",
+      "page": 94,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-independence-K3",
+      "term": "専門的能力",
+      "category": "legacy-16-1",
+      "page": 94,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-scope-K3",
+      "term": "準拠性",
+      "category": "legacy-16-1",
+      "page": 94,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-scope-K6",
+      "term": "監査委託契約書",
+      "category": "legacy-16-1",
+      "page": 94,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-plan-K2",
+      "term": "中長期計画",
+      "category": "legacy-16-1",
+      "page": 95,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-plan-K3",
+      "term": "年度計画",
+      "category": "legacy-16-1",
+      "page": 95,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-plan-K4",
+      "term": "個別監査計画",
+      "category": "legacy-16-1",
+      "page": 95,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-evidence-K4",
+      "term": "アクセスログ",
+      "category": "legacy-16-1",
+      "page": 95,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-evidence-K5",
+      "term": "トランザクションログ",
+      "category": "legacy-16-1",
+      "page": 95,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-evidence-K6",
+      "term": "インタビュー",
+      "category": "legacy-16-1",
+      "page": 95,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-report-K1",
+      "term": "監査報告書",
+      "category": "legacy-16-1",
+      "page": 96,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-report-K2",
+      "term": "指摘事項",
+      "category": "legacy-16-1",
+      "page": 96,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-report-K5",
+      "term": "フォローアップ報告書",
+      "category": "legacy-16-1",
+      "page": 96,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-standards-K1",
+      "term": "システム監査基準",
+      "category": "legacy-16-1",
+      "page": 96,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-standards-K2",
+      "term": "システム管理基準",
+      "category": "legacy-16-1",
+      "page": 96,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-standards-K3",
+      "term": "IPPF",
+      "category": "legacy-16-1",
+      "page": 96,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-standards-K7",
+      "term": "JIS Q15001",
+      "category": "legacy-16-1",
+      "page": 96,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-standards-K8",
+      "term": "著作権法",
+      "category": "legacy-16-1",
+      "page": 96,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-1-standards-K9",
+      "term": "特許法",
+      "category": "legacy-16-1",
+      "page": 96,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-1",
+        "16-3",
+        "16-X01",
+        "16-Y01",
+        "16-Z01",
+        "16-C01"
+      ]
+    },
+    {
+      "id": "AP72-16-2-control-K2",
+      "term": "リスクの評価と対応",
+      "category": "legacy-16-2",
+      "page": 97,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-2",
+        "16-X01",
+        "16-Y02"
+      ]
+    },
+    {
+      "id": "AP72-16-2-control-K10",
+      "term": "内部統制報告制度",
+      "category": "legacy-16-2",
+      "page": 97,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-2",
+        "16-X01",
+        "16-Y02"
+      ]
+    },
+    {
+      "id": "AP72-16-2-it-K5",
+      "term": "システム管理基準追補版",
+      "category": "legacy-16-2",
+      "page": 98,
+      "status": "needs_manual_review",
+      "unitCandidates": [
+        "16-2",
+        "16-X01",
+        "16-Y02"
       ]
     }
   ]
