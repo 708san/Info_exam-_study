@@ -5,3 +5,8 @@ AP_tokuten*.pdf
 Touanyoushi*.pdf
 ap-pdf-study-records*.json
 node_modules/
+
+/reader/vendor/
+/qa/synthetic-reader.pdf
+/test-results/
+/playwright-report/
