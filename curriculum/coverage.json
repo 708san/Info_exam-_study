@@ -36835,6 +36835,20 @@
           "requiredLevel": "L2",
           "status": "unreviewed",
           "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-2b-K14",
+          "term": "外部サービス利用のリスク",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-2b-K15",
+          "term": "SNSによる情報発信のリスク",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
         }
       ]
     },
@@ -37450,6 +37464,491 @@
           "lexicalHits": [
             "15-Y03"
           ]
+        },
+        {
+          "id": "AP72-11-2-5-K10",
+          "term": "ISMS適用範囲",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-5-K11",
+          "term": "リーダーシップ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "19-3"
+          ]
+        },
+        {
+          "id": "AP72-11-2-5-K12",
+          "term": "パフォーマンス評価",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-5-K13",
+          "term": "不適合",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "07-Y03",
+            "14-Y09",
+            "15-Y03",
+            "18-2"
+          ]
+        },
+        {
+          "id": "AP72-11-2-5-K14",
+          "term": "是正処置",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-5-K15",
+          "term": "継続的改善",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-1",
+            "15-Y03"
+          ]
+        },
+        {
+          "id": "AP72-11-2-5-K16",
+          "term": "管理目的",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-5-K17",
+          "term": "組織的管理策",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-5-K18",
+          "term": "人的管理策",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-5-K19",
+          "term": "物理的管理策",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-5-K20",
+          "term": "技術的管理策",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Z04"
+          ]
+        },
+        {
+          "id": "AP72-11-2-5-K21",
+          "term": "管理策タイプ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-5-K22",
+          "term": "予防",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-Y03",
+            "11-1",
+            "11-Y01",
+            "11-Z06",
+            "12-X02",
+            "12-Y08",
+            "13-3",
+            "14-X02",
+            "14-Y09",
+            "16-2",
+            "16-Y02"
+          ]
+        },
+        {
+          "id": "AP72-11-2-5-K23",
+          "term": "検知",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-C02",
+            "06-X01",
+            "06-Y01",
+            "06-3",
+            "10-Y01",
+            "11-1",
+            "11-Y06",
+            "11-X02",
+            "11-4",
+            "11-Y01",
+            "11-Y02",
+            "11-Y08",
+            "11-Y10",
+            "11-Z02",
+            "11-5",
+            "11-Z01",
+            "11-Z06",
+            "12-4",
+            "13-3",
+            "15-X01",
+            "15-3",
+            "15-Y04",
+            "16-Z01",
+            "16-2",
+            "21-2",
+            "21-Y03",
+            "21-3",
+            "21-X02",
+            "21-Y05"
+          ]
+        },
+        {
+          "id": "AP72-11-2-5-K24",
+          "term": "是正",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Z04",
+            "12-X02",
+            "12-Y08",
+            "15-Y03",
+            "16-2",
+            "16-Y02",
+            "23-C01",
+            "23-X02"
+          ]
+        },
+        {
+          "id": "AP72-11-2-5-K25",
+          "term": "識別",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-X04",
+            "01-Y07",
+            "01-X08",
+            "02-2",
+            "02-C01",
+            "02-X02",
+            "03-1",
+            "03-Y08",
+            "03-Y07",
+            "04-Y02",
+            "05-3",
+            "05-Y05",
+            "05-Y03",
+            "07-X01",
+            "07-Y03",
+            "09-Y01",
+            "09-1",
+            "09-Y02",
+            "09-Y04",
+            "10-1",
+            "10-Y01",
+            "10-2",
+            "10-Y03",
+            "10-Z02",
+            "10-3",
+            "10-Y06",
+            "10-C01",
+            "10-Y07",
+            "11-Y06",
+            "11-X01",
+            "11-Y07",
+            "11-Z05",
+            "11-Y04",
+            "11-Y09",
+            "11-Y08",
+            "11-5",
+            "11-Z06",
+            "13-X01",
+            "13-2",
+            "13-C05",
+            "13-Y05",
+            "21-Y04",
+            "21-C05",
+            "22-Z02",
+            "23-1",
+            "23-Y01",
+            "23-2",
+            "23-C06"
+          ]
+        },
+        {
+          "id": "AP72-11-2-5-K26",
+          "term": "防御",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y06",
+            "11-X01",
+            "11-Z05",
+            "11-X02",
+            "11-4",
+            "11-Y01",
+            "11-Y02",
+            "11-Y08",
+            "11-Y10",
+            "11-5",
+            "11-Z06"
+          ]
+        },
+        {
+          "id": "AP72-11-2-5-K27",
+          "term": "対応",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-1",
+            "01-Y01",
+            "01-2",
+            "01-X03",
+            "01-X04",
+            "01-Z04",
+            "01-X05",
+            "01-X06",
+            "01-Y06",
+            "01-C01",
+            "02-2",
+            "02-C01",
+            "02-Y03",
+            "02-4",
+            "02-X02",
+            "02-Y05",
+            "02-Y06",
+            "03-Y02",
+            "03-2",
+            "03-3",
+            "03-4",
+            "03-X02",
+            "04-Y01",
+            "04-4",
+            "05-Y02",
+            "05-2",
+            "05-3",
+            "05-Y05",
+            "05-4",
+            "05-Y06",
+            "05-Y07",
+            "06-1",
+            "06-X01",
+            "06-Y01",
+            "07-X01",
+            "07-Y02",
+            "07-Y01",
+            "07-Y03",
+            "07-C01",
+            "07-3",
+            "08-Y02",
+            "08-2",
+            "08-X01",
+            "08-Y01",
+            "09-1",
+            "09-X01",
+            "09-Y03",
+            "09-C01",
+            "09-Z03",
+            "10-1",
+            "10-4",
+            "10-2",
+            "10-Y04",
+            "10-Y03",
+            "10-3",
+            "10-Y06",
+            "10-X02",
+            "10-Y05",
+            "11-1",
+            "11-Y05",
+            "11-Z03",
+            "11-Y06",
+            "11-X01",
+            "11-Y07",
+            "11-Z05",
+            "11-2",
+            "11-X02",
+            "11-4",
+            "11-Y02",
+            "11-Y08",
+            "11-Y10",
+            "11-Z02",
+            "11-5",
+            "11-Z01",
+            "11-Z06",
+            "11-6",
+            "12-1",
+            "12-Y01",
+            "12-3",
+            "12-Z01",
+            "12-X02",
+            "12-Y08",
+            "13-1",
+            "13-C01",
+            "13-2",
+            "13-Y04",
+            "13-Y02",
+            "13-Y05",
+            "13-Z01",
+            "13-3",
+            "13-C04",
+            "14-1",
+            "14-Y08",
+            "14-Z03",
+            "14-3",
+            "14-X02",
+            "14-Y09",
+            "14-Y10",
+            "15-1",
+            "15-Y02",
+            "15-C01",
+            "15-2",
+            "15-3",
+            "15-Y04",
+            "16-1",
+            "16-2",
+            "16-Y02",
+            "16-3",
+            "17-1",
+            "18-Y02",
+            "18-2",
+            "18-3",
+            "19-2",
+            "19-X01",
+            "19-Y03",
+            "19-C04",
+            "20-C01",
+            "21-X01",
+            "21-C01",
+            "21-2",
+            "21-Y03",
+            "21-C05",
+            "21-C06",
+            "21-Z02",
+            "22-X01",
+            "22-2",
+            "23-2",
+            "23-Y02",
+            "23-Z04"
+          ]
+        },
+        {
+          "id": "AP72-11-2-5-K28",
+          "term": "復旧",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-5",
+            "03-3",
+            "04-Y02",
+            "04-3",
+            "04-4",
+            "04-Y03",
+            "05-X01",
+            "09-Y01",
+            "09-Y06",
+            "09-5",
+            "10-Y02",
+            "11-1",
+            "11-Y05",
+            "11-Y06",
+            "11-Z04",
+            "11-X02",
+            "11-4",
+            "11-Y01",
+            "11-Y08",
+            "11-5",
+            "11-Z06",
+            "12-1",
+            "12-C01",
+            "13-C04",
+            "15-Y02",
+            "15-C01",
+            "15-X01",
+            "15-2",
+            "15-3",
+            "15-Y04",
+            "15-Y03"
+          ]
+        },
+        {
+          "id": "AP72-11-2-5-K29",
+          "term": "有効性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-X01",
+            "11-Z05",
+            "13-1",
+            "15-Y03",
+            "16-2",
+            "16-Y02",
+            "16-X01"
+          ]
+        },
+        {
+          "id": "AP72-11-2-5-K30",
+          "term": "ISMS適合性評価制度",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-5-K31",
+          "term": "ISMS認証",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-X01"
+          ]
+        },
+        {
+          "id": "AP72-11-2-5-K32",
+          "term": "情報セキュリティガバナンス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-5-K33",
+          "term": "JIS Q27014",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-5-K34",
+          "term": "ISO/IEC27014",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-5-K35",
+          "term": "JIS Q27017",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-2-5-K36",
+          "term": "ISO/IEC27017",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
         }
       ]
     },
@@ -37740,6 +38239,13 @@
             "11-Y06",
             "11-Z01"
           ]
+        },
+        {
+          "id": "AP72-11-2-7-K25",
+          "term": "情報セキュリティサービス基準適合サービスリスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
         }
       ]
     },
@@ -38582,6 +39088,215 @@
         {
           "id": "AP72-11-4-1b-K28",
           "term": "Security for AI",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K29",
+          "term": "クラッキング対策",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K30",
+          "term": "不正アクセス対策",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K31",
+          "term": "情報漏えい対策",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y01"
+          ]
+        },
+        {
+          "id": "AP72-11-4-1b-K32",
+          "term": "マルウェア定義ファイル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K33",
+          "term": "3-2-1ルール",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y08"
+          ]
+        },
+        {
+          "id": "AP72-11-4-1b-K34",
+          "term": "WORM",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y08"
+          ]
+        },
+        {
+          "id": "AP72-11-4-1b-K35",
+          "term": "イミュータブルバックアップ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y08"
+          ]
+        },
+        {
+          "id": "AP72-11-4-1b-K36",
+          "term": "パターンマッチング法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K37",
+          "term": "ビヘイビア法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K38",
+          "term": "振る舞い検知",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K39",
+          "term": "ヒューリスティック法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K40",
+          "term": "未知マルウェア検出",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K41",
+          "term": "動的解析",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y06",
+            "11-Y08"
+          ]
+        },
+        {
+          "id": "AP72-11-4-1b-K42",
+          "term": "静的解析",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-4",
+            "05-Y06",
+            "11-Y08",
+            "12-X01",
+            "12-Y05",
+            "12-4"
+          ]
+        },
+        {
+          "id": "AP72-11-4-1b-K43",
+          "term": "サンドボックス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y08"
+          ]
+        },
+        {
+          "id": "AP72-11-4-1b-K44",
+          "term": "秘匿化",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K45",
+          "term": "匿名化",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y08"
+          ]
+        },
+        {
+          "id": "AP72-11-4-1b-K46",
+          "term": "項目削除",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K47",
+          "term": "レコード削除",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K48",
+          "term": "セル削除",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K49",
+          "term": "トップコーディング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K50",
+          "term": "ボトムコーディング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K51",
+          "term": "k-匿名化",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y08"
+          ]
+        },
+        {
+          "id": "AP72-11-4-1b-K52",
+          "term": "特権的アクセス権の管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-11-4-1b-K53",
+          "term": "ログ管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "09-Y02",
+            "10-5"
+          ]
+        },
+        {
+          "id": "AP72-11-4-1b-K54",
+          "term": "OSアップデート",
           "requiredLevel": "L2",
           "status": "unreviewed",
           "lexicalHits": []
@@ -39640,6 +40355,5838 @@
           ]
         }
       ]
+    },
+    {
+      "id": "AP72-12-1-1-4",
+      "sourceVersion": "7.2",
+      "page": 58,
+      "category": "legacy-12-1",
+      "paraphrasedObjective": "利害関係者の利用状況から境界と機能・非機能要件を定め評価する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "12-1",
+        "12-Y01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-1-1-4-K1",
+          "term": "利用の状況",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K2",
+          "term": "運用シナリオ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K3",
+          "term": "API",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y06",
+            "04-1",
+            "05-Y05",
+            "05-4",
+            "05-X01",
+            "05-Y04",
+            "10-Y04",
+            "13-C02",
+            "13-Y02",
+            "13-C05",
+            "14-Y08",
+            "17-Z01",
+            "20-C01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K4",
+          "term": "GUI",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "07-X01",
+            "07-Y01",
+            "07-3",
+            "19-C01",
+            "21-Y05",
+            "23-Z03"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K5",
+          "term": "インタフェースファイル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-3"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K6",
+          "term": "サービス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-5",
+            "04-X01",
+            "04-Y01",
+            "04-Y02",
+            "04-3",
+            "04-4",
+            "05-Y01",
+            "05-Y04",
+            "05-Y07",
+            "07-1",
+            "07-Y02",
+            "07-Y01",
+            "08-Y02",
+            "10-X01",
+            "10-4",
+            "10-Y03",
+            "10-Z02",
+            "10-Y07",
+            "11-1",
+            "11-3",
+            "11-Y04",
+            "11-X02",
+            "11-4",
+            "11-Y01",
+            "11-Y02",
+            "11-Z02",
+            "11-Z01",
+            "12-Y01",
+            "12-Y02",
+            "12-2",
+            "12-X01",
+            "12-C01",
+            "12-4",
+            "12-Y08",
+            "13-Y02",
+            "13-C05",
+            "13-Z01",
+            "13-C04",
+            "15-1",
+            "15-Y01",
+            "15-Y02",
+            "15-C01",
+            "15-X01",
+            "15-2",
+            "15-3",
+            "15-Y04",
+            "15-Z01",
+            "15-Y03",
+            "17-Z01",
+            "17-Z02",
+            "17-X01",
+            "17-Y03",
+            "17-Z03",
+            "18-X01",
+            "18-2",
+            "18-3",
+            "19-3",
+            "19-C02",
+            "19-Z01",
+            "20-1",
+            "20-C01",
+            "21-C02",
+            "21-X02",
+            "21-C03",
+            "21-C06",
+            "23-Y02",
+            "23-C01",
+            "23-4",
+            "23-Y05"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K7",
+          "term": "システム機能仕様",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K8",
+          "term": "レスポンスタイム",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-1"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K9",
+          "term": "スループット",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-1",
+            "04-1",
+            "10-5"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K10",
+          "term": "5W2H",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K11",
+          "term": "性能要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K12",
+          "term": "データベース要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K13",
+          "term": "テスト要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K14",
+          "term": "セキュリティ要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K15",
+          "term": "移行要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K16",
+          "term": "運用要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K17",
+          "term": "運用手順",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-X01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K18",
+          "term": "運用形態",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K19",
+          "term": "保守要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K20",
+          "term": "可用性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-X01",
+            "04-3",
+            "04-Y03",
+            "05-C01",
+            "06-3",
+            "09-5",
+            "09-X02",
+            "09-Z01",
+            "09-Y07",
+            "11-1",
+            "11-Y05",
+            "11-Z03",
+            "11-4",
+            "12-1",
+            "15-Y02",
+            "15-X01",
+            "15-3",
+            "17-Y03",
+            "18-3"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K21",
+          "term": "障害対応",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-4",
+            "14-Y09",
+            "15-Y04",
+            "16-1"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K22",
+          "term": "教育",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y05",
+            "04-Y03",
+            "11-1",
+            "11-Y05",
+            "11-Z04",
+            "11-4",
+            "11-Y01",
+            "12-X02",
+            "14-C01",
+            "14-Y05",
+            "14-3",
+            "14-Y09",
+            "17-X01",
+            "17-Y04",
+            "18-Y01",
+            "18-3",
+            "19-C01",
+            "19-Y03",
+            "22-C01",
+            "23-2"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K23",
+          "term": "訓練",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y05",
+            "01-C01",
+            "04-4",
+            "11-Y05",
+            "12-Y07",
+            "15-3",
+            "22-C03",
+            "22-Z02"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K24",
+          "term": "費用",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-5",
+            "02-X01",
+            "03-Y03",
+            "03-Z02",
+            "03-2",
+            "03-3",
+            "03-4",
+            "04-X01",
+            "04-Y01",
+            "04-Y03",
+            "05-Z01",
+            "05-Y07",
+            "06-X01",
+            "09-Y02",
+            "09-4",
+            "09-Z02",
+            "10-Y01",
+            "11-1",
+            "11-Y05",
+            "11-Z03",
+            "11-C01",
+            "12-Y02",
+            "12-Y08",
+            "13-2",
+            "13-C05",
+            "13-3",
+            "14-X01",
+            "14-C01",
+            "14-Y02",
+            "14-Y03",
+            "14-Y04",
+            "14-1",
+            "14-Y06",
+            "14-2",
+            "14-Y07",
+            "14-Z02",
+            "14-Y08",
+            "14-3",
+            "14-X02",
+            "14-Y09",
+            "14-Y10",
+            "15-Y02",
+            "15-C01",
+            "16-2",
+            "17-X01",
+            "17-Y03",
+            "17-2",
+            "17-3",
+            "17-Z03",
+            "18-X01",
+            "18-Y02",
+            "18-C01",
+            "18-1",
+            "18-Y03",
+            "18-2",
+            "18-3",
+            "19-1",
+            "19-3",
+            "19-C02",
+            "19-2",
+            "20-X01",
+            "20-2",
+            "22-X01",
+            "22-1",
+            "22-2",
+            "22-Y03",
+            "22-Z07",
+            "22-4",
+            "22-Z05",
+            "22-Z06",
+            "23-X01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K25",
+          "term": "保守の形態",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K26",
+          "term": "保守のタイミング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K27",
+          "term": "CRUDマトリクス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K28",
+          "term": "実行環境要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K29",
+          "term": "周辺インタフェース要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K30",
+          "term": "品質要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-X01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K31",
+          "term": "機能要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Z05",
+            "12-1",
+            "18-Y02"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K32",
+          "term": "非機能要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-1",
+            "18-Y02"
+          ]
+        },
+        {
+          "id": "AP72-12-1-1-4-K33",
+          "term": "パフォーマンス要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K34",
+          "term": "UXデザイン",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-1-4-K35",
+          "term": "イネーブリングシステム",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-1-6a",
+      "sourceVersion": "7.2",
+      "page": 59,
+      "category": "legacy-12-1",
+      "paraphrasedObjective": "利用者の要求を機能とデータ・業務モデルへ落とし込む",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "12-1",
+        "12-Y01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-1-6a-K1",
+          "term": "ユースケース",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y06",
+            "12-Y01",
+            "12-2",
+            "12-X01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-6a-K2",
+          "term": "ユーザーストーリー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y01",
+            "13-C01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-6a-K3",
+          "term": "シナリオ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6a-K4",
+          "term": "DFD",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y01",
+            "12-2",
+            "12-X01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-6a-K5",
+          "term": "E-R図",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "09-1",
+            "09-X01",
+            "09-Y02",
+            "12-Y01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-6a-K6",
+          "term": "UML",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y06",
+            "12-2",
+            "12-X01",
+            "12-C01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-6a-K7",
+          "term": "サブシステム分割",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6a-K8",
+          "term": "サブシステム機能仕様定義",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6a-K9",
+          "term": "サブシステムインタフェース定義",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6a-K10",
+          "term": "サブシステム関連図",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6a-K11",
+          "term": "実装制約条件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6a-K12",
+          "term": "品質特性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y02",
+            "12-4"
+          ]
+        },
+        {
+          "id": "AP72-12-1-6a-K13",
+          "term": "IoT",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-Y08",
+            "06-3",
+            "10-Y07",
+            "11-Y10",
+            "21-3",
+            "21-X02",
+            "21-Y05"
+          ]
+        },
+        {
+          "id": "AP72-12-1-6a-K14",
+          "term": "論理モデル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6a-K15",
+          "term": "物理モデル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6a-K16",
+          "term": "業務モデリング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6a-K17",
+          "term": "画面設計",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "07-X01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-6a-K18",
+          "term": "帳票設計",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6a-K19",
+          "term": "伝票設計",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6a-K20",
+          "term": "データモデリング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6a-K21",
+          "term": "システム業務フロー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6a-K22",
+          "term": "データ要素",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6a-K23",
+          "term": "データ構造",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-2",
+            "02-5",
+            "09-Y01",
+            "09-Y02",
+            "09-5",
+            "12-2",
+            "12-X01",
+            "12-Y03",
+            "21-3"
+          ]
+        },
+        {
+          "id": "AP72-12-1-6a-K24",
+          "term": "データ形式",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-X02",
+            "10-C01",
+            "17-3"
+          ]
+        },
+        {
+          "id": "AP72-12-1-6a-K25",
+          "term": "ユーザーインタフェース",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "07-X01",
+            "07-Z01",
+            "07-C01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-6a-K26",
+          "term": "利用者用文書類",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-1-6b",
+      "sourceVersion": "7.2",
+      "page": 59,
+      "category": "legacy-12-1",
+      "paraphrasedObjective": "セキュリティと変更容易性の要求を設計の制約へ反映する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "12-1",
+        "12-Y01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-1-6b-K1",
+          "term": "情報セキュリティ方針",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6b-K2",
+          "term": "セキュリティ要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6b-K3",
+          "term": "セキュリティ実現方式",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6b-K4",
+          "term": "安全性対策",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6b-K5",
+          "term": "信頼性対策",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6b-K6",
+          "term": "最小限の原則",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6b-K7",
+          "term": "多層防御",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6b-K8",
+          "term": "アベイラビリティ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6b-K9",
+          "term": "障害許容性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6b-K10",
+          "term": "復元性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6b-K11",
+          "term": "無矛盾性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6b-K12",
+          "term": "自己記述性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6b-K13",
+          "term": "構造性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6b-K14",
+          "term": "簡潔性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-6b-K15",
+          "term": "拡張性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "07-Y03",
+            "12-1",
+            "13-C05"
+          ]
+        },
+        {
+          "id": "AP72-12-1-6b-K16",
+          "term": "移植性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y03",
+            "12-Y02",
+            "12-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-1-7",
+      "sourceVersion": "7.2",
+      "page": 60,
+      "category": "legacy-12-1",
+      "paraphrasedObjective": "上位要件と下位要件の対応・整合性・実現可能性を評価する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "12-1",
+        "12-Y01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-1-7-K1",
+          "term": "双方向のトレーサビリティ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-7-K2",
+          "term": "外部一貫性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-7-K3",
+          "term": "内部一貫性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-1-7-K4",
+          "term": "共同レビュー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-1-8",
+      "sourceVersion": "7.2",
+      "page": 61,
+      "category": "legacy-12-1",
+      "paraphrasedObjective": "業務や要求を図・記述・作業単位で整理する方法を使い分ける",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-1",
+        "12-Y01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-1-8-K1",
+          "term": "エピック",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-1"
+          ]
+        },
+        {
+          "id": "AP72-12-1-8-K2",
+          "term": "ユーザーストーリー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y01",
+            "13-C01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-8-K3",
+          "term": "ストーリーポイント",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-8-K4",
+          "term": "プロダクトバックログ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-1"
+          ]
+        },
+        {
+          "id": "AP72-12-1-8-K5",
+          "term": "決定表",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y03",
+            "12-Y05"
+          ]
+        },
+        {
+          "id": "AP72-12-1-8-K6",
+          "term": "SysML",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-C01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-8-K7",
+          "term": "状態遷移図",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-2",
+            "12-X01"
+          ]
+        },
+        {
+          "id": "AP72-12-1-8-K8",
+          "term": "状態遷移表",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-X04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-2-1-2",
+      "sourceVersion": "7.2",
+      "page": 61,
+      "category": "legacy-12-2",
+      "paraphrasedObjective": "システム要件をソフトウェア・ハードウェア・手作業に配分し構成を決める",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "12-2",
+        "12-X01",
+        "12-Y02",
+        "12-Y03",
+        "12-Y04",
+        "12-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-2-1-2-K1",
+          "term": "システム設計",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y02"
+          ]
+        },
+        {
+          "id": "AP72-12-2-1-2-K2",
+          "term": "構成品目",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-2",
+            "13-Y05",
+            "15-Y02"
+          ]
+        },
+        {
+          "id": "AP72-12-2-1-2-K3",
+          "term": "利用者用文書類",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-1-2-K4",
+          "term": "共同レビュー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-1-2-K5",
+          "term": "システム要求仕様",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-2-6a",
+      "sourceVersion": "7.2",
+      "page": 62,
+      "category": "legacy-12-2",
+      "paraphrasedObjective": "入出力項目・画面・インタフェースの詳細を設計する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "12-2",
+        "12-X01",
+        "12-Y02",
+        "12-Y03",
+        "12-Y04",
+        "12-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-2-6a-K1",
+          "term": "入出力詳細設計",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-6a-K2",
+          "term": "GUI",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "07-X01",
+            "07-Y01",
+            "07-3",
+            "19-C01",
+            "21-Y05",
+            "23-Z03"
+          ]
+        },
+        {
+          "id": "AP72-12-2-6a-K3",
+          "term": "画面設計",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "07-X01"
+          ]
+        },
+        {
+          "id": "AP72-12-2-6a-K4",
+          "term": "帳票設計",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-6a-K5",
+          "term": "伝票設計",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-6a-K6",
+          "term": "レイアウト設計",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-6a-K7",
+          "term": "インタフェース設計基準",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-6a-K8",
+          "term": "タイミング設計",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "06-Y01"
+          ]
+        },
+        {
+          "id": "AP72-12-2-6a-K9",
+          "term": "インタフェース条件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-6a-K10",
+          "term": "ソフトウェアユニット間インタフェース",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-6a-K11",
+          "term": "インタフェース項目",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-6a-K12",
+          "term": "UXデザイン",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-6a-K13",
+          "term": "フォームオーバーレイ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "07-Y03"
+          ]
+        },
+        {
+          "id": "AP72-12-2-6a-K14",
+          "term": "リミットチェック",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "07-Y03"
+          ]
+        },
+        {
+          "id": "AP72-12-2-6a-K15",
+          "term": "IoT",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-Y08",
+            "06-3",
+            "10-Y07",
+            "11-Y10",
+            "21-3",
+            "21-X02",
+            "21-Y05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-2-6b",
+      "sourceVersion": "7.2",
+      "page": 63,
+      "category": "legacy-12-2",
+      "paraphrasedObjective": "要件からユニットと統合テストの仕様を設計する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "12-2",
+        "12-X01",
+        "12-Y02",
+        "12-Y03",
+        "12-Y04",
+        "12-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-2-6b-K1",
+          "term": "テスト要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-6b-K2",
+          "term": "チェックリスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-6b-K3",
+          "term": "ホワイトボックステスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-3"
+          ]
+        },
+        {
+          "id": "AP72-12-2-6b-K4",
+          "term": "ソフトウェア統合テスト仕様",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-6b-K5",
+          "term": "ブラックボックステスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-2-7",
+      "sourceVersion": "7.2",
+      "page": 63,
+      "category": "legacy-12-2",
+      "paraphrasedObjective": "設計の一貫性・試験可能性・運用保守可能性を評価する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "12-2",
+        "12-X01",
+        "12-Y02",
+        "12-Y03",
+        "12-Y04",
+        "12-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-2-7-K1",
+          "term": "双方向のトレーサビリティ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-7-K2",
+          "term": "外部一貫性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-7-K3",
+          "term": "内部一貫性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-7-K4",
+          "term": "設計方法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y03"
+          ]
+        },
+        {
+          "id": "AP72-12-2-7-K5",
+          "term": "作業標準",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "22-C02"
+          ]
+        },
+        {
+          "id": "AP72-12-2-7-K6",
+          "term": "レビュー参加者",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-7-K7",
+          "term": "レビュー方式",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-2-8",
+      "sourceVersion": "7.2",
+      "page": 63,
+      "category": "legacy-12-2",
+      "paraphrasedObjective": "品質要求に対応する品質特性を選ぶ",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-2",
+        "12-X01",
+        "12-Y02",
+        "12-Y03",
+        "12-Y04",
+        "12-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-2-8-K1",
+          "term": "JIS X25010",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-8-K2",
+          "term": "ISO9000",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-8-K3",
+          "term": "利用時の品質モデル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-8-K4",
+          "term": "製品品質モデル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-2-9a",
+      "sourceVersion": "7.2",
+      "page": 64,
+      "category": "legacy-12-2",
+      "paraphrasedObjective": "オブジェクト指向で責務と関連を設計する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "12-2",
+        "12-X01",
+        "12-Y02",
+        "12-Y03",
+        "12-Y04",
+        "12-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-2-9a-K1",
+          "term": "SOLID",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-2",
+            "03-3",
+            "12-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K2",
+          "term": "クラス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-X07",
+            "01-X08",
+            "01-Y06",
+            "02-5",
+            "02-Y04",
+            "02-Z02",
+            "02-Y06",
+            "03-Y03",
+            "04-X01",
+            "05-Y04",
+            "09-Y06",
+            "10-2",
+            "10-Y03",
+            "12-2",
+            "12-X01",
+            "12-Y04",
+            "12-3",
+            "13-Y02",
+            "22-Z04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K3",
+          "term": "抽象クラス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-9a-K4",
+          "term": "スーパークラス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-9a-K5",
+          "term": "インスタンス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-5",
+            "02-Y06",
+            "12-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K6",
+          "term": "属性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-5",
+            "02-Y06",
+            "04-Y02",
+            "05-Y05",
+            "05-X01",
+            "07-Y01",
+            "08-1",
+            "08-Y02",
+            "09-Y01",
+            "09-1",
+            "09-X01",
+            "10-Y04",
+            "11-X02",
+            "12-Y04",
+            "19-C03",
+            "21-Z01",
+            "22-X01"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K7",
+          "term": "メソッド",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "10-3",
+            "12-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K8",
+          "term": "カプセル化",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-5",
+            "10-1",
+            "12-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K9",
+          "term": "サブクラス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-9a-K10",
+          "term": "継承",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-5",
+            "02-Y04",
+            "02-Z02",
+            "06-2",
+            "12-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K11",
+          "term": "部品化",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K12",
+          "term": "再利用",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Z01",
+            "02-3",
+            "02-Y03",
+            "02-5",
+            "03-2",
+            "03-Z03",
+            "05-Z03",
+            "05-Y04",
+            "10-3",
+            "11-Y03",
+            "11-Y02",
+            "12-X01",
+            "13-C02",
+            "13-2",
+            "13-Y02",
+            "13-C05",
+            "19-C01",
+            "22-Z01"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K13",
+          "term": "クラス図",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y06",
+            "12-2",
+            "12-X01"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K14",
+          "term": "多相性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K15",
+          "term": "パッケージ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y06",
+            "05-4",
+            "14-Y04",
+            "17-Z01",
+            "17-Y03",
+            "18-C01"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K16",
+          "term": "関連",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y02",
+            "01-C02",
+            "01-C01",
+            "02-2",
+            "02-C01",
+            "02-Y06",
+            "03-C01",
+            "03-Y07",
+            "05-C01",
+            "07-Y02",
+            "07-2",
+            "07-Y01",
+            "07-C01",
+            "07-3",
+            "09-Y01",
+            "09-1",
+            "09-X01",
+            "09-Y02",
+            "09-2",
+            "09-C01",
+            "09-Y06",
+            "09-X02",
+            "09-Y07",
+            "10-3",
+            "10-C01",
+            "11-C01",
+            "11-Y07",
+            "11-Y04",
+            "11-Y09",
+            "11-Y08",
+            "11-Z01",
+            "12-Y01",
+            "12-X01",
+            "12-C01",
+            "13-C01",
+            "13-C02",
+            "13-2",
+            "13-C05",
+            "13-C03",
+            "13-C04",
+            "14-Y01",
+            "14-C01",
+            "15-Y02",
+            "15-C01",
+            "16-C01",
+            "16-Y01",
+            "17-C01",
+            "17-Z03",
+            "18-C01",
+            "19-1",
+            "19-C01",
+            "19-C02",
+            "19-C03",
+            "19-C04",
+            "20-C01",
+            "20-Y02",
+            "20-C02",
+            "20-C03",
+            "21-C01",
+            "21-C04",
+            "21-C02",
+            "21-C05",
+            "21-C03",
+            "21-C06",
+            "22-C01",
+            "22-C02",
+            "22-C03",
+            "22-Z02",
+            "22-Z03",
+            "23-Y02",
+            "23-C01",
+            "23-C02",
+            "23-C03",
+            "23-Y04",
+            "23-C04",
+            "23-C05",
+            "23-4",
+            "23-C06"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K17",
+          "term": "派生関連",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-9a-K18",
+          "term": "派生属性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-9a-K19",
+          "term": "コレクション",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K20",
+          "term": "汎化",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y05",
+            "01-C01",
+            "12-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K21",
+          "term": "特化",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-Y01",
+            "21-Z02"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K22",
+          "term": "分解",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-X03",
+            "03-X01",
+            "03-Z02",
+            "09-1",
+            "09-Y02",
+            "10-5",
+            "11-Y03",
+            "12-1",
+            "14-X01",
+            "14-Y04",
+            "14-1",
+            "16-2",
+            "20-Y02"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9a-K23",
+          "term": "集約",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-X01",
+            "04-Y01",
+            "09-Y02",
+            "09-Y04",
+            "09-Z02",
+            "11-Z03",
+            "11-5",
+            "11-Z06",
+            "12-Y03",
+            "12-Y04",
+            "14-C01",
+            "17-3",
+            "19-C02",
+            "19-Y04",
+            "21-C04",
+            "21-3",
+            "22-C03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-2-9b",
+      "sourceVersion": "7.2",
+      "page": 64,
+      "category": "legacy-12-2",
+      "paraphrasedObjective": "業務領域の用語とモデルに沿って設計を行う",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "12-2",
+        "12-X01",
+        "12-Y02",
+        "12-Y03",
+        "12-Y04",
+        "12-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-2-9b-K1",
+          "term": "DDD",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9b-K2",
+          "term": "ドメイン",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "09-Y01",
+            "09-1",
+            "10-4",
+            "10-2",
+            "10-3",
+            "10-Y06",
+            "10-X02",
+            "11-Y09",
+            "12-Y04",
+            "19-C02",
+            "22-Z02"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9b-K3",
+          "term": "ドメインモデル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-9b-K4",
+          "term": "ドメインロジック",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-9b-K5",
+          "term": "コンテキストマップ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9b-K6",
+          "term": "ユビキタス言語",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-9b-K7",
+          "term": "エンティティ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9b-K8",
+          "term": "値オブジェクト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-9b-K9",
+          "term": "サービス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-5",
+            "04-X01",
+            "04-Y01",
+            "04-Y02",
+            "04-3",
+            "04-4",
+            "05-Y01",
+            "05-Y04",
+            "05-Y07",
+            "07-1",
+            "07-Y02",
+            "07-Y01",
+            "08-Y02",
+            "10-X01",
+            "10-4",
+            "10-Y03",
+            "10-Z02",
+            "10-Y07",
+            "11-1",
+            "11-3",
+            "11-Y04",
+            "11-X02",
+            "11-4",
+            "11-Y01",
+            "11-Y02",
+            "11-Z02",
+            "11-Z01",
+            "12-Y01",
+            "12-Y02",
+            "12-2",
+            "12-X01",
+            "12-C01",
+            "12-4",
+            "12-Y08",
+            "13-Y02",
+            "13-C05",
+            "13-Z01",
+            "13-C04",
+            "15-1",
+            "15-Y01",
+            "15-Y02",
+            "15-C01",
+            "15-X01",
+            "15-2",
+            "15-3",
+            "15-Y04",
+            "15-Z01",
+            "15-Y03",
+            "17-Z01",
+            "17-Z02",
+            "17-X01",
+            "17-Y03",
+            "17-Z03",
+            "18-X01",
+            "18-2",
+            "18-3",
+            "19-3",
+            "19-C02",
+            "19-Z01",
+            "20-1",
+            "20-C01",
+            "21-C02",
+            "21-X02",
+            "21-C03",
+            "21-C06",
+            "23-Y02",
+            "23-C01",
+            "23-4",
+            "23-Y05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-2-10",
+      "sourceVersion": "7.2",
+      "page": 64,
+      "category": "legacy-12-2",
+      "paraphrasedObjective": "処理周期と資源・運用性からプログラムの分割方針を決める",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "12-2",
+        "12-X01",
+        "12-Y02",
+        "12-Y03",
+        "12-Y04",
+        "12-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-2-10-K1",
+          "term": "ファイルの統合",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-10-K2",
+          "term": "ファイルの分割",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-10-K3",
+          "term": "レコード処理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-10-K4",
+          "term": "処理の周期",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-10-K5",
+          "term": "安全性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y04",
+            "04-X01",
+            "04-Y01",
+            "04-Y02",
+            "04-Y03",
+            "05-Y07",
+            "06-1",
+            "06-Y02",
+            "10-Y03",
+            "10-Y06",
+            "11-Y03",
+            "11-3",
+            "11-Y10",
+            "11-Z02",
+            "12-1",
+            "13-1",
+            "13-C01",
+            "13-C05",
+            "13-C03",
+            "15-Z02",
+            "20-2",
+            "21-X02",
+            "21-Y04",
+            "21-C05",
+            "21-Z01",
+            "23-C02",
+            "23-X02",
+            "23-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-10-K6",
+          "term": "生産性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C01",
+            "22-Y02"
+          ]
+        },
+        {
+          "id": "AP72-12-2-10-K7",
+          "term": "運用性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-1"
+          ]
+        },
+        {
+          "id": "AP72-12-2-10-K8",
+          "term": "処理能力",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-5",
+            "03-Y03",
+            "03-C01",
+            "03-Y04",
+            "04-1",
+            "04-Y03",
+            "10-X01",
+            "10-4",
+            "10-5",
+            "15-C01",
+            "15-3"
+          ]
+        },
+        {
+          "id": "AP72-12-2-10-K9",
+          "term": "保守性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y04",
+            "04-X01",
+            "04-Y03",
+            "12-1",
+            "12-Y02",
+            "12-4",
+            "12-Y08",
+            "21-X02"
+          ]
+        },
+        {
+          "id": "AP72-12-2-10-K10",
+          "term": "再利用性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-2-11",
+      "sourceVersion": "7.2",
+      "page": 65,
+      "category": "legacy-12-2",
+      "paraphrasedObjective": "データの流れや構造からモジュールを分け独立性を評価する",
+      "requiredLevel": "L4",
+      "unitCandidates": [
+        "12-2",
+        "12-X01",
+        "12-Y02",
+        "12-Y03",
+        "12-Y04",
+        "12-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-2-11-K1",
+          "term": "STS分割",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-11-K2",
+          "term": "TR分割",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-11-K3",
+          "term": "共通機能分割",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y03"
+          ]
+        },
+        {
+          "id": "AP72-12-2-11-K4",
+          "term": "論理設計",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "09-Y02"
+          ]
+        },
+        {
+          "id": "AP72-12-2-11-K5",
+          "term": "領域設計",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-11-K6",
+          "term": "サブルーチン",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-11-K7",
+          "term": "再帰プログラム",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-11-K8",
+          "term": "モジュールの制御領域",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-11-K9",
+          "term": "モジュールの影響領域",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-11-K10",
+          "term": "分割量",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-11-K11",
+          "term": "モジュール再分割",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-11-K12",
+          "term": "従属モジュール",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-11-K13",
+          "term": "機能的結束性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-11-K14",
+          "term": "情報的結束性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-11-K15",
+          "term": "データ結合",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y03",
+            "22-Z02"
+          ]
+        },
+        {
+          "id": "AP72-12-2-11-K16",
+          "term": "制御結合",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-2-review",
+      "sourceVersion": "7.2",
+      "page": 66,
+      "category": "legacy-12-2",
+      "paraphrasedObjective": "設計レビューと実測を目的別に使い分け妥当性を確認する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-2",
+        "12-X01",
+        "12-Y02",
+        "12-Y03",
+        "12-Y04",
+        "12-C01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-2-review-K1",
+          "term": "コードレビュー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-review-K2",
+          "term": "テスト仕様レビュー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-review-K3",
+          "term": "利用者マニュアルレビュー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-review-K4",
+          "term": "ピアレビュー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-review-K5",
+          "term": "デザインレビュー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-review-K6",
+          "term": "インスペクション",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-4"
+          ]
+        },
+        {
+          "id": "AP72-12-2-review-K7",
+          "term": "モデレーター",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-review-K8",
+          "term": "文書化手法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-review-K9",
+          "term": "ウォークスルー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "07-X01",
+            "12-4",
+            "16-Y01"
+          ]
+        },
+        {
+          "id": "AP72-12-2-review-K10",
+          "term": "共同レビュー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-review-K11",
+          "term": "機能",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-5",
+            "02-Y05",
+            "02-Y06",
+            "03-Y01",
+            "03-Y02",
+            "03-Y06",
+            "04-X01",
+            "04-Y01",
+            "04-Y02",
+            "04-3",
+            "05-Y01",
+            "05-4",
+            "05-X01",
+            "05-Y04",
+            "05-Y07",
+            "06-X01",
+            "06-3",
+            "07-Y02",
+            "07-2",
+            "07-Z01",
+            "07-3",
+            "09-4",
+            "09-Z02",
+            "10-1",
+            "10-4",
+            "10-Y04",
+            "10-Y03",
+            "10-C01",
+            "10-Y05",
+            "11-Y06",
+            "11-X01",
+            "11-Y07",
+            "11-Z05",
+            "11-2",
+            "11-4",
+            "11-Y01",
+            "11-Y10",
+            "11-Z06",
+            "12-1",
+            "12-Y01",
+            "12-Y02",
+            "12-2",
+            "12-X01",
+            "12-Y03",
+            "12-C01",
+            "12-3",
+            "12-Y06",
+            "12-4",
+            "12-X02",
+            "12-Y07",
+            "12-Y08",
+            "13-1",
+            "13-C01",
+            "13-C02",
+            "13-X01",
+            "13-Y02",
+            "13-C05",
+            "13-Y05",
+            "13-3",
+            "13-C04",
+            "14-X01",
+            "14-Y02",
+            "14-Y04",
+            "14-Z01",
+            "15-1",
+            "15-C01",
+            "15-2",
+            "16-1",
+            "16-2",
+            "16-X01",
+            "17-Y01",
+            "17-Z01",
+            "17-X01",
+            "17-Y03",
+            "17-3",
+            "18-X01",
+            "18-Y02",
+            "18-C01",
+            "18-1",
+            "18-Y03",
+            "18-2",
+            "19-1",
+            "19-2",
+            "20-C01",
+            "20-2",
+            "20-Y01",
+            "21-Y03",
+            "21-Y04",
+            "21-C06",
+            "22-Y01",
+            "22-X01",
+            "22-C02",
+            "23-C02"
+          ]
+        },
+        {
+          "id": "AP72-12-2-review-K12",
+          "term": "性能",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Z03",
+            "01-C01",
+            "02-C01",
+            "02-Y05",
+            "03-1",
+            "03-Y03",
+            "03-C01",
+            "03-Z02",
+            "03-2",
+            "03-Y04",
+            "03-3",
+            "03-4",
+            "03-Y05",
+            "04-X01",
+            "04-Y01",
+            "04-1",
+            "04-Y03",
+            "06-X01",
+            "08-Z01",
+            "09-Y02",
+            "09-4",
+            "09-Z02",
+            "09-5",
+            "09-Y07",
+            "10-4",
+            "10-5",
+            "10-Y07",
+            "12-1",
+            "12-Y02",
+            "12-Y06",
+            "12-X02",
+            "12-Y08",
+            "13-C05",
+            "13-C03",
+            "15-Z02",
+            "18-3",
+            "20-1",
+            "20-2",
+            "20-Y01",
+            "20-C02",
+            "20-3",
+            "20-C03",
+            "21-3"
+          ]
+        },
+        {
+          "id": "AP72-12-2-review-K13",
+          "term": "容量・能力",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-review-K14",
+          "term": "信頼性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-X01",
+            "04-3",
+            "04-Y03",
+            "06-3",
+            "10-1",
+            "10-Y03",
+            "10-3",
+            "11-1",
+            "11-Y02",
+            "12-Y02",
+            "12-4",
+            "13-C04",
+            "16-C01",
+            "16-Y01",
+            "16-Z01",
+            "16-2",
+            "16-Y02",
+            "16-X01",
+            "17-3",
+            "22-Y01",
+            "23-C02"
+          ]
+        },
+        {
+          "id": "AP72-12-2-review-K15",
+          "term": "操作性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y04",
+            "14-Y03"
+          ]
+        },
+        {
+          "id": "AP72-12-2-review-K16",
+          "term": "安定性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-3",
+            "06-Y02",
+            "07-Y03",
+            "13-C03",
+            "13-C04"
+          ]
+        },
+        {
+          "id": "AP72-12-2-review-K17",
+          "term": "運用の容易性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-review-K18",
+          "term": "技術的整合性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-review-K19",
+          "term": "合目的性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-review-K20",
+          "term": "実現可能性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y05",
+            "18-X01",
+            "19-1",
+            "20-1",
+            "20-2",
+            "20-Y01",
+            "20-C02"
+          ]
+        },
+        {
+          "id": "AP72-12-2-review-K21",
+          "term": "経済性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-Y03",
+            "18-X01"
+          ]
+        },
+        {
+          "id": "AP72-12-2-review-K22",
+          "term": "投資効果",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "18-Y01"
+          ]
+        },
+        {
+          "id": "AP72-12-2-review-K23",
+          "term": "ヒアリング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-review-K24",
+          "term": "アンケート",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-2-review-K25",
+          "term": "チェックリスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-3-1",
+      "sourceVersion": "7.2",
+      "page": 66,
+      "category": "legacy-12-3",
+      "paraphrasedObjective": "構築とユニットテストの準備・実施の関係を説明する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-X01",
+        "12-Y05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-3-1-K1",
+          "term": "ソフトウェアユニット",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-1-K2",
+          "term": "テスト手順",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-1-K3",
+          "term": "テストデータ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-X07",
+            "16-Y01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-3-6",
+      "sourceVersion": "7.2",
+      "page": 67,
+      "category": "legacy-12-3",
+      "paraphrasedObjective": "レビューと測定でコードの品質を判断する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-X01",
+        "12-Y05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-3-6-K1",
+          "term": "メトリクス計測",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-6-K2",
+          "term": "コードインスペクション",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-6-K3",
+          "term": "ピアコードレビュー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-6-K4",
+          "term": "ウォークスルー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "07-X01",
+            "12-4",
+            "16-Y01"
+          ]
+        },
+        {
+          "id": "AP72-12-3-6-K5",
+          "term": "サイクロマティック複雑度",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-3-7",
+      "sourceVersion": "7.2",
+      "page": 67,
+      "category": "legacy-12-3",
+      "paraphrasedObjective": "実行前の分析と実行時の調査から欠陥原因を見つける",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-X01",
+        "12-Y05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-3-7-K1",
+          "term": "デバッグ環境",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-7-K2",
+          "term": "静的解析",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-4",
+            "05-Y06",
+            "11-Y08",
+            "12-X01",
+            "12-Y05",
+            "12-4"
+          ]
+        },
+        {
+          "id": "AP72-12-3-7-K3",
+          "term": "動的テスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-7-K4",
+          "term": "アサーション",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y06"
+          ]
+        },
+        {
+          "id": "AP72-12-3-7-K5",
+          "term": "デバッガ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-4",
+            "05-X01",
+            "12-Y05"
+          ]
+        },
+        {
+          "id": "AP72-12-3-7-K6",
+          "term": "トレーサー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-7-K7",
+          "term": "スナップショット",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y06",
+            "09-Y05",
+            "09-Z03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-3-8a",
+      "sourceVersion": "7.2",
+      "page": 67,
+      "category": "legacy-12-3",
+      "paraphrasedObjective": "ユニットの要求を検証するためテストを計画し判定する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-X01",
+        "12-Y05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-3-8a-K1",
+          "term": "障害",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-3",
+            "04-X01",
+            "04-Y01",
+            "04-Y02",
+            "04-2",
+            "04-3",
+            "04-4",
+            "05-3",
+            "05-Y03",
+            "05-X01",
+            "07-3",
+            "09-Y01",
+            "09-3",
+            "09-Y05",
+            "09-Y06",
+            "09-Z03",
+            "09-5",
+            "09-X02",
+            "09-Z01",
+            "10-1",
+            "10-4",
+            "10-Y02",
+            "10-X02",
+            "10-5",
+            "10-Y05",
+            "11-1",
+            "12-1",
+            "12-Y01",
+            "12-2",
+            "12-C01",
+            "12-X02",
+            "12-Y08",
+            "13-C02",
+            "13-X01",
+            "13-2",
+            "13-Y02",
+            "13-C03",
+            "13-C04",
+            "14-Z01",
+            "14-Y09",
+            "14-Y11",
+            "15-1",
+            "15-Y02",
+            "15-C01",
+            "15-X01",
+            "15-2",
+            "15-3",
+            "15-Y04",
+            "15-Z01",
+            "16-1",
+            "16-3",
+            "17-Z01",
+            "18-1",
+            "18-2",
+            "21-3",
+            "21-X02",
+            "21-Y04",
+            "21-C03"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8a-K2",
+          "term": "欠陥",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-4",
+            "06-3",
+            "11-Y07",
+            "12-Y06",
+            "12-4",
+            "12-Z01",
+            "13-Y01",
+            "13-C05",
+            "14-X02",
+            "15-2",
+            "16-2",
+            "18-2",
+            "23-C04",
+            "23-4"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8a-K3",
+          "term": "障害分析",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8a-K4",
+          "term": "使用性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y02",
+            "12-4"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8a-K5",
+          "term": "テスト方法論",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8a-K6",
+          "term": "テスト範囲",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8a-K7",
+          "term": "テスト準備",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8a-K8",
+          "term": "テストオラクル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y05"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8a-K9",
+          "term": "テスト実施者",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8a-K10",
+          "term": "ユニットテスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8a-K11",
+          "term": "チェックシート",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "22-X01"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8a-K12",
+          "term": "シミュレーター",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8a-K13",
+          "term": "プロトタイプ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "07-1",
+            "13-1",
+            "20-2"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8a-K14",
+          "term": "ドライバ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-Y06",
+            "12-Y06",
+            "12-X02"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8a-K15",
+          "term": "スタブ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-Y03",
+            "12-Y06",
+            "12-X02"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8a-K16",
+          "term": "テストデータジェネレーター",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8a-K17",
+          "term": "バグ曲線",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8a-K18",
+          "term": "エラー除去",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8a-K19",
+          "term": "バグ管理図",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8a-K20",
+          "term": "テスト自動化",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8a-K21",
+          "term": "テスト密度",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y06"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8a-K22",
+          "term": "欠陥密度",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y06",
+            "12-4",
+            "14-X02"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8a-K23",
+          "term": "トレーサビリティ要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-3-8b",
+      "sourceVersion": "7.2",
+      "page": 67,
+      "category": "legacy-12-3",
+      "paraphrasedObjective": "入力条件とコード構造から試験ケースを作り網羅度を計算する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-X01",
+        "12-Y05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-3-8b-K1",
+          "term": "ブラックボックス法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8b-K2",
+          "term": "ホワイトボックス法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8b-K3",
+          "term": "テストケース",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-3"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8b-K4",
+          "term": "命令網羅",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y05",
+            "12-3"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8b-K5",
+          "term": "条件網羅",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-3"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8b-K6",
+          "term": "判定条件網羅",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8b-K7",
+          "term": "複数条件網羅",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8b-K8",
+          "term": "経路組合せ網羅",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8b-K9",
+          "term": "網羅率",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y05",
+            "12-3"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8b-K10",
+          "term": "カバレージ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y06"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8b-K11",
+          "term": "限界値分析法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8b-K12",
+          "term": "同値分析法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8b-K13",
+          "term": "原因結果グラフ法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y05"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8b-K14",
+          "term": "エラー埋込み法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Z01"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8b-K15",
+          "term": "実験計画法",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-3-8b-K16",
+          "term": "ミューテーションテスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y05"
+          ]
+        },
+        {
+          "id": "AP72-12-3-8b-K17",
+          "term": "ドメイン分析テスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-4-1-2",
+      "sourceVersion": "7.2",
+      "page": 68,
+      "category": "legacy-12-4",
+      "paraphrasedObjective": "ソフトウェア統合と要件検証を計画し結果を評価する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-3",
+        "12-4",
+        "12-X02",
+        "12-Y06",
+        "12-Z01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-4-1-2-K1",
+          "term": "ソフトウェア統合計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-1-2-K2",
+          "term": "テスト要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-1-2-K3",
+          "term": "テスト手順",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-1-2-K4",
+          "term": "テストデータ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-X07",
+            "16-Y01"
+          ]
+        },
+        {
+          "id": "AP72-12-4-1-2-K5",
+          "term": "ソフトウェア検証テスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-1-2-K6",
+          "term": "監査支援",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-1-2-K7",
+          "term": "利用者用文書類",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-4-7-10",
+      "sourceVersion": "7.2",
+      "page": 69,
+      "category": "legacy-12-4",
+      "paraphrasedObjective": "ソフトウェア・ハードウェア・手作業を統合し試験する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-3",
+        "12-4",
+        "12-X02",
+        "12-Y06",
+        "12-Z01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-4-7-10-K1",
+          "term": "ハードウェア構成品目",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-7-10-K2",
+          "term": "ソフトウェア構成品目",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-7-10-K3",
+          "term": "手作業",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-X01"
+          ]
+        },
+        {
+          "id": "AP72-12-4-7-10-K4",
+          "term": "システム要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-1"
+          ]
+        },
+        {
+          "id": "AP72-12-4-7-10-K5",
+          "term": "回帰戦略",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-7-10-K6",
+          "term": "テスト計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-7-10-K7",
+          "term": "テスト環境",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-7-10-K8",
+          "term": "システム統合テスト報告書",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-7-10-K9",
+          "term": "文書化基準",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-4-11-12",
+      "sourceVersion": "7.2",
+      "page": 69,
+      "category": "legacy-12-4",
+      "paraphrasedObjective": "要件に合う試験方法を選び不合格の原因と改善を記録する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-3",
+        "12-4",
+        "12-X02",
+        "12-Y06",
+        "12-Z01"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-4-11-12-K1",
+          "term": "機能テスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-11-12-K2",
+          "term": "非機能要件テスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-11-12-K3",
+          "term": "性能テスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-11-12-K4",
+          "term": "負荷テスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-11-12-K5",
+          "term": "セキュリティテスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-11-12-K6",
+          "term": "回帰テスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-3",
+            "12-Y06",
+            "12-X02"
+          ]
+        },
+        {
+          "id": "AP72-12-4-11-12-K7",
+          "term": "リグレッションテスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-11-12-K8",
+          "term": "探索的テスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-11-12-K9",
+          "term": "システム検証テスト報告書",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-4-11-12-K10",
+          "term": "チューニング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-X08",
+            "01-Y06"
+          ]
+        },
+        {
+          "id": "AP72-12-4-11-12-K11",
+          "term": "テスト網羅性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-5-1-4",
+      "sourceVersion": "7.2",
+      "page": 70,
+      "category": "legacy-12-5",
+      "paraphrasedObjective": "導入計画と利用部門への引継ぎ・初期設定を実施する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-X02",
+        "12-Y07"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-5-1-4-K1",
+          "term": "導入計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-1-4-K2",
+          "term": "導入手順",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-1-4-K3",
+          "term": "導入体制",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-1-4-K4",
+          "term": "利用部門",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-3",
+            "15-Y02"
+          ]
+        },
+        {
+          "id": "AP72-12-5-1-4-K5",
+          "term": "システム運用部門",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-1-4-K6",
+          "term": "運用サイト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-1-4-K7",
+          "term": "仮想環境",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-1-4-K8",
+          "term": "通信用資源",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-1-4-K9",
+          "term": "ソフトウェア導入",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-1-4-K10",
+          "term": "教育訓練資料",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-1-4-K11",
+          "term": "ロジスティクス支援パッケージ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-5-5a",
+      "sourceVersion": "7.2",
+      "page": 71,
+      "category": "legacy-12-5",
+      "paraphrasedObjective": "取得者の受入れと供給者の納入を合意された基準で確認する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-X02",
+        "12-Y07"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-5-5a-K1",
+          "term": "受入れ手順",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-5a-K2",
+          "term": "受入れ基準",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-5a-K3",
+          "term": "受入れテスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-5a-K4",
+          "term": "検収",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y07",
+            "13-1",
+            "14-X02",
+            "16-2",
+            "18-1",
+            "18-Y03",
+            "18-2",
+            "23-Z01"
+          ]
+        },
+        {
+          "id": "AP72-12-5-5a-K5",
+          "term": "検収基準",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "18-Y03"
+          ]
+        },
+        {
+          "id": "AP72-12-5-5a-K6",
+          "term": "受入れ体制",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-5a-K7",
+          "term": "利害関係者の合意",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-5a-K8",
+          "term": "双方向のトレーサビリティ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-5-5b",
+      "sourceVersion": "7.2",
+      "page": 71,
+      "category": "legacy-12-5",
+      "paraphrasedObjective": "運用者の教育を計画し効果を評価する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-X02",
+        "12-Y07"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-5-5b-K1",
+          "term": "教育訓練計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-5b-K2",
+          "term": "教育訓練体制",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-5b-K3",
+          "term": "e-Learning",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C03"
+          ]
+        },
+        {
+          "id": "AP72-12-5-5b-K4",
+          "term": "Web Based Training",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-5b-K5",
+          "term": "カークパトリックの教育効果",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-5-validation",
+      "sourceVersion": "7.2",
+      "page": 72,
+      "category": "legacy-12-5",
+      "paraphrasedObjective": "実際の利用目的への適合性を確認し不備の是正を追跡する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-X02",
+        "12-Y07"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-5-validation-K1",
+          "term": "妥当性確認",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y07"
+          ]
+        },
+        {
+          "id": "AP72-12-5-validation-K2",
+          "term": "根本原因",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-5",
+            "15-Y02",
+            "15-C01",
+            "15-2",
+            "15-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-5-validation-K3",
+          "term": "是正処置",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-validation-K4",
+          "term": "欠陥修正",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-validation-K5",
+          "term": "改善作業",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-validation-K6",
+          "term": "教訓",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-X01",
+            "14-Y02"
+          ]
+        },
+        {
+          "id": "AP72-12-5-validation-K7",
+          "term": "双方向のトレーサビリティ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-validation-K8",
+          "term": "使用性テスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-validation-K9",
+          "term": "ベータテスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-validation-K10",
+          "term": "運用操作テスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-validation-K11",
+          "term": "利用者テスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-validation-K12",
+          "term": "受入れテスト",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-5-validation-K13",
+          "term": "シミュレーション",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "21-X01",
+            "22-Z03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-6-1",
+      "sourceVersion": "7.2",
+      "page": 72,
+      "category": "legacy-12-6",
+      "paraphrasedObjective": "サービス要求と費用を踏まえ保守の範囲を決定する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-X02",
+        "12-Y08"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-6-1-K1",
+          "term": "保守要件",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-6-1-K2",
+          "term": "サービスレベル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "15-1",
+            "15-Y01",
+            "15-X01",
+            "18-2"
+          ]
+        },
+        {
+          "id": "AP72-12-6-1-K3",
+          "term": "保守費用",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-6-maintenance",
+      "sourceVersion": "7.2",
+      "page": 73,
+      "category": "legacy-12-6",
+      "paraphrasedObjective": "問題の再現・修正・受入れ・再発防止の流れを計画する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-X02",
+        "12-Y08"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-6-maintenance-K1",
+          "term": "問題管理手続",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-6-maintenance-K2",
+          "term": "修正作業の管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-6-maintenance-K3",
+          "term": "問題報告",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-6-maintenance-K4",
+          "term": "修正依頼",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-6-maintenance-K5",
+          "term": "問題の再現",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-6-maintenance-K6",
+          "term": "機能追加",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "14-X01",
+            "18-2"
+          ]
+        },
+        {
+          "id": "AP72-12-6-maintenance-K7",
+          "term": "性能改良",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-6-maintenance-K8",
+          "term": "問題の是正",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-6-maintenance-K9",
+          "term": "保守レビュー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-6-maintenance-K10",
+          "term": "根本原因",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-5",
+            "15-Y02",
+            "15-C01",
+            "15-2",
+            "15-Y04"
+          ]
+        },
+        {
+          "id": "AP72-12-6-maintenance-K11",
+          "term": "特性要因分析",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-12-6-maintenance-K12",
+          "term": "再発防止",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "06-3",
+            "11-5",
+            "11-Z06",
+            "14-Y09",
+            "15-2",
+            "15-Y03",
+            "23-Z04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-12-6-disposal",
+      "sourceVersion": "7.2",
+      "page": 73,
+      "category": "legacy-12-6",
+      "paraphrasedObjective": "不要なシステムの廃止に伴うデータと業務への影響を管理する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "12-X02",
+        "12-Y08"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-12-6-disposal-K1",
+          "term": "廃棄",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-X01",
+            "04-Y03",
+            "11-Y03",
+            "11-Y08",
+            "12-X02",
+            "12-Y08",
+            "17-3",
+            "18-X01",
+            "18-1",
+            "18-Y03",
+            "19-C01",
+            "21-Y02",
+            "21-X02",
+            "23-C05"
+          ]
+        },
+        {
+          "id": "AP72-12-6-disposal-K2",
+          "term": "移行",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-Y02",
+            "09-Y02",
+            "12-X02",
+            "12-Y07",
+            "15-Y02",
+            "17-Y01",
+            "17-Y03",
+            "18-X01",
+            "18-Y02",
+            "18-1",
+            "18-Y03",
+            "18-3",
+            "20-X01",
+            "20-2",
+            "21-X02",
+            "23-C05"
+          ]
+        },
+        {
+          "id": "AP72-12-6-disposal-K3",
+          "term": "データ消去",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-X02",
+            "21-X02"
+          ]
+        },
+        {
+          "id": "AP72-12-6-disposal-K4",
+          "term": "保守終了",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-13-1-1a",
+      "sourceVersion": "7.2",
+      "page": 74,
+      "category": "legacy-13-1",
+      "paraphrasedObjective": "要求変更と提供時期から開発モデルを選ぶ",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "13-1",
+        "13-X01",
+        "13-Y01",
+        "13-Y02",
+        "13-Z01",
+        "13-C01",
+        "13-C02",
+        "13-C03",
+        "13-C04",
+        "13-C05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-13-1-1a-K1",
+          "term": "ウォーターフォールモデル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1a-K2",
+          "term": "プロトタイピングモデル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1a-K3",
+          "term": "アジャイル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-1",
+            "13-1",
+            "13-C01",
+            "13-C02"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1a-K4",
+          "term": "DevOps",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-X01",
+            "13-C03",
+            "13-C04"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1a-K5",
+          "term": "MLOps",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C03"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1a-K6",
+          "term": "ソフトウェアプロダクトライン",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C02"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1a-K7",
+          "term": "段階的モデル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C02"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1a-K8",
+          "term": "進展的モデル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-13-1-1b",
+      "sourceVersion": "7.2",
+      "page": 74,
+      "category": "legacy-13-1",
+      "paraphrasedObjective": "短い反復で価値と学習を積み重ねる開発を計画する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "13-1",
+        "13-X01",
+        "13-Y01",
+        "13-Y02",
+        "13-Z01",
+        "13-C01",
+        "13-C02",
+        "13-C03",
+        "13-C04",
+        "13-C05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-13-1-1b-K1",
+          "term": "アジャイルソフトウェア開発宣言",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1b-K2",
+          "term": "XP",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y04",
+            "03-X02",
+            "03-Y05",
+            "07-1",
+            "07-Y02",
+            "09-4",
+            "11-Z05",
+            "13-1",
+            "13-X01",
+            "14-Z03",
+            "19-Z01",
+            "21-Z01",
+            "22-Z03"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K3",
+          "term": "スクラム",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-1",
+            "13-C02",
+            "13-X01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K4",
+          "term": "リーンソフトウェア開発",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1b-K5",
+          "term": "FDD",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K6",
+          "term": "TDD",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1b-K7",
+          "term": "ペルソナ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "07-1",
+            "12-1",
+            "19-Z01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K8",
+          "term": "インセプションデッキ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K9",
+          "term": "ユーザーストーリー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y01",
+            "13-C01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K10",
+          "term": "INVEST",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C01",
+            "17-2",
+            "21-C02",
+            "22-Y01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K11",
+          "term": "プランニングポーカー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K12",
+          "term": "タイムボックス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K13",
+          "term": "バーンダウンチャート",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K14",
+          "term": "ベロシティ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K15",
+          "term": "モブプログラミング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K16",
+          "term": "リファクタリング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y08"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K17",
+          "term": "レトロスペクティブ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-1"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K18",
+          "term": "KPT",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1b-K19",
+          "term": "CI",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y01",
+            "01-X01",
+            "01-X04",
+            "01-C01",
+            "02-Y06",
+            "03-X01",
+            "03-X02",
+            "03-Y05",
+            "03-Y06",
+            "03-Y07",
+            "04-Y03",
+            "05-Z03",
+            "05-Y06",
+            "06-X01",
+            "06-Y01",
+            "06-2",
+            "06-3",
+            "08-Y01",
+            "09-3",
+            "09-Z01",
+            "10-2",
+            "10-Y03",
+            "11-1",
+            "11-Y06",
+            "11-5",
+            "12-4",
+            "13-Y01",
+            "13-C02",
+            "13-C03",
+            "14-Y05",
+            "14-3",
+            "15-Y02",
+            "17-Z02",
+            "17-Y03",
+            "19-1",
+            "19-C01",
+            "19-X01",
+            "19-Y04",
+            "19-C04",
+            "21-X01",
+            "21-3",
+            "22-Y01",
+            "22-C02",
+            "22-Z01",
+            "23-C02"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K20",
+          "term": "CD",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-Y01",
+            "01-X01",
+            "01-Z01",
+            "01-Y07",
+            "02-2",
+            "03-Y08",
+            "08-3",
+            "10-X01",
+            "12-4",
+            "13-C03",
+            "14-1",
+            "17-Z02",
+            "20-C02",
+            "21-Y01",
+            "21-2",
+            "21-Y03",
+            "21-C02",
+            "22-C03",
+            "22-Z03",
+            "23-C06"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K21",
+          "term": "SAFe",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C02"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K22",
+          "term": "LeSS",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-Y06",
+            "10-2",
+            "13-C02"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K23",
+          "term": "Scrum of Scrums",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C02"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1b-K24",
+          "term": "DA",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-4",
+            "01-Z04",
+            "01-X06",
+            "01-Y08",
+            "01-C01",
+            "02-Y06",
+            "03-Y01",
+            "03-X01",
+            "03-Y03",
+            "03-C01",
+            "03-Y04",
+            "03-3",
+            "03-Y08",
+            "03-Y06",
+            "04-Y01",
+            "04-Y02",
+            "04-2",
+            "04-Y03",
+            "05-Y02",
+            "05-Y03",
+            "05-X01",
+            "05-Y06",
+            "05-Y07",
+            "08-3",
+            "08-X01",
+            "09-Y01",
+            "09-1",
+            "09-Y02",
+            "09-2",
+            "09-Y03",
+            "09-Y04",
+            "09-4",
+            "09-Z02",
+            "09-Y06",
+            "10-1",
+            "10-X01",
+            "10-Y02",
+            "10-2",
+            "10-Z02",
+            "10-Y06",
+            "10-C01",
+            "11-2",
+            "11-Y03",
+            "11-3",
+            "11-Y04",
+            "11-Y01",
+            "11-Y08",
+            "11-Y10",
+            "11-Z01",
+            "12-Y01",
+            "12-Y03",
+            "12-Y04",
+            "12-Y07",
+            "13-C02",
+            "13-C04",
+            "15-Y02",
+            "15-2",
+            "16-Y01",
+            "17-Y01",
+            "17-Z01",
+            "17-Z02",
+            "18-C01",
+            "19-C02",
+            "21-Y01",
+            "21-Y02",
+            "21-2",
+            "21-Y03",
+            "21-C06",
+            "22-C02",
+            "22-C03",
+            "22-Z03",
+            "23-4",
+            "23-Y05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-13-1-1c",
+      "sourceVersion": "7.2",
+      "page": 74,
+      "category": "legacy-13-1",
+      "paraphrasedObjective": "XPの価値と開発実践を対応づける",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "13-1",
+        "13-X01",
+        "13-Y01",
+        "13-Y02",
+        "13-Z01",
+        "13-C01",
+        "13-C02",
+        "13-C03",
+        "13-C04",
+        "13-C05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-13-1-1c-K1",
+          "term": "コミュニケーション",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y06",
+            "14-X01",
+            "14-3",
+            "14-X02",
+            "14-Y11",
+            "19-2",
+            "22-C02"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1c-K2",
+          "term": "シンプル",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1c-K3",
+          "term": "フィードバック",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "01-X06",
+            "01-Y08",
+            "01-X08",
+            "01-Y06",
+            "05-Y02",
+            "06-1",
+            "07-X01",
+            "07-2",
+            "21-Y04"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1c-K4",
+          "term": "勇気",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1c-K5",
+          "term": "尊重",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1c-K6",
+          "term": "ペアプログラミング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-1",
+            "13-X01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1c-K7",
+          "term": "ソースコードの共同所有",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1c-K8",
+          "term": "YAGNI",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1c-K9",
+          "term": "イテレーション",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-13-1-1d",
+      "sourceVersion": "7.2",
+      "page": 74,
+      "category": "legacy-13-1",
+      "paraphrasedObjective": "スクラムの責任・イベント・成果物の関係を説明する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "13-1",
+        "13-X01",
+        "13-Y01",
+        "13-Y02",
+        "13-Z01",
+        "13-C01",
+        "13-C02",
+        "13-C03",
+        "13-C04",
+        "13-C05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-13-1-1d-K1",
+          "term": "スクラムチーム",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C02"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1d-K2",
+          "term": "プロダクトオーナー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-1",
+            "13-1"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1d-K3",
+          "term": "開発者",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-1",
+            "13-1",
+            "14-3",
+            "19-2",
+            "23-C02"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1d-K4",
+          "term": "スクラムマスター",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-1"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1d-K5",
+          "term": "スプリント",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-1"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1d-K6",
+          "term": "スプリントプランニング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1d-K7",
+          "term": "デイリースクラム",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1d-K8",
+          "term": "スプリントレビュー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1d-K9",
+          "term": "スプリントレトロスペクティブ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1d-K10",
+          "term": "プロダクトバックログ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-1"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1d-K11",
+          "term": "スプリントバックログ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1d-K12",
+          "term": "インクリメント",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-13-1-1e",
+      "sourceVersion": "7.2",
+      "page": 75,
+      "category": "legacy-13-1",
+      "paraphrasedObjective": "開発・運用の協働と計測によりリリース品質を改善する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "13-1",
+        "13-X01",
+        "13-Y01",
+        "13-Y02",
+        "13-Z01",
+        "13-C01",
+        "13-C02",
+        "13-C03",
+        "13-C04",
+        "13-C05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-13-1-1e-K1",
+          "term": "CALMS",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C03"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1e-K2",
+          "term": "SRE",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-Y01",
+            "03-Y06",
+            "05-Y06",
+            "06-3",
+            "13-C04",
+            "17-1",
+            "17-Y02",
+            "21-C01",
+            "22-Y02"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1e-K3",
+          "term": "継続的インテグレーション",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-4",
+            "13-C03"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1e-K4",
+          "term": "継続的デリバリー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-4",
+            "13-C03"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1e-K5",
+          "term": "継続的デプロイ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-4",
+            "13-C03"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1e-K6",
+          "term": "TDD",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1e-K7",
+          "term": "カオスエンジニアリング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C04"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1e-K8",
+          "term": "Four Keys",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C04"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1e-K9",
+          "term": "デプロイの頻度",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1e-K10",
+          "term": "変更のリードタイム",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C04"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1e-K11",
+          "term": "変更障害率",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1e-K12",
+          "term": "MTTR",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "04-3",
+            "13-C04"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1e-K13",
+          "term": "オブザーバビリティ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C04"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1e-K14",
+          "term": "OpenTelemetry",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C04"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1e-K15",
+          "term": "DevSecOps",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-13-1-1f",
+      "sourceVersion": "7.2",
+      "page": 75,
+      "category": "legacy-13-1",
+      "paraphrasedObjective": "低コード開発の適用条件と部品化・再利用の利点を評価する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "13-1",
+        "13-X01",
+        "13-Y01",
+        "13-Y02",
+        "13-Z01",
+        "13-C01",
+        "13-C02",
+        "13-C03",
+        "13-C04",
+        "13-C05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-13-1-1f-K1",
+          "term": "ローコード",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y06",
+            "13-C05"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1f-K2",
+          "term": "ノーコード",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y06",
+            "13-C05"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1f-K3",
+          "term": "関数部品",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1f-K4",
+          "term": "オブジェクト部品",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1f-K5",
+          "term": "クラスライブラリ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y04"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1f-K6",
+          "term": "データ部品",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1f-K7",
+          "term": "プロセス部品",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1f-K8",
+          "term": "常駐部品",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1f-K9",
+          "term": "組込み部品",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1f-K10",
+          "term": "ブラックボックス部品",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y02"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1f-K11",
+          "term": "ホワイトボックス部品",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y02"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1f-K12",
+          "term": "パラメトリック部品",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C05"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1f-K13",
+          "term": "ノンパラメトリック部品",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1f-K14",
+          "term": "クローズドシステム部品",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1f-K15",
+          "term": "オープンシステム部品",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1f-K16",
+          "term": "モジュールの独立性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-1f-K17",
+          "term": "カスタマイズ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "19-2"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1f-K18",
+          "term": "ライブラリ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y04",
+            "05-4",
+            "05-Y04",
+            "05-Y06",
+            "12-X01",
+            "13-X01",
+            "13-2",
+            "13-Y04",
+            "13-Y02"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1f-K19",
+          "term": "命名規則",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-13-1-1g",
+      "sourceVersion": "7.2",
+      "page": 75,
+      "category": "legacy-13-1",
+      "paraphrasedObjective": "既存ソフトウェアの解析やサービス組合せの目的と権利上の留意点を説明する",
+      "requiredLevel": "L2",
+      "unitCandidates": [
+        "13-1",
+        "13-X01",
+        "13-Y01",
+        "13-Y02",
+        "13-Z01",
+        "13-C01",
+        "13-C02",
+        "13-C03",
+        "13-C04",
+        "13-C05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-13-1-1g-K1",
+          "term": "リバースエンジニアリング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-Y08",
+            "13-X01",
+            "13-C05"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1g-K2",
+          "term": "互換性",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-Y04",
+            "03-Y08",
+            "03-Y06",
+            "05-Y04",
+            "08-X01",
+            "09-Y01",
+            "12-Y02",
+            "12-Y07",
+            "13-C02",
+            "13-2",
+            "20-3",
+            "23-4"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1g-K3",
+          "term": "コールグラフ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C05"
+          ]
+        },
+        {
+          "id": "AP72-13-1-1g-K4",
+          "term": "マッシュアップ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y02",
+            "13-C05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-13-1-process",
+      "sourceVersion": "7.2",
+      "page": 76,
+      "category": "legacy-13-1",
+      "paraphrasedObjective": "ライフサイクルの作業を整理し組織のプロセス改善を判断する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "13-1",
+        "13-X01",
+        "13-Y01",
+        "13-Y02",
+        "13-Z01",
+        "13-C01",
+        "13-C02",
+        "13-C03",
+        "13-C04",
+        "13-C05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-13-1-process-K1",
+          "term": "SLCP",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-process-K2",
+          "term": "JIS X0160",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "23-C06"
+          ]
+        },
+        {
+          "id": "AP72-13-1-process-K3",
+          "term": "JIS X0170",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "23-C06"
+          ]
+        },
+        {
+          "id": "AP72-13-1-process-K4",
+          "term": "プロセス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "03-2",
+            "05-Y01",
+            "05-1",
+            "05-Y02",
+            "05-3",
+            "05-Y07",
+            "07-1",
+            "12-Y03",
+            "13-Y01",
+            "13-X01",
+            "13-C04",
+            "14-C01",
+            "14-X02",
+            "14-Y09",
+            "17-1",
+            "17-Z01",
+            "17-X01",
+            "17-Y02",
+            "17-Y03",
+            "17-2",
+            "18-C01",
+            "19-X01",
+            "19-Y03",
+            "20-C01",
+            "23-C06"
+          ]
+        },
+        {
+          "id": "AP72-13-1-process-K5",
+          "term": "アクティビティ",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "02-Y06"
+          ]
+        },
+        {
+          "id": "AP72-13-1-process-K6",
+          "term": "タスク",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y01",
+            "05-1",
+            "05-Y02",
+            "05-2",
+            "05-Z03",
+            "06-2",
+            "07-Y01",
+            "13-3",
+            "19-C01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-process-K7",
+          "term": "合意プロセス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K8",
+          "term": "プロジェクトイネーブリングプロセス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K9",
+          "term": "テクニカルマネジメントプロセス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K10",
+          "term": "テクニカルプロセス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K11",
+          "term": "テーラリング",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y01",
+            "14-Y01",
+            "14-C01"
+          ]
+        },
+        {
+          "id": "AP72-13-1-process-K12",
+          "term": "完全適合",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K13",
+          "term": "修整適合",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K14",
+          "term": "SLCP-JCF",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K15",
+          "term": "JIS X33001",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K16",
+          "term": "JIS X33020",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K17",
+          "term": "不完全なプロセス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K18",
+          "term": "実施されたプロセス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K19",
+          "term": "管理されたプロセス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K20",
+          "term": "確立されたプロセス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K21",
+          "term": "予測可能なプロセス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K22",
+          "term": "革新しているプロセス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-1-process-K23",
+          "term": "CMMI",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-13-2-license",
+      "sourceVersion": "7.2",
+      "page": 77,
+      "category": "legacy-13-2",
+      "paraphrasedObjective": "許諾範囲と利用実態を確認して知的財産の利用を管理する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "13-X01",
+        "13-Y03",
+        "23-Z03"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-13-2-license-K1",
+          "term": "ライセンス契約",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-X01",
+            "20-Y01"
+          ]
+        },
+        {
+          "id": "AP72-13-2-license-K2",
+          "term": "ライセンサー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y03"
+          ]
+        },
+        {
+          "id": "AP72-13-2-license-K3",
+          "term": "ライセンシー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y03"
+          ]
+        },
+        {
+          "id": "AP72-13-2-license-K4",
+          "term": "コピーガード",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y03"
+          ]
+        },
+        {
+          "id": "AP72-13-2-license-K5",
+          "term": "DRM",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y03"
+          ]
+        },
+        {
+          "id": "AP72-13-2-license-K6",
+          "term": "アクティベーション",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y03"
+          ]
+        },
+        {
+          "id": "AP72-13-2-license-K7",
+          "term": "CPRM",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-2-license-K8",
+          "term": "AACS",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        }
+      ]
+    },
+    {
+      "id": "AP72-13-3-1-2",
+      "sourceVersion": "7.2",
+      "page": 77,
+      "category": "legacy-13-3",
+      "paraphrasedObjective": "開発・検証・本番の環境と資源および設計データを管理する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "13-X01",
+        "13-Y04"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-13-3-1-2-K1",
+          "term": "構成品目",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-2",
+            "13-Y05",
+            "15-Y02"
+          ]
+        },
+        {
+          "id": "AP72-13-3-1-2-K2",
+          "term": "ソフトウェアライセンス",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "23-1"
+          ]
+        },
+        {
+          "id": "AP72-13-3-1-2-K3",
+          "term": "SCM",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y04",
+            "19-X01",
+            "21-1",
+            "21-Y01",
+            "21-Y02"
+          ]
+        },
+        {
+          "id": "AP72-13-3-1-2-K4",
+          "term": "ステージング環境",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y04"
+          ]
+        },
+        {
+          "id": "AP72-13-3-1-2-K5",
+          "term": "資源管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-Y01",
+            "05-1",
+            "14-X01"
+          ]
+        },
+        {
+          "id": "AP72-13-3-1-2-K6",
+          "term": "運用管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-C03",
+            "16-Y02",
+            "16-X01",
+            "17-3"
+          ]
+        },
+        {
+          "id": "AP72-13-3-1-2-K7",
+          "term": "設計データ管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-13-3-license",
+      "sourceVersion": "7.2",
+      "page": 78,
+      "category": "legacy-13-3",
+      "paraphrasedObjective": "ライセンスの保有数と導入数を照合し適正利用を確認する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "13-X01",
+        "13-Y04"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-13-3-license-K1",
+          "term": "不正コピー",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-3-license-K2",
+          "term": "バージョン管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-X01",
+            "13-2",
+            "13-Y05"
+          ]
+        },
+        {
+          "id": "AP72-13-3-license-K3",
+          "term": "棚卸",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y04",
+            "16-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-13-4-1",
+      "sourceVersion": "7.2",
+      "page": 78,
+      "category": "legacy-13-4",
+      "paraphrasedObjective": "成果物の構成と基準版を特定し再現可能に管理する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "13-2",
+        "13-X01",
+        "13-Y05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-13-4-1-K1",
+          "term": "ソフトウェア構成管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-4-1-K2",
+          "term": "ソフトウェア構成品目",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-4-1-K3",
+          "term": "SLCP",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-Y01"
+          ]
+        },
+        {
+          "id": "AP72-13-4-1-K4",
+          "term": "構成管理計画",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-4-1-K5",
+          "term": "ベースライン",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "13-2",
+            "13-Y05",
+            "14-Y02"
+          ]
+        },
+        {
+          "id": "AP72-13-4-1-K6",
+          "term": "SBOM",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "11-Y08",
+            "13-Y05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AP72-13-4-2",
+      "sourceVersion": "7.2",
+      "page": 78,
+      "category": "legacy-13-4",
+      "paraphrasedObjective": "構成品目の変更履歴と影響を把握し変更を管理する",
+      "requiredLevel": "L3",
+      "unitCandidates": [
+        "13-2",
+        "13-X01",
+        "13-Y05"
+      ],
+      "status": "unreviewed",
+      "evidence": [],
+      "keywords": [
+        {
+          "id": "AP72-13-4-2-K1",
+          "term": "構成状況の記録",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": []
+        },
+        {
+          "id": "AP72-13-4-2-K2",
+          "term": "変更管理",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "12-4",
+            "13-X01",
+            "13-2",
+            "13-Y05",
+            "14-Y02",
+            "14-3",
+            "15-C01",
+            "15-2",
+            "16-Y02",
+            "16-X01"
+          ]
+        },
+        {
+          "id": "AP72-13-4-2-K3",
+          "term": "変更履歴",
+          "requiredLevel": "L2",
+          "status": "unreviewed",
+          "lexicalHits": [
+            "05-X01",
+            "05-Y07",
+            "10-Y05",
+            "13-2",
+            "13-Y04",
+            "13-C05"
+          ]
+        }
+      ]
     }
   ],
   "extraction": {
@@ -39742,12 +46289,30 @@
       "legacy-11-2",
       "legacy-11-3",
       "legacy-11-4",
-      "legacy-11-5"
+      "legacy-11-5",
+      "legacy-12-1",
+      "legacy-12-2",
+      "legacy-12-3",
+      "legacy-12-4",
+      "legacy-12-5",
+      "legacy-12-6",
+      "legacy-13-1",
+      "legacy-13-2",
+      "legacy-13-3",
+      "legacy-13-4"
     ],
     "status": "first_pass_not_independently_verified",
     "denominator": "unknown",
     "method": "原典本文テキストと代表ページ画像から独自の到達目標を設定。用語候補は照合対象。本文の字面検索は発見補助のみ。短語・別名・文脈による誤判定あり。",
     "pageConvention": "printed page = PDF physical page - 4 (1-based); web viewer zero-based page index = printed page + 3",
-    "note": "本文3〜57の初回抽出。独立した細目・用語例の完全性照合は未実施。要求深度は暫定。第4バッチは原典の一部段落（53ページISMS、55ページ技術対策冒頭など）の再照合が必要。"
+    "note": "本文3〜57の初回整理、第5バッチは本文58〜78の代表ページ・段落を参照した暫定目標一覧。58〜78全ページ確認済みとはしない。未読段落、正式番号、全用語例の補完・独立照合が必要。要求深度は暫定。",
+    "partialPageRanges": [
+      {
+        "from": 58,
+        "to": 78,
+        "status": "partial_text_and_representative_page_images",
+        "todo": "全段落・用語例・正式項目番号を原典から照合"
+      }
+    ]
   }
 }
