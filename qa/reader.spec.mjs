@@ -23,15 +23,16 @@ test('local PDF, real rendering, progress, reopen, backup, re-register',async({p
  await expect.poll(()=>page.locator('#paper').evaluate(c=>parseFloat(c.style.width)/Math.max(100,document.querySelector('#viewport').clientWidth-16))).toBeGreaterThan(1.4);
  await page.locator('#suppButton').click();await expect(page.locator('#suggestions')).toContainText('該当候補なし',{timeout:30000});const manual=page.locator('details').filter({has:page.locator('summary',{hasText:'目次がない場合・範囲の調整'})});await page.getByText('目次がない場合・範囲の調整',{exact:true}).click();await page.locator('#sectionName').fill('応用数学');await page.locator('#sectionStart').fill('2');await page.locator('#addSection').click();await expect(page.locator('#suggestions article').first()).toBeVisible({timeout:30000});await page.locator('#query').fill('待ち行列');await page.locator('#search').click();await expect(page.locator('#results article').first()).toBeVisible({timeout:30000});
  await page.locator('#results article button').first().click();await expect(page.locator('#links article')).toHaveCount(1);
+ await page.locator('#links article').getByText('関連する確認問題',{exact:true}).click();await page.locator('#links .practice-choice').first().click();await expect(page.locator('#practiceProgress')).toContainText('1問に挑戦');
  const downloaded=page.waitForEvent('download');await page.locator('#backup').click();const download=await downloaded;const saved=testInfo.outputPath('records.json');await download.saveAs(saved);
- const data=JSON.parse(fs.readFileSync(saved,'utf8'));expect(data.records[0].notes['2']).toBe('page two memo');expect(data.records[0].annotations['1']).toHaveLength(2);expect(data.records[0].annotations['1'][1].text).toBe('position note');expect(data.records[0].rounds['1'].read).toEqual([1,2]);expect(data.records[0].rounds['2'].understanding['1']).toBe('review');
+ const data=JSON.parse(fs.readFileSync(saved,'utf8'));expect(data.records[0].notes['2']).toBe('page two memo');expect(data.records[0].annotations['1']).toHaveLength(2);expect(data.records[0].annotations['1'][1].text).toBe('position note');expect(data.records[0].rounds['1'].read).toEqual([1,2]);expect(data.records[0].rounds['2'].understanding['1']).toBe('review');expect(Object.values(data.records[0].rounds['2'].practice)[0].attempts).toBe(1);
  await page.reload();await wait();await expect(page.locator('#page')).toHaveValue('2');await expect(page.locator('#zoom')).toHaveValue('1.5');await expect(page.locator('#memo')).toHaveValue('page two memo');await expect(page.locator('#links article')).toHaveCount(1);await page.locator('#prev').click();await expect(page.locator('#page')).toHaveValue('1');await expect(page.locator('.pdf-highlight')).toHaveCount(1);await expect(page.locator('.pdf-pin')).toHaveCount(1);await page.locator('#next').click();await expect(page.locator('#page')).toHaveValue('2');
  await page.locator('#forget').click();await expect(status).toContainText('PDFを削除しました');await page.locator('#files').setInputFiles({name:'synthetic-reader.pdf',mimeType:'application/pdf',buffer:fs.readFileSync('qa/synthetic-reader.pdf')});await wait();await expect(page.locator('#page')).toHaveValue('2');
  await page.locator('#memo').fill('changed');await page.locator('#restore').setInputFiles({name:'records.json',mimeType:'application/json',buffer:fs.readFileSync(saved)});await expect(status).toContainText('復元しました');await expect(page.locator('#memo')).toHaveValue('page two memo');
  expect(external).toEqual([]);expect(uploads).toEqual([]);expect(errors).toEqual([]);
 });
 
-test('848-page multi-book offline learning and resume',async({page,context})=>{
+test('848-page multi-book offline learning and resume',async({page,context,browserName})=>{
  test.setTimeout(240000);
  const status=page.locator('#status');const wait=()=>expect(status).toContainText('表示中：',{timeout:60000});
  await page.goto('http://127.0.0.1:8000/reader/');
@@ -43,21 +44,20 @@ test('848-page multi-book offline learning and resume',async({page,context})=>{
  await page.locator('#files').setInputFiles({name:'synthetic-reader.pdf',mimeType:'application/pdf',buffer:fs.readFileSync('qa/synthetic-reader.pdf')});await wait();await expect(page.locator('#total')).toHaveText('/ 3');await expect(page.locator('#books option')).toHaveCount(3);
  await page.locator('#books').selectOption({label:'synthetic-large.pdf'});await wait();await expect(page.locator('#total')).toHaveText('/ 848');await expect(page.locator('#memo')).toHaveValue('last page');
  await page.locator('#offlinePrepare').click();await expect(page.locator('#offlineStatus')).toContainText('オフライン準備済み',{timeout:120000});
- await context.setOffline(true);try{await page.reload();await wait();await expect(page.locator('#page')).toHaveValue('848');await expect(page.locator('#memo')).toHaveValue('last page');
+ if(browserName==='webkit')fs.writeFileSync('qa/.server-unavailable','1');else await context.setOffline(true);try{await page.reload();await wait();await expect(page.locator('#page')).toHaveValue('848');await expect(page.locator('#memo')).toHaveValue('last page');
  await page.locator('#prev').click();await expect(page.locator('#page')).toHaveValue('847');await expect(page.locator('#next')).toBeEnabled();
  await page.locator('#suppButton').click();await page.locator('#query').fill('待ち行列');await page.locator('#search').click();await expect(page.locator('#results article').first()).toBeVisible({timeout:30000});
  await page.locator('#memo').fill('offline note');await page.reload();await wait();await expect(page.locator('#page')).toHaveValue('847');await expect(page.locator('#memo')).toHaveValue('offline note');
- }finally{await context.setOffline(false)}
+ }finally{fs.rmSync('qa/.server-unavailable',{force:true});await context.setOffline(false)}
 });
 
-test('existing database v1 migrates without losing PDF or study record',async({page})=>{
+test('existing database v1 migrates without losing PDF or study record',async({page,browserName})=>{
  const bytes=Array.from(fs.readFileSync('qa/synthetic-reader.pdf'));
- await page.route('**/migration-seed',route=>route.fulfill({contentType:'text/html',body:'<!doctype html><title>Seed</title>'}));
- await page.goto('http://127.0.0.1:8000/migration-seed');
- await page.evaluate(async bytes=>{
+ await page.goto('http://127.0.0.1:8000/qa/migration-seed.html');
+ await page.evaluate(async ({bytes,blob})=>{
   const data=new Uint8Array(bytes);const id=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),x=>x.toString(16).padStart(2,'0')).join('');
-  await new Promise((resolve,reject)=>{const req=indexedDB.open('ap-pdf-study-v1',1);req.onupgradeneeded=()=>{for(const s of ['books','records','settings'])req.result.createObjectStore(s,{keyPath:'id'})};req.onerror=()=>reject(req.error);req.onsuccess=()=>{const d=req.result,tx=d.transaction(['books','records','settings'],'readwrite');tx.objectStore('books').put({id,name:'legacy.pdf',blob:new Blob([data],{type:'application/pdf'})});tx.objectStore('records').put({id,page:2,zoom:1,scrollTop:0,scrollLeft:0,round:2,notes:{2:'legacy memo'},marks:[2],rounds:{2:{read:[2],understanding:{}}},sections:[],links:{}});tx.objectStore('settings').put({id:'last',value:id});tx.oncomplete=()=>{d.close();resolve()};tx.onerror=()=>reject(tx.error)}});
- },bytes);
+  await new Promise((resolve,reject)=>{const req=indexedDB.open('ap-pdf-study-v1',1);req.onupgradeneeded=()=>{for(const s of ['books','records','settings'])req.result.createObjectStore(s,{keyPath:'id'})};req.onerror=()=>reject(req.error);req.onsuccess=()=>{const d=req.result,tx=d.transaction(['books','records','settings'],'readwrite');tx.objectStore('books').put({id,name:'legacy.pdf',...(blob?{blob:new Blob([data],{type:'application/pdf'})}:{bytes:data.buffer})});tx.objectStore('records').put({id,page:2,zoom:1,scrollTop:0,scrollLeft:0,round:2,notes:{2:'legacy memo'},marks:[2],rounds:{2:{read:[2],understanding:{}}},sections:[],links:{}});tx.objectStore('settings').put({id:'last',value:id});tx.oncomplete=()=>{d.close();resolve()};tx.onerror=()=>reject(tx.error)}});
+ },{bytes,blob:browserName!=='webkit'});
  await page.goto('http://127.0.0.1:8000/reader/');
  await expect(page.locator('#status')).toContainText('表示中：legacy.pdf',{timeout:30000});await expect(page.locator('#page')).toHaveValue('2');await expect(page.locator('#memo')).toHaveValue('legacy memo');await expect(page.locator('#progress')).toContainText('1 / 3');await expect(page.locator('#books option')).toHaveCount(2);
 });

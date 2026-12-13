@@ -33,6 +33,15 @@ jobs:
           npx playwright install --with-deps chromium webkit
       - name: Browser QA
         run: npx playwright test --config=playwright.reader.config.mjs
+      - name: Build allowlisted preview site
+        run: node scripts/package-reader-preview.mjs
+      - name: Keep preview site (no private PDFs)
+        uses: actions/upload-artifact@v4
+        with:
+          name: reader-preview-site
+          path: dist-reader/
+          if-no-files-found: error
+          include-hidden-files: true
       - name: Keep public dependency build (no private PDFs)
         uses: actions/upload-artifact@v4
         with:
