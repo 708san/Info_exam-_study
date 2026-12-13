@@ -22,3 +22,9 @@ for(const row of guides){
 console.log('Guide structure and references: '+guides.length+' guides, '+guides.reduce((n,g)=>n+g[6].length,0)+' links; content coverage not certified');
 
 const dives=JSON.parse(source.match(/const studyGuideDeepDives=(\[[^\n]+\]);/)[1]);const diveTitles=new Set();for(const [topic,title,body,visual,question,answer] of dives){assert(titles.has(normalize(topic)));assert(!diveTitles.has(title));diveTitles.add(title);assert([title,body,question,answer].every(s=>typeof s==='string'&&s.trim().length>0));assert(['table','flow','blocks'].includes(visual.type));}console.log('Audited deep-dive content structure: '+dives.length+' lessons');
+
+// Every basic guide must have at least one worked supplement. Structural check only.
+const coveredTopics=new Set(dives.map(d=>normalize(d[0])));
+for(const [name] of guides)assert(coveredTopics.has(normalize(name)),'No worked supplement for '+name);
+for(const [topic,title,body,visual] of dives){if(visual.type==='table'){assert(Array.isArray(visual.headers)&&visual.headers.length>=2,title+' missing headers');assert(Array.isArray(visual.rows)&&visual.rows.length>=2,title+' missing rows');for(const row of visual.rows)assert(row.length===visual.headers.length,title+' row/header mismatch')}}
+console.log('Worked supplements cover all '+guides.length+' guide topics; educational adequacy not certified');
