@@ -10787,7 +10787,7 @@
     "status": "first_pass_not_independently_verified",
     "denominator": "unknown",
     "method": "原典ページ画像から独自の到達目標を設定。用語候補は照合対象。本文の字面検索は発見補助のみ。短語・別名・文脈による誤判定あり。",
-    "pageConvention": "printed page = PDF physical page - 3 (1-based physical page)",
+    "pageConvention": "printed page = PDF physical page - 4 (1-based); web viewer zero-based page index = printed page + 3",
     "note": "ページ跨ぎの項目は主ページまたは後続ページを記録。正式な原典全項目・用語例の独立再照合未実施。"
   }
 }
