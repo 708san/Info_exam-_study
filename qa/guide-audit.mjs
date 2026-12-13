@@ -20,3 +20,5 @@ for(const row of guides){
  for(const id of ids){assert(units.has(id),name+' references missing unit '+id);assert(units.get(id).textbook?.length,name+' links unit without detailed textbook '+id)}
 }
 console.log('Guide structure and references: '+guides.length+' guides, '+guides.reduce((n,g)=>n+g[6].length,0)+' links; content coverage not certified');
+
+const dives=JSON.parse(source.match(/const studyGuideDeepDives=(\[[^\n]+\]);/)[1]);const diveTitles=new Set();for(const [topic,title,body,visual,question,answer] of dives){assert(titles.has(normalize(topic)));assert(!diveTitles.has(title));diveTitles.add(title);assert([title,body,question,answer].every(s=>typeof s==='string'&&s.trim().length>0));assert(['table','flow','blocks'].includes(visual.type));}console.log('Audited deep-dive content structure: '+dives.length+' lessons');
